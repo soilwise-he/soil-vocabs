@@ -13,6 +13,7 @@ import MappingSection from './components/MappingSection.vue'
 import ConceptComments from './components/ConceptComments.vue'
 import WhatsNewNotice from './components/WhatsNewNotice.vue'
 import ChangelogPage from './components/ChangelogPage.vue'
+import ProjectFooter from './components/ProjectFooter.vue'
 import { formatChangeDate, loadChangelog, readSeen, unseenEntries, writeSeen } from './changelog.js'
 import { createCloseMatchLoader } from './close-matches.js'
 import { COMMENTS_REPO } from './comments.js'
@@ -126,6 +127,8 @@ function goTo(href) {
   window.history.replaceState({ ...window.history.state, readingScroll: document.querySelector('.reading-pane')?.scrollTop || 0 }, '')
   window.history.pushState({ readingScroll: 0 }, '', new URL(href, window.location.href))
   readRoute()
+  // A new page opens at the top, even when the footer below the browse area was in view.
+  window.scrollTo({ top: 0 })
   if (mobileSidebar.value) focusContent()
 }
 async function focusContent() {
@@ -259,7 +262,12 @@ async function updateRdf() {
 }
 function revealSelectedRow() {
   const current = document.querySelector('.sidebar [data-selected="true"]')
-  current?.scrollIntoView({ block: 'center', inline: 'nearest' })
+  // Centre the row within the sidebar only; scrollIntoView would also scroll the page towards the footer.
+  const scroller = current?.closest('.sidebar-scroll')
+  if (scroller) {
+    const row = current.getBoundingClientRect(), view = scroller.getBoundingClientRect()
+    scroller.scrollTop += row.top - view.top - (scroller.clientHeight - row.height) / 2
+  }
   return current
 }
 async function onDesktopLayoutChange(event) {
@@ -345,7 +353,7 @@ onBeforeUnmount(() => {
       <a class="brand" :href="root" @click="followLink($event, () => go({}))">SoilVoc</a>
       <span class="brand-description">Soil science vocabulary</span>
       <nav aria-label="Main navigation" class="top-nav">
-        <a :href="root" :class="{ active: !['ontology', 'about', 'changelog'].includes(route.view) }" @click="followLink($event, () => go({}))">Browse</a>
+        <a class="browse-link" :href="root" :class="{ active: !['ontology', 'about', 'changelog'].includes(route.view) }" @click="followLink($event, () => go({}))">Browse</a>
         <a :href="routeHref({ view: 'ontology' }, root)" :class="{ active: route.view === 'ontology' }" @click="followLink($event, () => go({ view: 'ontology' }))">Ontology</a>
         <a :href="routeHref({ view: 'about' }, root)" :class="{ active: route.view === 'about' }" @click="followLink($event, () => go({ view: 'about' }))">About</a>
         <a :href="routeHref({ view: 'changelog' }, root)" :class="{ active: route.view === 'changelog' }" @click="followLink($event, () => go({ view: 'changelog' }))">Changelog</a>
@@ -571,4 +579,5 @@ onBeforeUnmount(() => {
     </div>
     <div v-if="toast" class="toast" role="status"><Check :size="16" />{{ toast }}</div>
   </div>
+  <ProjectFooter />
 </template>

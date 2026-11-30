@@ -108,7 +108,9 @@ code, pre { font-family: "Cascadia Code", Consolas, monospace; font-size: 13px; 
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 .skip-link { position: fixed; top: 8px; left: 8px; z-index: 100; transform: translateY(-150%); padding: 10px 16px; background: #fff; border: 2px solid var(--accent); border-radius: 4px; font-weight: 700; }
 .skip-link:focus { transform: translateY(0); }
-.app-shell { height: 100dvh; display: flex; flex-direction: column; overflow: hidden; background: var(--page); }
+/* The browse area fills the window; the project footer follows below it. The small viewport
+   height keeps it steady while mobile browser bars hide and show during page scrolling. */
+.app-shell { height: 100svh; display: flex; flex-direction: column; overflow: hidden; background: var(--page); }
 .masthead { flex: 0 0 60px; padding: 0 24px; display: flex; gap: 20px; align-items: center; background: var(--brand); color: var(--header-text); }
 .masthead :focus-visible { outline-color: var(--header-accent); }
 .brand { color: #fff; font-size: 27px; font-weight: 700; line-height: 1.2; }
@@ -198,6 +200,18 @@ code, pre { font-family: "Cascadia Code", Consolas, monospace; font-size: 13px; 
 .sidebar-footer { display: flex; justify-content: space-between; padding: 10px 20px; color: var(--muted); border-top: 1px solid var(--line); font-size: 13px; }
 .reading-pane { min-width: 0; overflow: auto; padding: 28px 44px 60px; background: #fff; scrollbar-width: thin; container: reading / inline-size; }
 .reading-pane > * { max-width: 1040px; margin-left: auto; margin-right: auto; }
+/* The project footer repeats the header green below the browse area: the white SoilWise logo
+   and the EU emblem's version for dark backgrounds (at least as large as the project logo)
+   on either side of a one-sentence statement. */
+.project-footer { display: grid; grid-template-columns: auto minmax(0,1fr) auto; grid-template-areas: "project text eu"; align-items: center; gap: 12px 32px; padding: 16px 24px; background: var(--brand); color: var(--header-text); font-size: 14px; line-height: 1.5; }
+.project-footer :focus-visible { outline-color: var(--header-accent); }
+.project-footer p { grid-area: text; justify-self: center; max-width: 760px; text-align: center; }
+/* Underlined, because the light green alone differs too little from the white text. */
+.project-footer p a { color: var(--header-accent); text-decoration: underline; }
+.project-footer p a:hover { color: #fff; }
+.project-logo { grid-area: project; line-height: 0; }
+.eu-emblem { grid-area: eu; }
+.project-logo img, .eu-emblem { display: block; height: 40px; width: auto; }
 .concept-navigation { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; margin-bottom: 16px; }
 .breadcrumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; font-size: 15px; color: var(--muted); min-height: 20px; min-width: 0; }
 .breadcrumbs a { color: var(--accent); font-weight: 700; }
@@ -411,6 +425,8 @@ code, pre { font-family: "Cascadia Code", Consolas, monospace; font-size: 13px; 
   .workspace { grid-template-columns: 300px minmax(0,1fr); gap: 12px; padding: 12px; }
   .reading-pane { padding: 24px 28px 50px; }
   .vocabulary-facts { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .project-footer { column-gap: 24px; }
+  .project-logo img, .eu-emblem { height: 34px; }
 }
 @media (max-width: 760px) {
   .masthead { flex-basis: 56px; padding: 0 16px; gap: 12px; }
@@ -454,9 +470,17 @@ code, pre { font-family: "Cascadia Code", Consolas, monospace; font-size: 13px; 
   .suggestion-type { display: block; text-align: left; font-size: 13px; margin-top: 2px; }
   .suggestions li.all-results { display: flex; }
   .toast { font-size: 13px; bottom: 14px; }
+  /* Phones put the two logos above the statement, one at each side. */
+  .project-footer { grid-template-areas: "project . eu" "text text text"; column-gap: 12px; padding: 16px; }
+  .project-logo img, .eu-emblem { height: 32px; }
 }
 @media (max-width: 440px) {
-  /* The five header links fit from about 415px; narrower screens can swipe them. */
+  /* Five header links no longer fit; the SoilVoc name opens the same page as Browse. */
+  .top-nav > a.browse-link { display: none; }
+}
+@media (max-width: 400px) {
+  /* The other four header links fit from 360px; narrower screens can swipe them. */
+  .masthead { gap: 10px; }
   .top-nav { gap: 10px; min-width: 0; overflow-x: auto; scrollbar-width: none; }
   .top-nav > a:not(.icon-button) { font-size: 12px; }
 }

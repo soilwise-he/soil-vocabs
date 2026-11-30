@@ -4,7 +4,7 @@ WORKDIR /build/viewer
 COPY viewer/package.json viewer/package-lock.json viewer/.npmrc ./
 RUN npm ci
 COPY viewer/ ./
-COPY SoilVoc.ttl SoilVoc_augmented.ttl SoilVoc_concepts.csv CITATION.cff LICENSE /build/
+COPY SoilVoc.ttl SoilVoc_augmented.ttl SoilVoc_concepts.csv CITATION.cff LICENSE CHANGELOG.md /build/
 RUN npm run build
 
 FROM python:3.11-slim

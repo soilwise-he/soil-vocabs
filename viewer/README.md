@@ -266,6 +266,11 @@ ten minutes after deployment.
 - A dismissible "What's new" notice for changelog entries the visitor has not seen,
   and a Changelog page, linked from the header, listing every entry, with "New"
   badges on unseen ones. The vocabulary information page links to the latest entry.
+- A slim footer in the header green at the end of the page, across the full width
+  below both the sidebar and the reading pane (scroll past the end to reach it): the
+  white SoilWise project logo and the official EU "Funded by the European Union"
+  emblem (its version for dark backgrounds) on either side of a one-sentence
+  statement with the grant agreement number, linked to its CORDIS record.
 - The page frame appears while the vocabulary loads. The browser reads a gzip copy
   of the snapshot (about one eighth of its size), because GitHub Pages serves Turtle
   uncompressed, and falls back to the plain file.
@@ -385,6 +390,12 @@ benchmark or architecture decision for very large vocabularies.
 - `src/changelog.js`: changelog parsing (shared with the build), the seen-entry marker and dates.
 - `src/components/WhatsNewNotice.vue`, `ChangelogPage.vue` and `InlineText.vue`: the
   notice, the Changelog page and their formatted text.
+- `src/components/ProjectFooter.vue`, `assets/soilwise-logo-white.png` and
+  `assets/funded-by-the-eu-white.png`: the page footer. The white SoilWise logo is made
+  from the colour logo; the EU emblem is the horizontal English version for dark
+  backgrounds from the European Commission's
+  [download centre](https://ec.europa.eu/regional_policy/information-sources/logo-download-center_en),
+  cropped and resized.
 - `src/App.vue`: routes, browsing and details using jskos-vue components.
 - `scripts/prepare.mjs`: copy the source/image, write its gzip copy, calculate its checksum
   and parse `CHANGELOG.md`.
