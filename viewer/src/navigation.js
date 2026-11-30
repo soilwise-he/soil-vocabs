@@ -114,7 +114,7 @@ export function parseRoute(search, namespace, hash = '', pageId = '') {
   }
   const page = Number(params.get('page') || 1)
   return {
-    view: uri ? 'concept' : params.has('q') ? 'search' : ['about', 'ontology'].includes(params.get('view')) ? params.get('view') : 'home',
+    view: uri ? 'concept' : params.has('q') ? 'search' : ['about', 'ontology', 'changelog'].includes(params.get('view')) ? params.get('view') : 'home',
     uri, q: params.get('q') || '', type: params.get('type') || '', path,
     page: Number.isSafeInteger(page) && page > 0 ? page - 1 : 0,
   }

@@ -2,6 +2,7 @@ import { copyFile, mkdir, readFile, writeFile } from 'node:fs/promises'
 import { createHash } from 'node:crypto'
 import { fileURLToPath } from 'node:url'
 import { constants, gzipSync } from 'node:zlib'
+import { parseChangelog } from '../src/changelog.js'
 
 const source = new URL('../data/SoilVoc.ttl', import.meta.url)
 const publicDir = new URL('../public/', import.meta.url)
@@ -20,6 +21,11 @@ for (const file of ['PublicSans-OFL.txt', 'EBGaramond-OFL.txt']) {
 for (const file of ['SoilVoc.ttl', 'SoilVoc_augmented.ttl', 'SoilVoc_concepts.csv', 'CITATION.cff', 'LICENSE']) {
   await copyFile(new URL('../../' + file, import.meta.url), new URL(file, publicDir))
 }
+// The hand-written changelog drives the "What's new" notice and the Changelog page.
+// A malformed entry heading stops the build instead of silently hiding the entry.
+const changelog = parseChangelog(await readFile(new URL('../../CHANGELOG.md', import.meta.url), 'utf8'))
+await writeFile(new URL('data/changelog.json', publicDir), JSON.stringify(changelog) + '\n')
+console.log(`Prepared CHANGELOG.md (${changelog.entries.length} entries, latest ${changelog.entries[0]?.id || 'none'})`)
 await writeFile(new URL('data/manifest.json', publicDir), JSON.stringify({
   source: 'viewer/data/SoilVoc.ttl',
   sha256: createHash('sha256').update(bytes).digest('hex'),

@@ -1,0 +1,92 @@
+# SoilVoc changelog
+
+Important changes to SoilVoc, newest first. Small corrections are left out; the [commit history](https://github.com/soilwise-he/soil-vocabs/commits/main/SoilVoc.ttl) has every change.
+
+## 2026-11-20 — Carbon farming (CRCF), MARVIC and MRV4SOC terms
+
+Added 27 concepts from the EU Carbon Removals and Carbon Farming Regulation and 7 terms used by the MARVIC and MRV4SOC projects. SoilVoc now has 1,606 concepts.
+
+- New top concept *Carbon Removals and Carbon Farming Regulation* with 23 concepts under it, e.g. carbon removal, carbon farming, certification body, certificate of compliance, permanent carbon removal unit and reversal. Agricultural soil emissions, biogenic carbon pool and geological storage of CO₂ went into existing branches. Definitions come from [Regulation (EU) 2024/3012](https://eur-lex.europa.eu/eli/reg/2024/3012/oj).
+- New concepts for MARVIC and MRV4SOC: cropland, grassland, forest land, wetlands, peatlands, pedoclimatic area and below-ground biomass.
+- First links to EuroVoc, the UN Thesaurus, the UNESCO Thesaurus, the STW Thesaurus for Economics, GND and TheSoz, for *peat*, *land use* and *wetlands*.
+- Requested in [issue 75](https://github.com/soilwise-he/soil-vocabs/issues/75) and [issue 76](https://github.com/soilwise-he/soil-vocabs/issues/76).
+
+## 2026-11-05 — Soil Monitoring Law terms
+
+Added 108 concepts from the EU Soil Monitoring Law, 69 of them observable properties for its soil descriptors and indicators. SoilVoc now has 1,572 concepts.
+
+- New terms from [Directive (EU) 2025/2360](https://eur-lex.europa.eu/eli/dir/2025/2360/oj), e.g. contaminant, contaminated site, potentially contaminated site, de-sealing, net sealing, managed soils, natural land and public concerned.
+- New observable properties, e.g. soil arsenic concentration, soil cadmium concentration, mean annual soil sealing area and mean annual net sealing share of Member State area.
+- 6 November: soil properties, soil processes, soil functions, soil threats and six more "soil …" top concepts moved under *soil*, leaving 8 top concepts instead of 18.
+- 6 November: three URIs now match their labels: SOCLoss → SoilOrganicCarbonLoss, SoilNLoss → SoilNitrogenLoss, SoilPLoss → SoilPhosphorusLoss.
+
+## 2026-11-04 — Soil Health BENCHMARKS links and consistent spelling
+
+SoilVoc now links to the Soil Health BENCHMARKS glossary, and its labels consistently use British spelling.
+
+- 18 exact matches and 1 close match to the [Soil Health BENCHMARKS glossary](https://soilhealthbenchmarks.eu/glossary/).
+- Corrected the misspellings *diametre* and *evapouration* (5 concepts) and changed 5 US spellings to British, e.g. soil mineralization → soil mineralisation and disking → discing. These 10 concepts have new URIs; the US spellings stay as alternative labels.
+- Merged the duplicate *soil salinization* into *soil salinisation*.
+
+## 2026-10-15 — Soil classification and soil types from AGROVOC, USDA NALT and FAO
+
+The largest expansion so far: 417 new concepts selected from AGROVOC, USDA NALT and the FAO-UNESCO soil classification. SoilVoc grew from 1,048 to 1,464 concepts.
+
+- Soil classification: the 32 WRB reference soil groups, the 26 FAO-UNESCO (1974) major soil groups and the 12 USDA soil orders, kept apart for each system even where names are the same.
+- Soil types by parent material, landform, ecosystem, climate, land use and chemistry (e.g. granite soils, dune soils, forest soils, arid soils, paddy soils, acid sulphate soils), plus soil horizons, tillage and drainage practices, erosion types, clay minerals and soil pollutants.
+- Alternative labels went from 172 to 426 and definitions from 782 to 999.
+- Links to other vocabularies went from 1,424 to 2,372, mainly to AGROVOC and USDA NALT. On 26 October, 134 more close matches followed, mostly to the INRAE Thesaurus and GEMET.
+- Renamed, with new URIs: peat decompostion → peat decomposition, salinisation → soil salinisation, soil contaminants → soil pollutants. Removed: microorganisms.
+
+## 2026-09-21 — Soil physics definitions and more observable properties
+
+Added about 330 definitions and marked 135 more GloSIS soil properties as observable properties.
+
+- Definitions went from 452 to 782. Most of the new ones (300) come from the textbook *Principles of Soil Physics* (Lal and Shukla, 2004); the rest come from the Soil Property and Process Ontology and GloSIS.
+- Observable properties went from 57 to 192.
+
+## 2026-03-24 — Persistent W3ID identifiers
+
+SoilVoc concepts moved to the persistent namespace `https://w3id.org/eusoilvoc#`. This version, with 1,048 concepts, was published as release v0.1.0 on 23 April 2026.
+
+- Concept URIs changed from `https://soilwise-he.github.io/soil-health#…` (briefly `https://soilwise-he.github.io/soil-vocabs#…` from 10 March) to `https://w3id.org/eusoilvoc#…`. Local names stayed the same, e.g. `…#Soil`.
+- Concepts shared with the Soil Health Knowledge Graph now link to it: 121 exact and 10 close matches.
+- Removed 13 concepts: electric conductivity, rooting depth, soil nitrogen contents, soil organic carbon contents, soil phosphorus contents, soil textural classes, stone contents, water runoff, acidifiers, soil anion contents, soil cation contents, derived soil properties and observable soil properties.
+- 26 March: soil nutrients moved under soil chemical properties.
+- 14 April: definitions are stored with `rdf:value` instead of `schema:text`.
+
+## 2026-03-05 — Observable properties and procedures
+
+Soil properties and the procedures that measure them are now typed with the SOSA ontology, so data users can tell what is observed from how it is measured.
+
+- 57 GloSIS soil properties are typed `sosa:ObservableProperty` and 249 GloSIS procedures are typed `sosa:Procedure`.
+
+## 2026-01-25 — Links to AGROVOC, INRAE, ISO 11074 and GEMET
+
+SoilVoc concepts were linked to matching concepts in four widely used vocabularies.
+
+- 298 exact matches: AGROVOC 120, INRAE Thesaurus 96, GEMET 66, ISO 11074 16.
+- 23 close matches: AGROVOC 17, INRAE Thesaurus 6.
+
+## 2026-01-22 — One soil-focused hierarchy
+
+Between December 2025 and January 2026, SoilVoc was reorganised into a single hierarchy centred on soil. Concepts from the Soil Health Knowledge Graph were added, general terms removed, duplicates merged and labels harmonised. SoilVoc then had 1,061 concepts.
+
+- Top concepts went from 81 to 18, e.g. soil, soil properties, soil processes, soil functions, soil threats, soil health, ecosystem services and land cover.
+- 72 new concepts, many from the Soil Health Knowledge Graph, e.g. provisioning, regulating and cultural services, habitat provision capacity, nutrient buffering capacity and soil biodiversity loss.
+- 78 concepts removed: duplicates, the upper-level classes of the Soil Property and Process Ontology (e.g. property, process, substance), and general physics and weather terms (e.g. air density, atmospheric pressure, shearing stress, water boiling point, wind velocity).
+- 124 concepts renamed with new URIs, mostly to plural labels, e.g. earthworm → earthworms, coarse fragment → coarse fragments.
+- 329 concepts moved in the hierarchy, and 181 alternative labels added.
+- Definitions can have several sources, each cited. 57 soil properties link to the procedures that measure them (`sosa:hasProcedure`).
+
+## 2025-11-27 — GloSIS soil properties and procedures
+
+Added 475 concepts, 432 of them from GloSIS (Global Soil Information System), including 249 measurement procedures. SoilVoc grew from 592 to 1,067 concepts.
+
+- GloSIS concepts by module: procedures 249, layer and horizon 67, code lists 52, site and plot 39, common 19, surface 5, profile 1.
+- The first 441 definitions, all from GloSIS.
+- Labels switched to British spelling, e.g. soil color → soil colour, fertilizer use → fertiliser use.
+
+## 2025-10-23 — First version
+
+The first SoilVoc, with 592 concepts from the Soil Property and Process Ontology (SPP).

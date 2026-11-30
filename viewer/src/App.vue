@@ -11,6 +11,9 @@ import HighlightedText from './components/HighlightedText.vue'
 import PropertyHeading from './components/PropertyHeading.vue'
 import MappingSection from './components/MappingSection.vue'
 import ConceptComments from './components/ConceptComments.vue'
+import WhatsNewNotice from './components/WhatsNewNotice.vue'
+import ChangelogPage from './components/ChangelogPage.vue'
+import { formatChangeDate, loadChangelog, readSeen, unseenEntries, writeSeen } from './changelog.js'
 import { createCloseMatchLoader } from './close-matches.js'
 import { COMMENTS_REPO } from './comments.js'
 import { loadVocabularyText } from './load-vocabulary.js'
@@ -31,6 +34,28 @@ async function loadPreviews() {
   previews.value = { status: 'loading', records: new Map() }
   try { previews.value = { status: 'ready', records: await fetchPreviews() } }
   catch { previews.value = { status: 'error', records: new Map() } }
+}
+// "What's new": the browser remembers only the newest changelog entry the visitor has
+// seen, and only after they dismiss the notice or open the changelog.
+const changelogSource = `https://github.com/${COMMENTS_REPO}/blob/main/CHANGELOG.md`
+const changelog = shallowRef({ status: 'loading', data: null })
+const seenChange = ref(readSeen()), seenBeforeChangelog = ref(null)
+const changeEntries = computed(() => changelog.value.data?.entries || [])
+const unseenChanges = computed(() => unseenEntries(changeEntries.value, seenChange.value))
+async function fetchChangelog() {
+  changelog.value = { status: 'loading', data: null }
+  try { changelog.value = { status: 'ready', data: await loadChangelog(baseUrl + 'data/changelog.json') } }
+  catch { changelog.value = { status: 'error', data: null } }
+}
+function markChangesSeen() {
+  const newest = changeEntries.value[0]?.id
+  if (!newest || (seenChange.value && seenChange.value >= newest)) return
+  seenChange.value = newest
+  writeSeen(newest)
+}
+function dismissWhatsNew() {
+  markChangesSeen()
+  document.getElementById('content')?.focus({ preventScroll: true })
 }
 const route = ref(parseRoute('', NS.eusoilvoc))
 const query = ref(''), typeFilter = ref(''), sidebarTab = ref('hierarchy'), letter = ref('All'), alphabetLimit = ref(100)
@@ -263,6 +288,15 @@ watch(sidebarTab, async tab => {
   await nextTick()
   revealSelectedRow()
 })
+// Opening the changelog counts as seeing it; its "New" badges use the state from before.
+let changelogVisit = false
+watch([() => route.value.view, changeEntries], ([view, entries]) => {
+  if (view !== 'changelog') { changelogVisit = false; return }
+  if (changelogVisit || !entries.length) return
+  changelogVisit = true
+  seenBeforeChangelog.value = seenChange.value
+  markChangesSeen()
+}, { immediate: true })
 watch(rdfMode, updateRdf)
 watch(mobileSidebar, async open => {
   if (!open) return
@@ -284,6 +318,7 @@ onMounted(async () => {
   window.addEventListener('keydown', handleGlobalKey)
   desktopLayout = window.matchMedia('(min-width: 761px)')
   desktopLayout.addEventListener('change', onDesktopLayoutChange)
+  fetchChangelog()
   try {
     const [source, metaResponse] = await Promise.all([loadVocabularyText(baseUrl), fetch(baseUrl + 'data/manifest.json')])
     if (metaResponse.ok) manifest.value = await metaResponse.json()
@@ -310,9 +345,10 @@ onBeforeUnmount(() => {
       <a class="brand" :href="root" @click="followLink($event, () => go({}))">SoilVoc</a>
       <span class="brand-description">Soil science vocabulary</span>
       <nav aria-label="Main navigation" class="top-nav">
-        <a :href="root" :class="{ active: !['ontology', 'about'].includes(route.view) }" @click="followLink($event, () => go({}))">Browse</a>
+        <a :href="root" :class="{ active: !['ontology', 'about', 'changelog'].includes(route.view) }" @click="followLink($event, () => go({}))">Browse</a>
         <a :href="routeHref({ view: 'ontology' }, root)" :class="{ active: route.view === 'ontology' }" @click="followLink($event, () => go({ view: 'ontology' }))">Ontology</a>
         <a :href="routeHref({ view: 'about' }, root)" :class="{ active: route.view === 'about' }" @click="followLink($event, () => go({ view: 'about' }))">About</a>
+        <a :href="routeHref({ view: 'changelog' }, root)" :class="{ active: route.view === 'changelog' }" @click="followLink($event, () => go({ view: 'changelog' }))">Changelog</a>
         <a class="feedback-link" :href="feedbackUrl" target="_blank" rel="noopener noreferrer" title="Report problems or suggest changes on GitHub">Feedback<ArrowUpRight :size="13" aria-label="Opens GitHub issues" /></a>
         <a class="icon-button" :href="`${baseUrl}data/SoilVoc.ttl`" download title="Download complete vocabulary (Turtle)" aria-label="Download complete vocabulary"><Download :size="21" /></a>
       </nav>
@@ -378,6 +414,8 @@ onBeforeUnmount(() => {
       </aside>
 
       <main class="reading-pane" id="content" tabindex="-1" :inert="mobileSidebar">
+        <WhatsNewNotice v-if="model && route.view !== 'changelog' && unseenChanges.length" :entry="unseenChanges[0]" :count="unseenChanges.length" :href="routeHref({ view: 'changelog' }, root)"
+          @open="go({ view: 'changelog' })" @dismiss="dismissWhatsNew" @navigate="navigate" />
         <div v-if="loading" class="load-screen" aria-live="polite"><h1>Loading SoilVoc</h1><p>Reading the local RDF vocabulary...</p></div>
         <template v-else-if="selected">
           <div v-if="crumbs.length || hierarchyPaths.length > 1" class="concept-navigation">
@@ -485,6 +523,10 @@ onBeforeUnmount(() => {
           <div v-else class="empty-state"><h1>Concept not found</h1><p class="canonical-uri">{{ route.uri }}</p><button class="button primary" @click="go({})">Back to vocabulary</button></div>
         </template>
 
+        <template v-else-if="route.view === 'changelog'">
+          <ChangelogPage :state="changelog" :seen-before="seenBeforeChangelog" :source-url="changelogSource" @navigate="navigate" @retry="fetchChangelog" />
+        </template>
+
         <template v-else-if="route.view === 'about'">
           <div class="page-heading"><h1>About SoilVoc</h1><p>Soil science vocabulary</p></div>
           <div class="property-table"><section class="property-row"><h2>Source file</h2><code>{{ manifest?.source || 'viewer/data/SoilVoc.ttl' }}</code></section><section class="property-row"><h2>RDF statements</h2><span>{{ model.stats.triples.toLocaleString() }}</span></section><section class="property-row"><h2>Source checksum</h2><code class="checksum">{{ manifest?.sha256 }}</code></section></div>
@@ -507,6 +549,10 @@ onBeforeUnmount(() => {
             <section v-if="languageNames.length" class="property-row">
               <PropertyHeading label="Language" description="Languages of the concepts' preferred labels." />
               <span>{{ languageNames.join(', ') }}</span>
+            </section>
+            <section v-if="changeEntries.length" class="property-row">
+              <PropertyHeading label="Latest update" description="The most recent important change recorded in the SoilVoc changelog." />
+              <span><a :href="routeHref({ view: 'changelog' }, root)" @click="followLink($event, () => go({ view: 'changelog' }))"><time :datetime="changeEntries[0].id">{{ formatChangeDate(changeEntries[0].id) }}</time>: {{ changeEntries[0].titleText }}</a></span>
             </section>
             <section class="property-row">
               <PropertyHeading label="Download this vocabulary" description="The data shown in this viewer: the vocabulary with definitions added from exactly matching sources, plus the display ontology." />

@@ -174,6 +174,37 @@ cache is optional at runtime: later RDF updates still work before refreshing it,
 but newly mapped targets show their URIs, and new close matches show that a preview
 has not yet been cached.
 
+### Changelog
+
+The Changelog page (`?view=changelog`) and the "What's new" notice read
+`CHANGELOG.md` at the repository root, which is written by hand. Add each important
+update at the top of that file:
+
+```markdown
+## 2026-11-20 — Short title
+
+One or two sentences for the notice.
+
+- Optional details for the Changelog page.
+```
+
+The date identifies the entry, and the first paragraph is the notice text. Links,
+`code`, `*emphasis*` and `**bold**` are supported; links to SoilVoc concept URIs
+(`https://w3id.org/eusoilvoc#…`) open in the viewer. `npm run dev` and
+`npm run build` parse the file into the ignored `public/data/changelog.json`. A `##`
+heading without a valid date stops the build and names its line. Pushing a changed
+`CHANGELOG.md` to `main` republishes the viewer.
+
+The notice appears at the top of the reading pane when the changelog has an entry
+newer than the newest one the visitor has seen; first-time visitors see only the
+latest entry. The browser stores that date in `localStorage` under
+`soil-vocabs:changelog-seen` (named after this repository, because all soilwise-he
+Pages sites share one origin), and only when the visitor dismisses the notice or
+opens the Changelog page. Nothing is sent to a server. Another browser, a private
+window, cleared site data, or Safari's seven-day limit on script-written storage
+brings the latest notice back. GitHub Pages caching can delay a new notice by up to
+ten minutes after deployment.
+
 ## Implemented Features
 
 - Complete hierarchy combining direct SKOS broader/narrower, SOSA
@@ -219,8 +250,9 @@ has not yet been cached.
   property tooltips, browser back/forward with results-page/scroll restoration,
   native modifier-click links, and a raw Turtle view. Concept addresses are short
   (`/soil-vocabs/Soil`); a branch other than the concept's default one adds its
-  ancestors, such as `?path=Soil/SoilProperties`. Search, About and Ontology use
-  query parameters on the home page, as do resources outside SoilVoc (`?uri=`).
+  ancestors, such as `?path=Soil/SoilProperties`. Search, About, Ontology and
+  Changelog use query parameters on the home page, as do resources outside SoilVoc
+  (`?uri=`).
 - Concept or full-vocabulary downloads as Turtle, JSON-LD and RDF/XML, offered as
   direct links. Concept downloads include outgoing blank-node closure, not all linked concepts.
   Concept Turtle uses only necessary prefixes and readable inline blank nodes,
@@ -231,6 +263,9 @@ has not yet been cached.
   concepts. Label counts count RDF label statements on concepts, not distinct strings.
 - An About page with the source file, statement count, checksum, ontology summary
   and workflow image; mobile navigation; and a header Feedback link to GitHub issues.
+- A dismissible "What's new" notice for changelog entries the visitor has not seen,
+  and a Changelog page, linked from the header, listing every entry, with "New"
+  badges on unseen ones. The vocabulary information page links to the latest entry.
 - The page frame appears while the vocabulary loads. The browser reads a gzip copy
   of the snapshot (about one eighth of its size), because GitHub Pages serves Turtle
   uncompressed, and falls back to the plain file.
@@ -327,7 +362,8 @@ metadata (for example `dcterms:title`, `description`, `publisher`, `creator`,
 hard-code it. The display ontology declares advanced
 relationships, but the viewer shows them only when asserted in the source; it
 does not invent relationships. Local synthetic tests cover generic display data.
-Language switching, dedicated collection/change-history views, a feedback form or
+Language switching, collection views, per-concept change history (the Changelog
+page shows the hand-written `CHANGELOG.md` instead), a feedback form or
 email (the Feedback link opens GitHub issues), editing, REST compatibility and a
 public SPARQL endpoint are not part of this viewer. The optional REST API is
 documented separately in `api/README.md`.
@@ -346,8 +382,12 @@ benchmark or architecture decision for very large vocabularies.
 - `src/components/TermValue.vue`: generic RDF term and blank-node display.
 - `src/components/ValueList.vue`: property values, shortening long lists.
 - `src/components/MappingSection.vue`: mapping rows with cached external labels.
+- `src/changelog.js`: changelog parsing (shared with the build), the seen-entry marker and dates.
+- `src/components/WhatsNewNotice.vue`, `ChangelogPage.vue` and `InlineText.vue`: the
+  notice, the Changelog page and their formatted text.
 - `src/App.vue`: routes, browsing and details using jskos-vue components.
-- `scripts/prepare.mjs`: copy the source/image, write its gzip copy and calculate its checksum.
+- `scripts/prepare.mjs`: copy the source/image, write its gzip copy, calculate its checksum
+  and parse `CHANGELOG.md`.
 - `scripts/concept-pages.mjs`: write a page per concept and `404.html` for short addresses.
 - `scripts/generate_data.py`: regenerate the display snapshot from the augmented vocabulary.
 - `scripts/generate_close_matches.py`: refresh the separate mapping preview cache.
