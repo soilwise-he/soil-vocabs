@@ -1,181 +1,237 @@
-# FAO-UNESCO 1974: the 19 major groups missing from the AGROVOC module.
-# Generated offline by scripts/build_fao_module.py from classification_manifest.json.
-# Definitions: FAO, Key to the FAO Soil Units (1974); whitespace normalized.
+# The 26 major soil groupings of the FAO–UNESCO Soil Map of the World, 1974 Legend.
+# Seven group records retain AGROVOC alignments.
+# AGROVOC labels: FAO AGROVOC, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
+@prefix agrovoc: <http://aims.fao.org/aos/agrovoc/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix eusoilvoc: <https://w3id.org/eusoilvoc#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
-eusoilvoc:AcrisolsFAO a skos:Concept ;
-    skos:altLabel "Acrisol"@en ;
+eusoilvoc:SoilClassificationFAO skos:narrower eusoilvoc:SoilClassificationFAO1974 .
+
+eusoilvoc:SoilClassificationFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf>,
+        <https://www.fao.org/soils-portal/data-hub/soil-classification/fao-legend/key-to-the-fao-soil-units/en/> ;
     skos:broader eusoilvoc:SoilClassificationFAO ;
-    skos:definition [ dcterms:source <https://www.fao.org/soils-portal/data-hub/soil-classification/fao-legend/key-to-the-fao-soil-units/en/> ;
-            rdf:value "Other soils having an argillic B horizon; having a base saturation which is less than 50 percent (by NH4OAc) in at least some part of the B horizon within 125 cm of the surface."@en ] ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "Acrisols"@en .
+    skos:narrower eusoilvoc:MajorSoilGroupingsFAO1974 ;
+    skos:prefLabel "Soil classification FAO 1974"@en .
 
-eusoilvoc:AndosolsFAO a skos:Concept ;
-    skos:altLabel "Andosol"@en ;
-    skos:broader eusoilvoc:SoilClassificationFAO ;
-    skos:definition [ dcterms:source <https://www.fao.org/soils-portal/data-hub/soil-classification/fao-legend/key-to-the-fao-soil-units/en/> ;
-            rdf:value "Other soils having either a mollic or an umbric A horizon possibly overlying a cambic B horizon, or an ochric A horizon and a cambic B horizon; having no other diagnostic horizons (unless buried by 50 cm or more new material); having to a depth of 35 cm or more one or both of: (a) a bulk density (at 1/3-bar water retention) of the fine earth (less than 2 mm) fraction of the soil of less than 0.85 g/cm' and the exchange complex dominated by amorphous material; (b) 60 percent or more vitric volcanic ash, cinders, or other vitric pyroclastic material in the silt, sand and gravel fractions."@en ] ;
+eusoilvoc:MajorSoilGroupingsFAO1974 a skos:Concept ;
+    skos:broader eusoilvoc:SoilClassificationFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "Andosols"@en .
+    skos:narrower eusoilvoc:AcrisolsFAO1974,
+        eusoilvoc:AndosolsFAO1974,
+        eusoilvoc:ArenosolsFAO1974,
+        eusoilvoc:CambisolsFAO1974,
+        eusoilvoc:ChernozemsFAO1974,
+        eusoilvoc:FerralsolsFAO1974,
+        eusoilvoc:FluvisolsFAO1974,
+        eusoilvoc:GleysolsFAO1974,
+        eusoilvoc:GreyzemsFAO1974,
+        eusoilvoc:HistosolsFAO1974,
+        eusoilvoc:KastanozemsFAO1974,
+        eusoilvoc:LithosolsFAO1974,
+        eusoilvoc:LuvisolsFAO1974,
+        eusoilvoc:NitosolsFAO1974,
+        eusoilvoc:PhaeozemsFAO1974,
+        eusoilvoc:PlanosolsFAO1974,
+        eusoilvoc:PodzolsFAO1974,
+        eusoilvoc:PodzoluvisolsFAO1974,
+        eusoilvoc:RankersFAO1974,
+        eusoilvoc:RegosolsFAO1974,
+        eusoilvoc:RendzinasFAO1974,
+        eusoilvoc:SolonchaksFAO1974,
+        eusoilvoc:SolonetzFAO1974,
+        eusoilvoc:VertisolsFAO1974,
+        eusoilvoc:XerosolsFAO1974,
+        eusoilvoc:YermosolsFAO1974 ;
+    skos:prefLabel "Major soil groupings FAO 1974"@en .
 
-eusoilvoc:ArenosolsFAO a skos:Concept ;
-    skos:altLabel "Arenosol"@en ;
-    skos:broader eusoilvoc:SoilClassificationFAO ;
-    skos:definition [ dcterms:source <https://www.fao.org/soils-portal/data-hub/soil-classification/fao-legend/key-to-the-fao-soil-units/en/> ;
-            rdf:value "Soils of coarse texture consisting of albic material occurring over a depth of at least 50 cm from the surface, or showing characteristics of argillic, cambic or oxic B horizons which, however, do not qualify as diagnostic horizons because of the textural requirements; having no diagnostic horizons other than (unless buried by 50 cm or more new material) an ochric A horizon."@en ] ;
+eusoilvoc:AcrisolsFAO1974 a skos:Concept ;
+    skos:altLabel "Acrisols"@en,
+        "Acrisol"@en ;
+    skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "Arenosols"@en .
+    skos:prefLabel "Acrisols FAO 1974"@en .
 
-eusoilvoc:CambisolsFAO a skos:Concept ;
-    skos:altLabel "Cambisol"@en ;
-    skos:broader eusoilvoc:SoilClassificationFAO ;
-    skos:definition [ dcterms:source <https://www.fao.org/soils-portal/data-hub/soil-classification/fao-legend/key-to-the-fao-soil-units/en/> ;
-            rdf:value "Other soils having a cambic B horizon or an umbric A horizon which is more than 25 cm thick."@en ] ;
+eusoilvoc:AndosolsFAO1974 a skos:Concept ;
+    skos:altLabel "Andosols"@en,
+        "Andosol"@en ;
+    skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "Cambisols"@en .
+    skos:prefLabel "Andosols FAO 1974"@en .
 
-eusoilvoc:ChernozemsFAO a skos:Concept ;
-    skos:altLabel "Chernozem"@en ;
-    skos:broader eusoilvoc:SoilClassificationFAO ;
-    skos:definition [ dcterms:source <https://www.fao.org/soils-portal/data-hub/soil-classification/fao-legend/key-to-the-fao-soil-units/en/> ;
-            rdf:value "Other soils having a mollic A horizon with a moist chroma of 2 or less to a depth of at least IS cm; having one or more of the following: a calcic or a gypsic horizon, or concentrations of soft powdery lime within 125 cm of the surface when the weighted average textural class is coarse, within 90 cm for medium textures, within 75 cm for fine textures."@en ] ;
+eusoilvoc:ArenosolsFAO1974 a skos:Concept ;
+    skos:altLabel "Arenosols"@en,
+        "Arenosol"@en ;
+    skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "Chernozems"@en .
+    skos:prefLabel "Arenosols FAO 1974"@en .
 
-eusoilvoc:FerralsolsFAO a skos:Concept ;
-    skos:altLabel "Ferralsol"@en ;
-    skos:broader eusoilvoc:SoilClassificationFAO ;
-    skos:definition [ dcterms:source <https://www.fao.org/soils-portal/data-hub/soil-classification/fao-legend/key-to-the-fao-soil-units/en/> ;
-            rdf:value "Other soils having an oxic B horizon."@en ] ;
+eusoilvoc:CambisolsFAO1974 a skos:Concept ;
+    skos:altLabel "Cambisols"@en,
+        "Cambisol"@en ;
+    skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "Ferralsols"@en .
+    skos:prefLabel "Cambisols FAO 1974"@en .
 
-eusoilvoc:FluvisolsFAO a skos:Concept ;
-    skos:altLabel "Fluvisol"@en ;
-    skos:broader eusoilvoc:SoilClassificationFAO ;
-    skos:definition [ dcterms:source <https://www.fao.org/soils-portal/data-hub/soil-classification/fao-legend/key-to-the-fao-soil-units/en/> ;
-            rdf:value "Other soils developed from recent alluvial deposits, having no diagnostic horizons other than (unless buried by 50 cm or more new material) an ochric or an umbric A horizon, an H horizon, or a sulfuric horizon."@en ] ;
+eusoilvoc:ChernozemsFAO1974 a skos:Concept ;
+    skos:altLabel "Chernozems"@en,
+        "Chernozem"@en ;
+    skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "Fluvisols"@en .
+    skos:prefLabel "Chernozems FAO 1974"@en .
 
-eusoilvoc:GleysolsFAO a skos:Concept ;
-    skos:altLabel "Gleysol"@en ;
-    skos:broader eusoilvoc:SoilClassificationFAO ;
-    skos:definition [ dcterms:source <https://www.fao.org/soils-portal/data-hub/soil-classification/fao-legend/key-to-the-fao-soil-units/en/> ;
-            rdf:value "Other soils showing hydromorphic properties within 50 cm of the surface; having no diagnostic horizons other than (unless buried by 50 cm or more new material) an A horizon, an H horizon, a cambic B horizon, a calcic or a gypsic horizon."@en ] ;
+eusoilvoc:FerralsolsFAO1974 a skos:Concept ;
+    skos:altLabel "Ferralsols"@en,
+        "Ferralsol"@en ;
+    skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "Gleysols"@en .
+    skos:prefLabel "Ferralsols FAO 1974"@en .
 
-eusoilvoc:HistosolsFAO a skos:Concept ;
-    skos:altLabel "Histosol"@en ;
-    skos:broader eusoilvoc:SoilClassificationFAO ;
-    skos:definition [ dcterms:source <https://www.fao.org/soils-portal/data-hub/soil-classification/fao-legend/key-to-the-fao-soil-units/en/> ;
-            rdf:value "Soils having an H horizon of 40 cm or more (60 cm or more if the organic material consists mainly of sphagnum or moss or has a bulk density of less than 0.1) either extending down from the surface or taken cumulatively within the upper 80 cm of the soil; the thickness of the H horizon may be less when it rests on rocks or on fragmental material of which the interstices are filled with organic matter."@en ] ;
+eusoilvoc:FluvisolsFAO1974 a skos:Concept ;
+    skos:altLabel "Fluvisols"@en,
+        "Fluvisol"@en ;
+    skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "Histosols"@en .
+    skos:prefLabel "Fluvisols FAO 1974"@en .
 
-eusoilvoc:KastanozemsFAO a skos:Concept ;
-    skos:altLabel "Kastanozem"@en ;
-    skos:broader eusoilvoc:SoilClassificationFAO ;
-    skos:definition [ dcterms:source <https://www.fao.org/soils-portal/data-hub/soil-classification/fao-legend/key-to-the-fao-soil-units/en/> ;
-            rdf:value "Other soils having a mollic A horizon with a moist chroma of more than 2 to a depth of at least 15 cm. having one or more of the following: a calcic or gypsic horizon, or concentrations of soft powdery lime within 125 cm of the surface when the weighted average textural class is coarse, within 90 cm for medium textures, within 75 cm for fine textures."@en ] ;
+eusoilvoc:GleysolsFAO1974 a skos:Concept ;
+    skos:altLabel "Gleysols"@en,
+        "Gleysol"@en ;
+    skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "Kastanozems"@en .
+    skos:prefLabel "Gleysols FAO 1974"@en .
 
-eusoilvoc:LuvisolsFAO a skos:Concept ;
-    skos:altLabel "Luvisol"@en ;
-    skos:broader eusoilvoc:SoilClassificationFAO ;
-    skos:definition [ dcterms:source <https://www.fao.org/soils-portal/data-hub/soil-classification/fao-legend/key-to-the-fao-soil-units/en/> ;
-            rdf:value "Other soils having an argillic B horizon."@en ] ;
+eusoilvoc:GreyzemsFAO1974 a skos:Concept ;
+    skos:altLabel "greyzems"@en,
+        "greyzem"@en ;
+    skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
+    skos:exactMatch agrovoc:c_3386 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "Luvisols"@en .
+    skos:prefLabel "Greyzems FAO 1974"@en .
 
-eusoilvoc:NitosolsFAO a skos:Concept ;
-    skos:altLabel "Nitosol"@en ;
-    skos:broader eusoilvoc:SoilClassificationFAO ;
-    skos:definition [ dcterms:source <https://www.fao.org/soils-portal/data-hub/soil-classification/fao-legend/key-to-the-fao-soil-units/en/> ;
-            rdf:value "Other soils having an argillic B horizon with a clay distribution where the percentage of clay does not decrease from its maximum amount by as much as 20 percent within 150 cm of the surface; lacking plinthite within 125 cm of the surface; lacking vertic and ferric properties."@en ] ;
+eusoilvoc:HistosolsFAO1974 a skos:Concept ;
+    skos:altLabel "Histosols"@en,
+        "Histosol"@en ;
+    skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "Nitosols"@en .
+    skos:prefLabel "Histosols FAO 1974"@en .
 
-eusoilvoc:PhaeozemsFAO a skos:Concept ;
-    skos:altLabel "Phaeozem"@en ;
-    skos:broader eusoilvoc:SoilClassificationFAO ;
-    skos:definition [ dcterms:source <https://www.fao.org/soils-portal/data-hub/soil-classification/fao-legend/key-to-the-fao-soil-units/en/> ;
-            rdf:value "Other soils having a mollic A horizon."@en ] ;
+eusoilvoc:KastanozemsFAO1974 a skos:Concept ;
+    skos:altLabel "Kastanozems"@en,
+        "Kastanozem"@en ;
+    skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "Phaeozems"@en .
+    skos:prefLabel "Kastanozems FAO 1974"@en .
 
-eusoilvoc:PlanosolsFAO a skos:Concept ;
-    skos:altLabel "Planosol"@en ;
-    skos:broader eusoilvoc:SoilClassificationFAO ;
-    skos:definition [ dcterms:source <https://www.fao.org/soils-portal/data-hub/soil-classification/fao-legend/key-to-the-fao-soil-units/en/> ;
-            rdf:value "Other soils having an albic E horizon overlying a slowly permeable horizon (for example, an argillic or natric B horizon showing an abrupt textural change, a heavy clay, a fragipan) within 125 cm of the surface; showing hydromorphic properties at least in a part of the E horizon."@en ] ;
+eusoilvoc:LithosolsFAO1974 a skos:Concept ;
+    skos:altLabel "lithosols"@en,
+        "lithosol"@en ;
+    skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
+    skos:exactMatch agrovoc:c_4389 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "Planosols"@en .
+    skos:prefLabel "Lithosols FAO 1974"@en .
 
-eusoilvoc:PodzolsFAO a skos:Concept ;
-    skos:altLabel "Podzol"@en ;
-    skos:broader eusoilvoc:SoilClassificationFAO ;
-    skos:definition [ dcterms:source <https://www.fao.org/soils-portal/data-hub/soil-classification/fao-legend/key-to-the-fao-soil-units/en/> ;
-            rdf:value "Other soils having a spodic B horizon."@en ] ;
+eusoilvoc:LuvisolsFAO1974 a skos:Concept ;
+    skos:altLabel "Luvisols"@en,
+        "Luvisol"@en ;
+    skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "Podzols"@en .
+    skos:prefLabel "Luvisols FAO 1974"@en .
 
-eusoilvoc:RegosolsFAO a skos:Concept ;
-    skos:altLabel "Regosol"@en ;
-    skos:broader eusoilvoc:SoilClassificationFAO ;
-    skos:definition [ dcterms:source <https://www.fao.org/soils-portal/data-hub/soil-classification/fao-legend/key-to-the-fao-soil-units/en/> ;
-            rdf:value "Other soils having no diagnostic horizons or none other than (unless buried by 50 cm or more new material) an ochric A horizon."@en ] ;
+eusoilvoc:NitosolsFAO1974 a skos:Concept ;
+    skos:altLabel "Nitosols"@en,
+        "Nitosol"@en ;
+    skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "Regosols"@en .
+    skos:prefLabel "Nitosols FAO 1974"@en .
 
-eusoilvoc:SolonchaksFAO a skos:Concept ;
-    skos:altLabel "Solonchak"@en ;
-    skos:broader eusoilvoc:SoilClassificationFAO ;
-    skos:definition [ dcterms:source <https://www.fao.org/soils-portal/data-hub/soil-classification/fao-legend/key-to-the-fao-soil-units/en/> ;
-            rdf:value "Other soils having high salinity and having no diagnostic horizons other than (unless buried by 50 cm or more new material) an A horizon, an H horizon, a cambic B horizon, a calcic or a gypsic horizon"@en ] ;
+eusoilvoc:PhaeozemsFAO1974 a skos:Concept ;
+    skos:altLabel "Phaeozems"@en,
+        "Phaeozem"@en ;
+    skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "Solonchaks"@en .
+    skos:prefLabel "Phaeozems FAO 1974"@en .
 
-eusoilvoc:SolonetzFAO a skos:Concept ;
-    skos:broader eusoilvoc:SoilClassificationFAO ;
-    skos:definition [ dcterms:source <https://www.fao.org/soils-portal/data-hub/soil-classification/fao-legend/key-to-the-fao-soil-units/en/> ;
-            rdf:value "Other soils having a natric B horizon."@en ] ;
+eusoilvoc:PlanosolsFAO1974 a skos:Concept ;
+    skos:altLabel "Planosols"@en,
+        "Planosol"@en ;
+    skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "Solonetz"@en .
+    skos:prefLabel "Planosols FAO 1974"@en .
 
-eusoilvoc:VertisolsFAO a skos:Concept ;
-    skos:altLabel "Vertisol"@en ;
-    skos:broader eusoilvoc:SoilClassificationFAO ;
-    skos:definition [ dcterms:source <https://www.fao.org/soils-portal/data-hub/soil-classification/fao-legend/key-to-the-fao-soil-units/en/> ;
-            rdf:value "Other soils which, after the upper 20 cm are mixed, have 30 percent or more clay in all horizons to at least 50 cm from the surface; at some period in most years have cracks at least 1 cm wide at a depth of 50 cm, unless irrigated, and have one or more of the following characteristics: gilgai microrelief, intersecting slickensides or wedge-shaped or parallelepiped structural aggregates at some depth between 25 and 100 cm from the surface."@en ] ;
+eusoilvoc:PodzolsFAO1974 a skos:Concept ;
+    skos:altLabel "Podzols"@en,
+        "Podzol"@en ;
+    skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "Vertisols"@en .
+    skos:prefLabel "Podzols FAO 1974"@en .
 
-eusoilvoc:SoilClassificationFAO dcterms:source <https://www.fao.org/soils-portal/data-hub/soil-classification/fao-legend/key-to-the-fao-soil-units/en/> ;
-    skos:narrower eusoilvoc:AcrisolsFAO,
-        eusoilvoc:AndosolsFAO,
-        eusoilvoc:ArenosolsFAO,
-        eusoilvoc:CambisolsFAO,
-        eusoilvoc:ChernozemsFAO,
-        eusoilvoc:FerralsolsFAO,
-        eusoilvoc:FluvisolsFAO,
-        eusoilvoc:GleysolsFAO,
-        eusoilvoc:HistosolsFAO,
-        eusoilvoc:KastanozemsFAO,
-        eusoilvoc:LuvisolsFAO,
-        eusoilvoc:NitosolsFAO,
-        eusoilvoc:PhaeozemsFAO,
-        eusoilvoc:PlanosolsFAO,
-        eusoilvoc:PodzolsFAO,
-        eusoilvoc:RegosolsFAO,
-        eusoilvoc:SolonchaksFAO,
-        eusoilvoc:SolonetzFAO,
-        eusoilvoc:VertisolsFAO .
+eusoilvoc:PodzoluvisolsFAO1974 a skos:Concept ;
+    skos:altLabel "podzoluvisols"@en,
+        "podzoluvisol"@en ;
+    skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
+    skos:exactMatch agrovoc:c_6045 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:prefLabel "Podzoluvisols FAO 1974"@en .
 
+eusoilvoc:RankersFAO1974 a skos:Concept ;
+    skos:altLabel "rankers"@en,
+        "ranker"@en ;
+    skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
+    skos:exactMatch agrovoc:c_6450 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:prefLabel "Rankers FAO 1974"@en .
+
+eusoilvoc:RegosolsFAO1974 a skos:Concept ;
+    skos:altLabel "Regosols"@en,
+        "Regosol"@en ;
+    skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:prefLabel "Regosols FAO 1974"@en .
+
+eusoilvoc:RendzinasFAO1974 a skos:Concept ;
+    skos:altLabel "rendzinas"@en,
+        "rendzina"@en ;
+    skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
+    skos:closeMatch agrovoc:c_6501 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:prefLabel "Rendzinas FAO 1974"@en .
+
+eusoilvoc:SolonchaksFAO1974 a skos:Concept ;
+    skos:altLabel "Solonchaks"@en,
+        "Solonchak"@en ;
+    skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:prefLabel "Solonchaks FAO 1974"@en .
+
+eusoilvoc:SolonetzFAO1974 a skos:Concept ;
+    skos:altLabel "Solonetz"@en ;
+    skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:prefLabel "Solonetz FAO 1974"@en .
+
+eusoilvoc:VertisolsFAO1974 a skos:Concept ;
+    skos:altLabel "Vertisols"@en,
+        "Vertisol"@en ;
+    skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:prefLabel "Vertisols FAO 1974"@en .
+
+eusoilvoc:XerosolsFAO1974 a skos:Concept ;
+    skos:altLabel "xerosols"@en,
+        "xerosol"@en ;
+    skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
+    skos:exactMatch agrovoc:c_8463 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:prefLabel "Xerosols FAO 1974"@en .
+
+eusoilvoc:YermosolsFAO1974 a skos:Concept ;
+    skos:altLabel "yermosols"@en,
+        "yermosol"@en ;
+    skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
+    skos:exactMatch agrovoc:c_8484 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:prefLabel "Yermosols FAO 1974"@en .

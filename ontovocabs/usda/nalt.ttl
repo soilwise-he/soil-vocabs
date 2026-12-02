@@ -12,92 +12,111 @@ eusoilvoc:SoilSalinisation skos:exactMatch nalt:61970 .
 eusoilvoc:SoilSolarisation skos:exactMatch nalt:53677 .
 
 eusoilvoc:AlfisolsUSDA a skos:Concept ;
-    skos:altLabel "Alfisol"@en ;
-    skos:broader eusoilvoc:SoilClassificationUSDA ;
+    skos:altLabel "Alfisols"@en,
+        "Alfisol"@en ;
+    skos:broader eusoilvoc:USDASoilOrders ;
     skos:exactMatch nalt:6336 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "Alfisols"@en .
+    skos:prefLabel "Alfisols USDA"@en .
 
 eusoilvoc:AndisolsUSDA a skos:Concept ;
-    skos:altLabel "Andisol"@en ;
-    skos:broader eusoilvoc:SoilClassificationUSDA ;
+    skos:altLabel "Andisols"@en,
+        "Andisol"@en ;
+    skos:broader eusoilvoc:USDASoilOrders ;
     skos:exactMatch nalt:8668 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "Andisols"@en .
+    skos:prefLabel "Andisols USDA"@en .
 
 eusoilvoc:AridisolsUSDA a skos:Concept ;
-    skos:altLabel "Aridisol"@en ;
-    skos:broader eusoilvoc:SoilClassificationUSDA ;
+    skos:altLabel "Aridisols"@en,
+        "Aridisol"@en ;
+    skos:broader eusoilvoc:USDASoilOrders ;
     skos:exactMatch nalt:12092 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "Aridisols"@en .
+    skos:prefLabel "Aridisols USDA"@en .
 
 eusoilvoc:EntisolsUSDA a skos:Concept ;
-    skos:altLabel "Entisol"@en ;
-    skos:broader eusoilvoc:SoilClassificationUSDA ;
+    skos:altLabel "Entisols"@en,
+        "Entisol"@en ;
+    skos:broader eusoilvoc:USDASoilOrders ;
     skos:exactMatch nalt:11535 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "Entisols"@en .
+    skos:prefLabel "Entisols USDA"@en .
 
 eusoilvoc:GelisolsUSDA a skos:Concept ;
-    skos:altLabel "Gelisol"@en ;
-    skos:broader eusoilvoc:SoilClassificationUSDA ;
+    skos:altLabel "Gelisols"@en,
+        "Gelisol"@en ;
+    skos:broader eusoilvoc:USDASoilOrders ;
     skos:exactMatch nalt:42526 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "Gelisols"@en .
+    skos:prefLabel "Gelisols USDA"@en .
 
 eusoilvoc:HistosolsUSDA a skos:Concept ;
-    skos:altLabel "Histosol"@en ;
-    skos:broader eusoilvoc:SoilClassificationUSDA ;
+    skos:altLabel "Histosols"@en,
+        "Histosol"@en ;
+    skos:broader eusoilvoc:USDASoilOrders ;
     skos:closeMatch nalt:40066 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "Histosols"@en .
+    skos:prefLabel "Histosols USDA"@en .
 
 eusoilvoc:InceptisolsUSDA a skos:Concept ;
-    skos:altLabel "Inceptisol"@en ;
-    skos:broader eusoilvoc:SoilClassificationUSDA ;
+    skos:altLabel "Inceptisols"@en,
+        "Inceptisol"@en ;
+    skos:broader eusoilvoc:USDASoilOrders ;
     skos:exactMatch nalt:10070 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "Inceptisols"@en .
+    skos:prefLabel "Inceptisols USDA"@en .
 
 eusoilvoc:MollisolsUSDA a skos:Concept ;
-    skos:altLabel "Mollisol"@en ;
-    skos:broader eusoilvoc:SoilClassificationUSDA ;
+    skos:altLabel "Mollisols"@en,
+        "Mollisol"@en ;
+    skos:broader eusoilvoc:USDASoilOrders ;
     skos:exactMatch nalt:6020 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "Mollisols"@en .
+    skos:prefLabel "Mollisols USDA"@en .
 
 eusoilvoc:OxisolsUSDA a skos:Concept ;
-    skos:altLabel "Oxisol"@en ;
-    skos:broader eusoilvoc:SoilClassificationUSDA ;
+    skos:altLabel "Oxisols"@en,
+        "Oxisol"@en ;
+    skos:broader eusoilvoc:USDASoilOrders ;
     skos:exactMatch nalt:11617 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "Oxisols"@en .
+    skos:prefLabel "Oxisols USDA"@en .
 
 eusoilvoc:SpodosolsUSDA a skos:Concept ;
-    skos:altLabel "Spodosol"@en ;
-    skos:broader eusoilvoc:SoilClassificationUSDA ;
+    skos:altLabel "Spodosols"@en,
+        "Spodosol"@en ;
+    skos:broader eusoilvoc:USDASoilOrders ;
     skos:definition [ dcterms:source nalt:11601 ;
             rdf:value "Acidic forest soil of low fertility"@en ] ;
     skos:exactMatch nalt:11601 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "Spodosols"@en .
+    skos:prefLabel "Spodosols USDA"@en .
 
 eusoilvoc:UltisolsUSDA a skos:Concept ;
-    skos:altLabel "Ultisol"@en ;
-    skos:broader eusoilvoc:SoilClassificationUSDA ;
+    skos:altLabel "Ultisols"@en,
+        "Ultisol"@en ;
+    skos:broader eusoilvoc:USDASoilOrders ;
     skos:exactMatch nalt:11621 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "Ultisols"@en .
+    skos:prefLabel "Ultisols USDA"@en .
 
 eusoilvoc:VertisolsUSDA a skos:Concept ;
-    skos:altLabel "Vertisol"@en ;
-    skos:broader eusoilvoc:SoilClassificationUSDA ;
+    skos:altLabel "Vertisols"@en,
+        "Vertisol"@en ;
+    skos:broader eusoilvoc:USDASoilOrders ;
     skos:closeMatch nalt:11557 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "Vertisols"@en .
+    skos:prefLabel "Vertisols USDA"@en .
 
-eusoilvoc:SoilClassificationUSDA skos:narrower eusoilvoc:AlfisolsUSDA,
+eusoilvoc:SoilClassificationUSDA skos:narrower eusoilvoc:USDASoilOrders .
+
+eusoilvoc:USDASoilOrders a skos:Concept ;
+    dcterms:source <https://www.nrcs.usda.gov/resources/education-and-teaching-materials/the-twelve-orders-of-soil-taxonomy> ;
+    skos:altLabel "USDA soil order"@en ;
+    skos:broader eusoilvoc:SoilClassificationUSDA ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:narrower eusoilvoc:AlfisolsUSDA,
         eusoilvoc:AndisolsUSDA,
         eusoilvoc:AridisolsUSDA,
         eusoilvoc:EntisolsUSDA,
@@ -108,7 +127,8 @@ eusoilvoc:SoilClassificationUSDA skos:narrower eusoilvoc:AlfisolsUSDA,
         eusoilvoc:OxisolsUSDA,
         eusoilvoc:SpodosolsUSDA,
         eusoilvoc:UltisolsUSDA,
-        eusoilvoc:VertisolsUSDA .
+        eusoilvoc:VertisolsUSDA ;
+    skos:prefLabel "USDA soil orders"@en .
 
 eusoilvoc:AcceleratedErosion a skos:Concept ;
     skos:broader eusoilvoc:SoilErosion ;

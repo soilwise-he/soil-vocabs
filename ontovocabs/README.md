@@ -12,8 +12,9 @@ below-ground biomass; `gemet/gemet.csv` remains the source label list used for m
 The curated [SHKG module](shkg/README.md)
 is `shkg/shkg.ttl`. Their shared [erosion review](soilvoc/EROSION_REVIEW.md)
 records source ownership, mappings and the approved combined hierarchy.
-The [FAO 1974 module](fao/README.md) completes the FAO-UNESCO major-group branch:
-19 groups in `fao/fao.ttl` supplement the seven already declared in AGROVOC.
+The [FAO module](fao/fao.ttl) contains all 26 major soil groupings of the FAO–UNESCO 1974 Legend.
+The [WRB module](wrb/wrb.ttl) contains the 32 Reference Soil Groups of WRB 2014, update 2015.
+Both modules retain the original AGROVOC mappings on the groups that had them.
 
 ## [ISO 11074](https://www.iso.org/standard/83168.html) – Soil Quality Vocabulary
 
