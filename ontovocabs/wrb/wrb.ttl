@@ -1,13 +1,8 @@
-# World Reference Base for Soil Resources, first edition (1998), second edition (2006, first update 2007), third edition (2014, update 2015) and fourth edition (2022, corrected 2024).
-# The AGROVOC English definition records cite IUSS Working Group WRB (2015), WSRR 106.
-# Retained AGROVOC labels and definitions: FAO AGROVOC, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
-
 @prefix agrovoc: <http://aims.fao.org/aos/agrovoc/> .
 @prefix calwrb: <http://stats-class.fao.uniroma2.it/ontologies/WRB#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix eusoilvoc: <https://w3id.org/eusoilvoc#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
-@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
 eusoilvoc:SoilClassificationWRB skos:closeMatch agrovoc:c_89f35c33 ;
@@ -725,31 +720,6 @@ eusoilvoc:SpecifiersWRB2014 a skos:Concept ;
         eusoilvoc:SupraWRB2014,
         eusoilvoc:ThaptoWRB2014 ;
     skos:prefLabel "Specifiers WRB 2014"@en .
-
-# The qualifier predicates come from Caliper's WRB 2014 RDF vocabulary.
-
-calwrb:hasPrincipalQualifier dcterms:source <https://web.archive.org/web/20211019110524id_/https://stats-class.fao.uniroma2.it/caliper/sites/default/files/classifications/WRB2014_update2015.rdf> .
-
-calwrb:hasSupplementaryQualifier dcterms:source <https://web.archive.org/web/20211019110524id_/https://stats-class.fao.uniroma2.it/caliper/sites/default/files/classifications/WRB2014_update2015.rdf> .
-
-eusoilvoc:permitsSpecifier a rdf:Property ;
-    rdfs:label "permits specifier"@en ;
-    rdfs:subPropertyOf skos:semanticRelation ;
-    rdfs:comment "Links a qualifier to a specifier allowed by WRB. Its use for a particular soil depends on the profile and the rules for that qualifier."@en ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=27>,
-        <https://www.fao.org/4/i3794en/I3794en.pdf#page=127> .
-
-eusoilvoc:baseQualifier a rdf:Property ;
-    rdfs:label "base qualifier"@en ;
-    rdfs:subPropertyOf skos:semanticRelation ;
-    rdfs:comment "Links a named subqualifier to the qualifier it refines."@en ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=26> .
-
-eusoilvoc:usesSpecifier a rdf:Property ;
-    rdfs:label "uses specifier"@en ;
-    rdfs:subPropertyOf skos:semanticRelation ;
-    rdfs:comment "Links a named subqualifier to the specifier used to form it."@en ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=26> .
 
 # Specifier codes follow Annex 3. Section 2.4 also explicitly names Proto- for predefined forms.
 
@@ -5753,19 +5723,6 @@ eusoilvoc:RegosolsWRB2014 dcterms:source <https://www.fao.org/4/i3794en/I3794en.
 # WRB 2022. IUSS Working Group WRB (2022), World Reference Base for Soil Resources,
 # 4th edition, corrected 24 September 2024. IUSS, Vienna. Creative Commons Attribution.
 # Group definitions summarise the individual WRB Reference Soil Groups pages.
-
-eusoilvoc:permitsSpecifier dcterms:source <https://wrb.isric.org/files/WRB_fourth_edition_2022-12-18_errata_correction_2024-09-24.pdf#page=26>,
-        <https://wrb.isric.org/files/WRB_fourth_edition_2022-12-18_errata_correction_2024-09-24.pdf#page=27>,
-        <https://wrb.isric.org/files/WRB_fourth_edition_2022-12-18_errata_correction_2024-09-24.pdf#page=28>,
-        <https://wrb.isric.org/files/WRB_fourth_edition_2022-12-18_errata_correction_2024-09-24.pdf#page=29>,
-        <https://wrb.isric.org/files/WRB_fourth_edition_2022-12-18_errata_correction_2024-09-24.pdf#page=127> .
-
-eusoilvoc:baseQualifier dcterms:source <https://wrb.isric.org/files/WRB_fourth_edition_2022-12-18_errata_correction_2024-09-24.pdf#page=26>,
-        <https://wrb.isric.org/files/WRB_fourth_edition_2022-12-18_errata_correction_2024-09-24.pdf#page=29>,
-        <https://wrb.isric.org/files/WRB_fourth_edition_2022-12-18_errata_correction_2024-09-24.pdf#page=127> .
-
-eusoilvoc:usesSpecifier dcterms:source <https://wrb.isric.org/files/WRB_fourth_edition_2022-12-18_errata_correction_2024-09-24.pdf#page=26>,
-        <https://wrb.isric.org/files/WRB_fourth_edition_2022-12-18_errata_correction_2024-09-24.pdf#page=29> .
 
 eusoilvoc:SoilClassificationWRB2022 a skos:Concept ;
     dcterms:source <https://wrb.isric.org/files/WRB_fourth_edition_2022-12-18_errata_correction_2024-09-24.pdf> ;
@@ -12982,15 +12939,6 @@ eusoilvoc:YermicWRB2022 a skos:Concept ;
 # Chapter 3 supplies the RSG-specific links. For this edition the two Caliper predicates
 # represent the published prefix and suffix columns, respectively. Their memberships follow the corrected key.
 
-eusoilvoc:permitsSpecifier dcterms:source <https://www.fao.org/fileadmin/templates/nr/images/resources/pdf_documents/wrb2007_red.pdf#page=20>,
-        <https://www.fao.org/fileadmin/templates/nr/images/resources/pdf_documents/wrb2007_red.pdf#page=119> .
-
-eusoilvoc:baseQualifier dcterms:source <https://www.fao.org/fileadmin/templates/nr/images/resources/pdf_documents/wrb2007_red.pdf#page=109>,
-        <https://www.fao.org/fileadmin/templates/nr/images/resources/pdf_documents/wrb2007_red.pdf#page=119> .
-
-eusoilvoc:usesSpecifier dcterms:source <https://www.fao.org/fileadmin/templates/nr/images/resources/pdf_documents/wrb2007_red.pdf#page=19>,
-        <https://www.fao.org/fileadmin/templates/nr/images/resources/pdf_documents/wrb2007_red.pdf#page=119> .
-
 eusoilvoc:SoilClassificationWRB2006 a skos:Concept ;
     dcterms:source <https://www.fao.org/fileadmin/templates/nr/images/resources/pdf_documents/wrb2007_red.pdf> ;
     skos:altLabel "WRB 2006, first update 2007"@en ;
@@ -17110,29 +17058,6 @@ eusoilvoc:ZootoxicWRB2006 a skos:Concept ;
 
 # WRB 1998. FAO, ISRIC and ISSS, World Reference Base for Soil Resources, World Soil Resources Reports 84, Rome.
 # Chapter 4, Table 4 gives one priority list per RSG. A qualifier's place in an individual name depends on the other applicable qualifiers.
-
-eusoilvoc:hasQualifier a rdf:Property ;
-    rdfs:label "has qualifier"@en ;
-    rdfs:subPropertyOf skos:semanticRelation ;
-    rdfs:comment "Links a reference soil group to a qualifier listed for it in the same edition of WRB."@en ;
-    dcterms:source <https://wrb.isric.org/files/WRB_1998_FAO_Report_84.pdf#page=74>,
-        <https://wrb.isric.org/files/WRB_1998_FAO_Report_84.pdf#page=87> .
-
-calwrb:hasPrincipalQualifier rdfs:subPropertyOf eusoilvoc:hasQualifier .
-
-calwrb:hasSupplementaryQualifier rdfs:subPropertyOf eusoilvoc:hasQualifier .
-
-eusoilvoc:permitsSpecifier dcterms:source <https://wrb.isric.org/files/WRB_1998_FAO_Report_84.pdf#page=74>,
-        <https://wrb.isric.org/files/WRB_1998_FAO_Report_84.pdf#page=77>,
-        <https://wrb.isric.org/files/WRB_1998_FAO_Report_84.pdf#page=85> .
-
-eusoilvoc:baseQualifier dcterms:source <https://wrb.isric.org/files/WRB_1998_FAO_Report_84.pdf#page=74>,
-        <https://wrb.isric.org/files/WRB_1998_FAO_Report_84.pdf#page=85>,
-        <https://wrb.isric.org/files/WRB_1998_FAO_Report_84.pdf#page=99> .
-
-eusoilvoc:usesSpecifier dcterms:source <https://wrb.isric.org/files/WRB_1998_FAO_Report_84.pdf#page=74>,
-        <https://wrb.isric.org/files/WRB_1998_FAO_Report_84.pdf#page=85>,
-        <https://wrb.isric.org/files/WRB_1998_FAO_Report_84.pdf#page=104> .
 
 eusoilvoc:SoilClassificationWRB1998 a skos:Concept ;
     dcterms:source <https://wrb.isric.org/files/WRB_1998_FAO_Report_84.pdf> ;

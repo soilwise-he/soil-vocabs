@@ -1,5 +1,6 @@
 @prefix agrontology: <http://aims.fao.org/aos/agrontology#> .
 @prefix bao: <http://www.bioassayontology.org/bao#> .
+@prefix calwrb: <http://stats-class.fao.uniroma2.it/ontologies/WRB#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix eusoilvoc: <https://w3id.org/eusoilvoc#> .
 @prefix om: <http://www.ontology-of-units-of-measure.org/resource/om-2/> .
@@ -129,6 +130,67 @@ sosa:hasProcedure a rdf:Property ;
 
 sosa:isProcedureFor a rdf:Property ;
 	rdfs:label "is procedure for"@en .
+
+eusoilvoc:hasQualifier a rdf:Property ;
+    rdfs:label "has qualifier"@en ;
+    rdfs:subPropertyOf skos:semanticRelation ;
+    rdfs:comment "Links a reference soil group to a qualifier listed for it in the same edition of WRB."@en ;
+    dcterms:source <https://wrb.isric.org/files/WRB_1998_FAO_Report_84.pdf#page=74>,
+        <https://wrb.isric.org/files/WRB_1998_FAO_Report_84.pdf#page=87> .
+
+calwrb:hasPrincipalQualifier a rdf:Property ;
+    rdfs:label "has principal qualifier"@en ;
+    rdfs:subPropertyOf eusoilvoc:hasQualifier ;
+    dcterms:source <https://web.archive.org/web/20211019110524id_/https://stats-class.fao.uniroma2.it/caliper/sites/default/files/classifications/WRB2014_update2015.rdf> .
+
+calwrb:hasSupplementaryQualifier a rdf:Property ;
+    rdfs:label "has supplementary qualifier"@en ;
+    rdfs:subPropertyOf eusoilvoc:hasQualifier ;
+    dcterms:source <https://web.archive.org/web/20211019110524id_/https://stats-class.fao.uniroma2.it/caliper/sites/default/files/classifications/WRB2014_update2015.rdf> .
+
+eusoilvoc:permitsSpecifier a rdf:Property ;
+    rdfs:label "permits specifier"@en ;
+    rdfs:subPropertyOf skos:semanticRelation ;
+    rdfs:comment "Links a qualifier to a specifier allowed by WRB. Its use for a particular soil depends on the profile and the rules for that qualifier."@en ;
+    dcterms:source <https://wrb.isric.org/files/WRB_1998_FAO_Report_84.pdf#page=74>,
+        <https://wrb.isric.org/files/WRB_1998_FAO_Report_84.pdf#page=77>,
+        <https://wrb.isric.org/files/WRB_1998_FAO_Report_84.pdf#page=85>,
+        <https://www.fao.org/fileadmin/templates/nr/images/resources/pdf_documents/wrb2007_red.pdf#page=20>,
+        <https://www.fao.org/fileadmin/templates/nr/images/resources/pdf_documents/wrb2007_red.pdf#page=119>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=27>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=127>,
+        <https://wrb.isric.org/files/WRB_fourth_edition_2022-12-18_errata_correction_2024-09-24.pdf#page=26>,
+        <https://wrb.isric.org/files/WRB_fourth_edition_2022-12-18_errata_correction_2024-09-24.pdf#page=27>,
+        <https://wrb.isric.org/files/WRB_fourth_edition_2022-12-18_errata_correction_2024-09-24.pdf#page=28>,
+        <https://wrb.isric.org/files/WRB_fourth_edition_2022-12-18_errata_correction_2024-09-24.pdf#page=29>,
+        <https://wrb.isric.org/files/WRB_fourth_edition_2022-12-18_errata_correction_2024-09-24.pdf#page=127> .
+
+eusoilvoc:baseQualifier a rdf:Property ;
+    rdfs:label "base qualifier"@en ;
+    rdfs:subPropertyOf skos:semanticRelation ;
+    rdfs:comment "Links a named subqualifier to the qualifier it refines."@en ;
+    dcterms:source <https://wrb.isric.org/files/WRB_1998_FAO_Report_84.pdf#page=74>,
+        <https://wrb.isric.org/files/WRB_1998_FAO_Report_84.pdf#page=85>,
+        <https://wrb.isric.org/files/WRB_1998_FAO_Report_84.pdf#page=99>,
+        <https://www.fao.org/fileadmin/templates/nr/images/resources/pdf_documents/wrb2007_red.pdf#page=109>,
+        <https://www.fao.org/fileadmin/templates/nr/images/resources/pdf_documents/wrb2007_red.pdf#page=119>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=26>,
+        <https://wrb.isric.org/files/WRB_fourth_edition_2022-12-18_errata_correction_2024-09-24.pdf#page=26>,
+        <https://wrb.isric.org/files/WRB_fourth_edition_2022-12-18_errata_correction_2024-09-24.pdf#page=29>,
+        <https://wrb.isric.org/files/WRB_fourth_edition_2022-12-18_errata_correction_2024-09-24.pdf#page=127> .
+
+eusoilvoc:usesSpecifier a rdf:Property ;
+    rdfs:label "uses specifier"@en ;
+    rdfs:subPropertyOf skos:semanticRelation ;
+    rdfs:comment "Links a named subqualifier to the specifier used to form it."@en ;
+    dcterms:source <https://wrb.isric.org/files/WRB_1998_FAO_Report_84.pdf#page=74>,
+        <https://wrb.isric.org/files/WRB_1998_FAO_Report_84.pdf#page=85>,
+        <https://wrb.isric.org/files/WRB_1998_FAO_Report_84.pdf#page=104>,
+        <https://www.fao.org/fileadmin/templates/nr/images/resources/pdf_documents/wrb2007_red.pdf#page=19>,
+        <https://www.fao.org/fileadmin/templates/nr/images/resources/pdf_documents/wrb2007_red.pdf#page=119>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=26>,
+        <https://wrb.isric.org/files/WRB_fourth_edition_2022-12-18_errata_correction_2024-09-24.pdf#page=26>,
+        <https://wrb.isric.org/files/WRB_fourth_edition_2022-12-18_errata_correction_2024-09-24.pdf#page=29> .
 
 # BAO does not declare this pair owl:inverseOf in its property module.
 # The SML vocabulary explicitly stores and validates both directions.
