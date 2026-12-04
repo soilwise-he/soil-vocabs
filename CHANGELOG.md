@@ -2,6 +2,14 @@
 
 Important changes to SoilVoc, newest first. Small corrections are left out; the [commit history](https://github.com/soilwise-he/soil-vocabs/commits/main/SoilVoc.ttl) has every change.
 
+## 2026-12-04 — FAO and USDA soil horizons
+
+Soil horizons are now kept apart for each system, as soil classifications already are: [soil horizons FAO](https://w3id.org/eusoilvoc#SoilHorizonsFAO) and [soil horizons USDA](https://w3id.org/eusoilvoc#SoilHorizonsUSDA) are new groups under *soil horizons*.
+
+- Added the 10 FAO master horizons and layers (A, B, C, E, H, I, L, O, R and W) from the [INSPIRE FAO horizon master code list](http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue), with their codes and INSPIRE definitions, e.g. *A horizons FAO* and *R layers FAO*. INSPIRE takes them from the FAO *Guidelines for soil description* (2006).
+- The eight horizons that came from AGROVOC in the 15 October expansion originate in USDA NALT. They are now USDA concepts with new URIs: A, B, C and E horizons, organic horizons, diagnostic horizons, spodic horizons and hardpans, e.g. *A horizons* → *A horizons USDA*. The old labels remain alternative labels.
+- *Spodic horizons USDA* no longer has AGROVOC's WRB definition, and its AGROVOC link is now a close match.
+
 ## 2026-12-04 — Soil Monitoring Law measurement and estimation procedures
 
 SoilVoc now links 36 observable properties to 22 procedures for measuring or estimating soil descriptors under [Annex II, Part B of the EU Soil Monitoring Law](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32025L2360#page=45).

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-04T09:26:46.747623+00:00",
-  "vocabularySha256": "6371546d4bfd9dde93f22b0e48b1e111dee338a3687146d9439e2f72333844c0",
+  "retrievedAt": "2026-12-04T17:17:11.582055+00:00",
+  "vocabularySha256": "6b9a572889bf13efc14223b9c326b4d62c149730dc0b018279014ea429d8027e",
   "records": {
     "http://aims.fao.org/aos/agrovoc/c_016fddeb": {
       "source": "agrovoc",
@@ -3929,6 +3929,17 @@
           "text": "A horizons"
         }
       ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "http://aims.fao.org/aos/agrovoc/c_47a98f68"
+            }
+          ],
+          "text": "The uppermost zone in the soil profile, from which soluble salts and colloids are leached, and in which organic matter has accumulated. Generally this represents the most fertile soil layer."
+        }
+      ],
       "provenance": {
         "endpoint": "https://agrovoc.fao.org/sparql"
       }
@@ -4772,6 +4783,20 @@
           "text": "B horizons"
         }
       ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "http://aims.fao.org/aos/agrovoc/c_6381571a"
+            },
+            {
+              "uri": "https://en.wikipedia.org/wiki/Soil_horizon#B_horizon"
+            }
+          ],
+          "text": "B horizons form below an O, A, or E horizon and they have undergone sufficient changes during soil genesis, such that the properties of their original parent material are no longer discernible."
+        }
+      ],
       "provenance": {
         "endpoint": "https://agrovoc.fao.org/sparql"
       }
@@ -5019,6 +5044,20 @@
         {
           "language": "en",
           "text": "spodic horizons"
+        }
+      ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "http://aims.fao.org/aos/agrovoc/c_6843b260"
+            },
+            {
+              "uri": "http://www.fao.org/docrep/w8594e/w8594e09.htm#spodic%20horizon"
+            }
+          ],
+          "text": "The spodic horizon (from Gr. spodos, wood ash) is a dark coloured subsurface horizon which contains illuvial amorphous substances composed of organic matter and aluminium, with or without iron. "
         }
       ],
       "provenance": {
@@ -7380,6 +7419,20 @@
         {
           "language": "en",
           "text": "E horizons"
+        }
+      ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "http://aims.fao.org/aos/agrovoc/c_f4fd14d8"
+            },
+            {
+              "uri": "https://en.wikipedia.org/wiki/Soil_horizon"
+            }
+          ],
+          "text": "E (short for eluviated), is most commonly used to label a horizon that has been significantly leached of clay, iron, and aluminum oxides, which leaves a concentration of resistant minerals, such as quartz, in the sand and silt sizes. "
         }
       ],
       "provenance": {
@@ -13359,6 +13412,7 @@
           "text": "B horizons"
         }
       ],
+      "definitions": [],
       "provenance": {
         "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
       }
@@ -13407,6 +13461,7 @@
           "text": "A horizons"
         }
       ],
+      "definitions": [],
       "provenance": {
         "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
       }
@@ -15813,6 +15868,7 @@
           "text": "E horizons"
         }
       ],
+      "definitions": [],
       "provenance": {
         "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
       }
@@ -20049,6 +20105,7 @@
           "text": "organic horizons"
         }
       ],
+      "definitions": [],
       "provenance": {
         "file": "ontovocabs/shkg/soil_health_KG.ttl",
         "sha256": "116b9bc37e86ff500f913c8d29351e589675d4ef2b5d99f4eed2ba72c2c97e23"

@@ -2195,10 +2195,10 @@ eusoilvoc:hydraulicConductivityProcedure-KSat_calcul-ptf a skos:Concept,
         sosa:Procedure ;
     dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1> ;
     skos:altLabel "pedotransfer estimation of saturated hydraulic conductivity"@en ;
-    skos:definition [ dcterms:source glosis_proc:hydraulicConductivityProcedure-KSat_calcul-ptf ;
-            rdf:value "Saturated hydraulic conductivity."@en ],
-        [ dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1> ;
-            rdf:value "Estimate saturated hydraulic conductivity at a sampling point from soil properties such as texture, bulk density and organic carbon, using a pedotransfer function."@en ] ;
+    skos:definition [ dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1> ;
+            rdf:value "Estimate saturated hydraulic conductivity at a sampling point from soil properties such as texture, bulk density and organic carbon, using a pedotransfer function."@en ],
+        [ dcterms:source glosis_proc:hydraulicConductivityProcedure-KSat_calcul-ptf ;
+            rdf:value "Saturated hydraulic conductivity."@en ] ;
     skos:exactMatch glosis_proc:hydraulicConductivityProcedure-KSat_calcul-ptf ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
     skos:prefLabel "KSat_calcul-ptf"@en ;
@@ -5093,17 +5093,17 @@ eusoilvoc:SoilHealth a skos:Concept ;
     skos:closeMatch agrovoc:c_a9645d28,
         nalt:35826 ;
     skos:definition [ dcterms:source benchmarks:4036 ;
-            rdf:value "Soil health is the ability of a soil, at a specified point in time, to function as a vital living system, within natural or managed ecosystem boundaries and land-use boundaries, to sustain plant and animal productivity and health, maintain or enhance water and air quality and to further provide ecosystem services in the long-term without (increased) trade-offs between ecosystem services."@en ],
-        [ dcterms:source benchmarks:4036 ;
             rdf:value "The physical, chemical and biological condition of the soil determining its capacity to function as a vital living system and to provide ecosystem services."@en ],
-        [ dcterms:source she:SoilHealth ;
-            rdf:value "The definition of soil quality and soil health is the capacity of a soil to function within ecosystems and land-use boundaries to sustain biological productivity, maintain environmental quality, and promote plant and animal health."@en ],
+        [ dcterms:source benchmarks:4036 ;
+            rdf:value "Soil health is the ability of a soil, at a specified point in time, to function as a vital living system, within natural or managed ecosystem boundaries and land-use boundaries, to sustain plant and animal productivity and health, maintain or enhance water and air quality and to further provide ecosystem services in the long-term without (increased) trade-offs between ecosystem services."@en ],
         [ dcterms:source she:SoilHealth ;
             rdf:value "Soil health is defined as the actual capacity of a soil to perform its core functions and to provide ecosystem services."@en ],
-        [ dcterms:source <https://doi.org/10.2800/956606> ;
-            rdf:value "Soil health is the level to which soil functions are fulfilled."@en ],
+        [ dcterms:source she:SoilHealth ;
+            rdf:value "The definition of soil quality and soil health is the capacity of a soil to function within ecosystems and land-use boundaries to sustain biological productivity, maintain environmental quality, and promote plant and animal health."@en ],
         [ dcterms:source <https://eur-lex.europa.eu/eli/dir/2025/2360/oj> ;
-            rdf:value "The physical, chemical and biological condition of soil, determining its capacity to function as a vital living system and to provide ecosystem services"@en ] ;
+            rdf:value "The physical, chemical and biological condition of soil, determining its capacity to function as a vital living system and to provide ecosystem services"@en ],
+        [ dcterms:source <https://doi.org/10.2800/956606> ;
+            rdf:value "Soil health is the level to which soil functions are fulfilled."@en ] ;
     skos:exactMatch inrae:c_2d69fde2,
         benchmarks:4036,
         she:SoilHealth ;
@@ -5720,21 +5720,6 @@ unit:KiloM2 a qudt:Unit ;
     qudt:symbol "km²" ;
     rdfs:isDefinedBy unit:KiloM2 .
 
-eusoilvoc:AHorizons a skos:Concept ;
-    skos:altLabel "A horizon"@en ;
-    skos:broader eusoilvoc:SoilHorizons ;
-    skos:broaderTransitive eusoilvoc:Soil,
-        eusoilvoc:SoilDescription,
-        eusoilvoc:SoilHorizons,
-        eusoilvoc:SoilMorphologicalFeatures ;
-    skos:definition [ dcterms:source agrovoc:c_47a98f68 ;
-            rdf:value "The uppermost zone in the soil profile, from which soluble salts and colloids are leached, and in which organic matter has accumulated. Generally this represents the most fertile soil layer."@en ] ;
-    skos:exactMatch agrovoc:c_47a98f68,
-        nalt:1556 ;
-    skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "A horizons"@en ;
-    eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilHorizons .
-
 eusoilvoc:AerationPorosity a skos:Concept ;
     skos:broader eusoilvoc:SoilPorosityIndex ;
     skos:broaderTransitive eusoilvoc:Soil,
@@ -5795,38 +5780,6 @@ eusoilvoc:Arsenic a skos:Concept ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
     skos:prefLabel "arsenic"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilPollutants .
-
-eusoilvoc:BHorizons a skos:Concept ;
-    skos:altLabel "B horizon"@en ;
-    skos:broader eusoilvoc:SoilHorizons ;
-    skos:broaderTransitive eusoilvoc:Soil,
-        eusoilvoc:SoilDescription,
-        eusoilvoc:SoilHorizons,
-        eusoilvoc:SoilMorphologicalFeatures ;
-    skos:definition [ dcterms:source agrovoc:c_6381571a,
-                <https://en.wikipedia.org/wiki/Soil_horizon#B_horizon> ;
-            rdf:value "B horizons form below an O, A, or E horizon and they have undergone sufficient changes during soil genesis, such that the properties of their original parent material are no longer discernible."@en ] ;
-    skos:exactMatch agrovoc:c_6381571a,
-        nalt:14413 ;
-    skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "B horizons"@en ;
-    eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilHorizons .
-
-eusoilvoc:CHorizons a skos:Concept ;
-    skos:altLabel "C horizon"@en ;
-    skos:broader eusoilvoc:SoilHorizons ;
-    skos:broaderTransitive eusoilvoc:Soil,
-        eusoilvoc:SoilDescription,
-        eusoilvoc:SoilHorizons,
-        eusoilvoc:SoilMorphologicalFeatures ;
-    skos:definition [ dcterms:source agrovoc:c_016fddeb,
-                <https://en.wikipedia.org/wiki/Soil_horizon> ;
-            rdf:value "The C horizon (parent material) is below the B Horizon. This layer is little affected by soil-forming processes and they thus have a lack of pedological development."@en ] ;
-    skos:exactMatch agrovoc:c_016fddeb,
-        nalt:20702 ;
-    skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "C horizons"@en ;
-    eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilHorizons .
 
 eusoilvoc:CationExchange a skos:Concept ;
     skos:broader eusoilvoc:IonExchange ;
@@ -6013,22 +5966,6 @@ eusoilvoc:DispersionRatio a skos:Concept ;
     skos:prefLabel "dispersion ratio"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilStructureIndirectIndex .
 
-eusoilvoc:EHorizons a skos:Concept ;
-    skos:altLabel "E horizon"@en ;
-    skos:broader eusoilvoc:SoilHorizons ;
-    skos:broaderTransitive eusoilvoc:Soil,
-        eusoilvoc:SoilDescription,
-        eusoilvoc:SoilHorizons,
-        eusoilvoc:SoilMorphologicalFeatures ;
-    skos:definition [ dcterms:source agrovoc:c_f4fd14d8,
-                <https://en.wikipedia.org/wiki/Soil_horizon> ;
-            rdf:value "E (short for eluviated), is most commonly used to label a horizon that has been significantly leached of clay, iron, and aluminum oxides, which leaves a concentration of resistant minerals, such as quartz, in the sand and silt sizes. "@en ] ;
-    skos:exactMatch agrovoc:c_f4fd14d8,
-        nalt:35059 ;
-    skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "E horizons"@en ;
-    eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilHorizons .
-
 eusoilvoc:Emissions a skos:Concept ;
     skos:altLabel "emission"@en ;
     skos:broader eusoilvoc:ExternalFactors ;
@@ -6104,25 +6041,6 @@ eusoilvoc:GullyControl a skos:Concept ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
     skos:prefLabel "gully control"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:ErosionControl .
-
-eusoilvoc:Hardpans a skos:Concept ;
-    skos:altLabel "hardpan"@en ;
-    skos:broader eusoilvoc:SoilHorizons ;
-    skos:broaderTransitive eusoilvoc:Soil,
-        eusoilvoc:SoilDescription,
-        eusoilvoc:SoilHorizons,
-        eusoilvoc:SoilMorphologicalFeatures ;
-    skos:definition [ dcterms:source nalt:213766,
-                "Schwarz, Charles F.; Thor, Edward C.; Elsner, Gary H. 1976. Wildland planning glossary. Gen. Tech. Rep. PSW-13. Berkeley, Calif.: U.S. Department of Agriculture, Forest Service, Pacific Southwest Forest and Range Experiment Station" ;
-            rdf:value "A hardened soil layer in the lower A or in the B horizon caused by cementation of soil particles with organic matter or with materials such as silica or calcium carbonate. The hardness does not change appreciably with changes in moisture content, and pieces of the hard layer do not disintegrate in water."@en ],
-        [ dcterms:source <http://agclass.nal.usda.gov/mtwdk.exe?k=glossary&l=60&w=5862&n=1&s=5&t=2>,
-                agrovoc:c_c27ddf24 ;
-            rdf:value "A hardened soil layer in the lower A or in the B horizon caused by cementation of soil particles with organic matter or with materials such as silica or calcium carbonate. The hardness does not change appreciably with changes in moisture content, and pieces of the hard layer do not disintegrate in water."@en ] ;
-    skos:exactMatch agrovoc:c_c27ddf24,
-        nalt:213766 ;
-    skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "hardpans"@en ;
-    eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilHorizons .
 
 eusoilvoc:IndexBasedOnTextureAndCementingAgents a skos:Concept ;
     skos:altLabel "index based on texture and cementing agent"@en ;
@@ -6543,23 +6461,6 @@ eusoilvoc:NurseryBedPreparation a skos:Concept ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
     skos:prefLabel "nursery bed preparation"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:FieldPreparation .
-
-eusoilvoc:OrganicHorizons a skos:Concept ;
-    skos:altLabel "organic horizon"@en ;
-    skos:broader eusoilvoc:SoilHorizons ;
-    skos:broaderTransitive eusoilvoc:Soil,
-        eusoilvoc:SoilDescription,
-        eusoilvoc:SoilHorizons,
-        eusoilvoc:SoilMorphologicalFeatures ;
-    skos:definition [ dcterms:source agrovoc:c_a4326722,
-                <https://en.wikipedia.org/wiki/Soil_horizon> ;
-            rdf:value "This layer generally forms above the mineral soil or occurs in an organic soil profile. The \"O\" stands for organic matter."@en ] ;
-    skos:exactMatch agrovoc:c_a4326722,
-        nalt:55521,
-        she:OrganicHorizons ;
-    skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "organic horizons"@en ;
-    eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilHorizons .
 
 eusoilvoc:OxalateExtractableOpticalDensity a skos:Concept,
         sosa:ObservableProperty ;
@@ -7848,6 +7749,42 @@ eusoilvoc:Vanadium a skos:Concept ;
     skos:prefLabel "vanadium"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilPollutants .
 
+eusoilvoc:AHorizonsFAO a skos:Concept ;
+    skos:altLabel "A horizon"@en,
+        "A horizons"@en ;
+    skos:broader eusoilvoc:SoilHorizonsFAO ;
+    skos:broaderTransitive eusoilvoc:Soil,
+        eusoilvoc:SoilDescription,
+        eusoilvoc:SoilHorizons,
+        eusoilvoc:SoilHorizonsFAO,
+        eusoilvoc:SoilMorphologicalFeatures ;
+    skos:closeMatch agrovoc:c_47a98f68,
+        nalt:1556 ;
+    skos:definition [ dcterms:source <http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/A> ;
+            rdf:value "These are mineral horizons that formed at the surface or below an O horizon, in which all or much of the original rock structure has been obliterated and which are characterized by one or more of the following: - an accumulation of humified organic matter intimately mixed with the mineral fraction and not displaying properties characteristic of E or B horizons (see below); - properties resulting from cultivation, pasturing, or similar kinds of disturbance; - a morphology that is different from the underlying B or C horizon, resulting from processes related to the surface. If a surface horizon (or epipedon) has properties of both A and E horizons but the dominant feature is an accumulation of humified organic matter, it is designated an A horizon. In some places, where warm and arid climates prevail, the undisturbed surface horizon is less dark than the underlying horizon and contains only small amounts of organic matter. It has a morphology distinct from the C layer, although the mineral fraction may be unaltered or only slightly altered by weathering. Such a horizon is designated A because it is at the surface. Examples of epipedons that may have a different structure or morphology owing to surface processes are Vertisols, soils in pans or playas with little vegetation, and soils in deserts. However, recent alluvial or aeolian deposits that retain fine stratification are not considered to be an A horizon unless cultivated."@en ] ;
+    skos:exactMatch <http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/A> ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "A" ;
+    skos:prefLabel "A horizons FAO"@en ;
+    eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilHorizonsFAO .
+
+eusoilvoc:AHorizonsUSDA a skos:Concept ;
+    skos:altLabel "A horizon"@en,
+        "A horizons"@en ;
+    skos:broader eusoilvoc:SoilHorizonsUSDA ;
+    skos:broaderTransitive eusoilvoc:Soil,
+        eusoilvoc:SoilDescription,
+        eusoilvoc:SoilHorizons,
+        eusoilvoc:SoilHorizonsUSDA,
+        eusoilvoc:SoilMorphologicalFeatures ;
+    skos:definition [ dcterms:source agrovoc:c_47a98f68 ;
+            rdf:value "The uppermost zone in the soil profile, from which soluble salts and colloids are leached, and in which organic matter has accumulated. Generally this represents the most fertile soil layer."@en ] ;
+    skos:exactMatch agrovoc:c_47a98f68,
+        nalt:1556 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:prefLabel "A horizons USDA"@en ;
+    eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilHorizonsUSDA .
+
 eusoilvoc:AgriculturalLime a skos:Concept ;
     skos:broader eusoilvoc:LimingMaterials ;
     skos:broaderTransitive eusoilvoc:InorganicAmendments,
@@ -7909,6 +7846,43 @@ eusoilvoc:AnionExchangeCapacity a skos:Concept ;
     skos:prefLabel "anion exchange capacity"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilChemicalCapacity .
 
+eusoilvoc:BHorizonsFAO a skos:Concept ;
+    skos:altLabel "B horizon"@en,
+        "B horizons"@en ;
+    skos:broader eusoilvoc:SoilHorizonsFAO ;
+    skos:broaderTransitive eusoilvoc:Soil,
+        eusoilvoc:SoilDescription,
+        eusoilvoc:SoilHorizons,
+        eusoilvoc:SoilHorizonsFAO,
+        eusoilvoc:SoilMorphologicalFeatures ;
+    skos:closeMatch agrovoc:c_6381571a,
+        nalt:14413 ;
+    skos:definition [ dcterms:source <http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/B> ;
+            rdf:value "These are horizons that formed below an A, E, H or O horizon, and in which the dominant features are the obliteration of all or much of the original rock structure, together with one or a combination of the following: - illuvial concentration, alone or in combination, of silicate clay, iron, aluminium, humus, carbonates, gypsum or silica; - evidence of removal of carbonates; - residual concentration of sesquioxides; - coatings of sesquioxides that make the horizon conspicuously lower in value, higher in chroma, or redder in hue than overlying and underlying horizons without apparent illuviation of iron; - alteration that forms silicate clay or liberates oxides or both and that forms a granular, blocky or prismatic structure if volume changes accompany changes in moisture content; - brittleness. All kinds of B horizons are, or were originally, subsurface horizons. Included as B horizons are layers of illuvial concentration of carbonates, gypsum or silica that are the result of pedogenetic processes (these layers may or may not be cemented) and brittle layers that have other evidence of alteration, such as prismatic structure or illuvial accumulation of clay. Examples of layers that are not B horizons are: layers in which clay films either coat rock fragments or are on finely stratified unconsolidated sediments, whether the films were formed in place or by illuviation; layers into which carbonates have been illuviated but that are not contiguous to an overlying genetic horizon; and layers with gleying but no other pedogenetic changes."@en ] ;
+    skos:exactMatch <http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/B> ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "B" ;
+    skos:prefLabel "B horizons FAO"@en ;
+    eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilHorizonsFAO .
+
+eusoilvoc:BHorizonsUSDA a skos:Concept ;
+    skos:altLabel "B horizon"@en,
+        "B horizons"@en ;
+    skos:broader eusoilvoc:SoilHorizonsUSDA ;
+    skos:broaderTransitive eusoilvoc:Soil,
+        eusoilvoc:SoilDescription,
+        eusoilvoc:SoilHorizons,
+        eusoilvoc:SoilHorizonsUSDA,
+        eusoilvoc:SoilMorphologicalFeatures ;
+    skos:definition [ dcterms:source agrovoc:c_6381571a,
+                <https://en.wikipedia.org/wiki/Soil_horizon#B_horizon> ;
+            rdf:value "B horizons form below an O, A, or E horizon and they have undergone sufficient changes during soil genesis, such that the properties of their original parent material are no longer discernible."@en ] ;
+    skos:exactMatch agrovoc:c_6381571a,
+        nalt:14413 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:prefLabel "B horizons USDA"@en ;
+    eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilHorizonsUSDA .
+
 eusoilvoc:BarkMulches a skos:Concept ;
     skos:altLabel "bark mulch"@en ;
     skos:broader eusoilvoc:OrganicMulches ;
@@ -7955,6 +7929,41 @@ eusoilvoc:BoundaryTopography a skos:Concept,
     skos:inScheme <https://w3id.org/eusoilvoc> ;
     skos:prefLabel "boundary topography"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilHorizonBoundary .
+
+eusoilvoc:CHorizonsOrLayersFAO a skos:Concept ;
+    skos:altLabel "C horizon or layer"@en,
+        "C horizons or layers"@en ;
+    skos:broader eusoilvoc:SoilHorizonsFAO ;
+    skos:broaderTransitive eusoilvoc:Soil,
+        eusoilvoc:SoilDescription,
+        eusoilvoc:SoilHorizons,
+        eusoilvoc:SoilHorizonsFAO,
+        eusoilvoc:SoilMorphologicalFeatures ;
+    skos:definition [ dcterms:source <http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/C> ;
+            rdf:value "These are horizons or layers, excluding hard bedrock, that are little affected by pedogenetic processes and lack properties of H, O, A, E or B horizons. Most are mineral layers, but some siliceous and calcareous layers, such as shells, coral and diatomaceous earth, are included. The material of C layers may be either like or unlike that from which the solum presumably formed. A C horizon may have been modified even where there is no evidence of pedogenesis. Plant roots can penetrate C horizons, which provide an important growing medium. Included as C layers are sediments, saprolite, and unconsolidated bedrock and other geological materials that commonly slake within 24 hours when air dry or drier chunks are placed in water and when moist can be dug with a spade. Some soils form in material that is already highly weathered, and such material that does not meet the requirements of A, E or B horizons is designated C. Changes not considered pedogenetic are those not related to overlying horizons. Layers having accumulations of silica, carbonates or gypsum, even if indurated, may be included in C horizons unless the layer is obviously affected by pedogenetic processes; then it is a B horizon."@en ] ;
+    skos:exactMatch <http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/C> ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "C" ;
+    skos:prefLabel "C horizons or layers FAO"@en ;
+    eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilHorizonsFAO .
+
+eusoilvoc:CHorizonsUSDA a skos:Concept ;
+    skos:altLabel "C horizon"@en,
+        "C horizons"@en ;
+    skos:broader eusoilvoc:SoilHorizonsUSDA ;
+    skos:broaderTransitive eusoilvoc:Soil,
+        eusoilvoc:SoilDescription,
+        eusoilvoc:SoilHorizons,
+        eusoilvoc:SoilHorizonsUSDA,
+        eusoilvoc:SoilMorphologicalFeatures ;
+    skos:definition [ dcterms:source agrovoc:c_016fddeb,
+                <https://en.wikipedia.org/wiki/Soil_horizon> ;
+            rdf:value "The C horizon (parent material) is below the B Horizon. This layer is little affected by soil-forming processes and they thus have a lack of pedological development."@en ] ;
+    skos:exactMatch agrovoc:c_016fddeb,
+        nalt:20702 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:prefLabel "C horizons USDA"@en ;
+    eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilHorizonsUSDA .
 
 eusoilvoc:CalciticLimeAmendment a skos:Concept ;
     skos:broader eusoilvoc:LimingMaterials ;
@@ -8317,6 +8326,43 @@ eusoilvoc:DuneFixation a skos:Concept ;
     skos:prefLabel "dune fixation"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilStabilisation .
 
+eusoilvoc:EHorizonsFAO a skos:Concept ;
+    skos:altLabel "E horizon"@en,
+        "E horizons"@en ;
+    skos:broader eusoilvoc:SoilHorizonsFAO ;
+    skos:broaderTransitive eusoilvoc:Soil,
+        eusoilvoc:SoilDescription,
+        eusoilvoc:SoilHorizons,
+        eusoilvoc:SoilHorizonsFAO,
+        eusoilvoc:SoilMorphologicalFeatures ;
+    skos:closeMatch agrovoc:c_f4fd14d8,
+        nalt:35059 ;
+    skos:definition [ dcterms:source <http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/E> ;
+            rdf:value "These are mineral horizons in which the main feature is loss of silicate clay, iron, aluminium, or some combination of these, leaving a concentration of sand and silt particles, and in which all or much of the original rock structure has been obliterated. An E horizon is usually, but not necessarily, lighter in colour than an underlying B horizon. In some soils, the colour is that of the sand and silt particles, but in many soils coatings of iron oxides or other compounds mask the colour of the primary particles. An E horizon is most commonly differentiated from an underlying B horizon in the same soil profile: by colour of higher value or lower chroma, or both; by coarser texture; or by a combination of these properties. An E horizon is commonly near the surface, below an O or A horizon and above a B horizon. However, the symbol E may be used without regard to position in the profile for any horizon that meets the requirements and that has resulted from soil genesis."@en ] ;
+    skos:exactMatch <http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/E> ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "E" ;
+    skos:prefLabel "E horizons FAO"@en ;
+    eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilHorizonsFAO .
+
+eusoilvoc:EHorizonsUSDA a skos:Concept ;
+    skos:altLabel "E horizon"@en,
+        "E horizons"@en ;
+    skos:broader eusoilvoc:SoilHorizonsUSDA ;
+    skos:broaderTransitive eusoilvoc:Soil,
+        eusoilvoc:SoilDescription,
+        eusoilvoc:SoilHorizons,
+        eusoilvoc:SoilHorizonsUSDA,
+        eusoilvoc:SoilMorphologicalFeatures ;
+    skos:definition [ dcterms:source agrovoc:c_f4fd14d8,
+                <https://en.wikipedia.org/wiki/Soil_horizon> ;
+            rdf:value "E (short for eluviated), is most commonly used to label a horizon that has been significantly leached of clay, iron, and aluminum oxides, which leaves a concentration of resistant minerals, such as quartz, in the sand and silt sizes. "@en ] ;
+    skos:exactMatch agrovoc:c_f4fd14d8,
+        nalt:35059 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:prefLabel "E horizons USDA"@en ;
+    eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilHorizonsUSDA .
+
 eusoilvoc:Enchytraeidae a skos:Concept ;
     skos:broader eusoilvoc:SoilMesofauna ;
     skos:broaderTransitive eusoilvoc:Soil,
@@ -8577,6 +8623,44 @@ eusoilvoc:GypsumWeight a skos:Concept,
     skos:prefLabel "gypsum weight"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:Gypsum .
 
+eusoilvoc:HHorizonsOrLayersFAO a skos:Concept ;
+    skos:altLabel "H horizon or layer"@en,
+        "H horizons or layers"@en ;
+    skos:broader eusoilvoc:SoilHorizonsFAO ;
+    skos:broaderTransitive eusoilvoc:Soil,
+        eusoilvoc:SoilDescription,
+        eusoilvoc:SoilHorizons,
+        eusoilvoc:SoilHorizonsFAO,
+        eusoilvoc:SoilMorphologicalFeatures ;
+    skos:definition [ dcterms:source <http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/H> ;
+            rdf:value "These are layers dominated by organic material formed from accumulations of undecomposed or partially decomposed organic material at the soil surface, which may be underwater. All H horizons are saturated with water for prolonged periods, or were once saturated but are now drained artificially. An H horizon may be on top of mineral soils or at any depth beneath the surface if it is buried."@en ] ;
+    skos:exactMatch <http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/H> ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "H" ;
+    skos:prefLabel "H horizons or layers FAO"@en ;
+    eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilHorizonsFAO .
+
+eusoilvoc:HardpansUSDA a skos:Concept ;
+    skos:altLabel "hardpan"@en,
+        "hardpans"@en ;
+    skos:broader eusoilvoc:SoilHorizonsUSDA ;
+    skos:broaderTransitive eusoilvoc:Soil,
+        eusoilvoc:SoilDescription,
+        eusoilvoc:SoilHorizons,
+        eusoilvoc:SoilHorizonsUSDA,
+        eusoilvoc:SoilMorphologicalFeatures ;
+    skos:definition [ dcterms:source nalt:213766,
+                "Schwarz, Charles F.; Thor, Edward C.; Elsner, Gary H. 1976. Wildland planning glossary. Gen. Tech. Rep. PSW-13. Berkeley, Calif.: U.S. Department of Agriculture, Forest Service, Pacific Southwest Forest and Range Experiment Station" ;
+            rdf:value "A hardened soil layer in the lower A or in the B horizon caused by cementation of soil particles with organic matter or with materials such as silica or calcium carbonate. The hardness does not change appreciably with changes in moisture content, and pieces of the hard layer do not disintegrate in water."@en ],
+        [ dcterms:source <http://agclass.nal.usda.gov/mtwdk.exe?k=glossary&l=60&w=5862&n=1&s=5&t=2>,
+                agrovoc:c_c27ddf24 ;
+            rdf:value "A hardened soil layer in the lower A or in the B horizon caused by cementation of soil particles with organic matter or with materials such as silica or calcium carbonate. The hardness does not change appreciably with changes in moisture content, and pieces of the hard layer do not disintegrate in water."@en ] ;
+    skos:exactMatch agrovoc:c_c27ddf24,
+        nalt:213766 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:prefLabel "hardpans USDA"@en ;
+    eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilHorizonsUSDA .
+
 eusoilvoc:HarshConsistence a skos:Concept ;
     skos:broader eusoilvoc:SoilConsistence ;
     skos:broaderTransitive eusoilvoc:Soil,
@@ -8604,6 +8688,23 @@ eusoilvoc:HotWaterExtractableNitrogen a skos:Concept ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
     skos:prefLabel "hot water-extractable nitrogen"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:NitrogenContent .
+
+eusoilvoc:ILayersFAO a skos:Concept ;
+    skos:altLabel "I layer"@en,
+        "I layers"@en ;
+    skos:broader eusoilvoc:SoilHorizonsFAO ;
+    skos:broaderTransitive eusoilvoc:Soil,
+        eusoilvoc:SoilDescription,
+        eusoilvoc:SoilHorizons,
+        eusoilvoc:SoilHorizonsFAO,
+        eusoilvoc:SoilMorphologicalFeatures ;
+    skos:definition [ dcterms:source <http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/I> ;
+            rdf:value "These are ice lenses and wedges that contain at least 75 percent ice (by volume) and that distinctly separate organic or mineral layers in the soil. Ice comes and goes in soils in areas affected by permafrost. Ice bodies in soils can grow to such an extent that they form lenses of wedges that separate entire soil layers. In case such, where ice concentrations occur within the depth of soil description, they can be designated as an I layer. The I symbol is not used in transitional horizon designations."@en ] ;
+    skos:exactMatch <http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/I> ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "I" ;
+    skos:prefLabel "I layers FAO"@en ;
+    eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilHorizonsFAO .
 
 eusoilvoc:ISO11260 a skos:Concept,
         sosa:Procedure ;
@@ -8641,6 +8742,23 @@ eusoilvoc:IndexOfErodibility a skos:Concept ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
     skos:prefLabel "index of erodibility"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilErodibilityIndex .
+
+eusoilvoc:LLayersFAO a skos:Concept ;
+    skos:altLabel "L layer"@en,
+        "L layers"@en ;
+    skos:broader eusoilvoc:SoilHorizonsFAO ;
+    skos:broaderTransitive eusoilvoc:Soil,
+        eusoilvoc:SoilDescription,
+        eusoilvoc:SoilHorizons,
+        eusoilvoc:SoilHorizonsFAO,
+        eusoilvoc:SoilMorphologicalFeatures ;
+    skos:definition [ dcterms:source <http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/L> ;
+            rdf:value "These are sediments deposited in a body of water (subaqueous) composed of both organic and inorganic materials, also known as limnic material. Limnic material is either: (i) deposited by precipitation or through action of aquatic organisms, such as algae or diatoms; or (ii) derived from underwater and floating aquatic plants and subsequently modified by aquatic animals (USDA Soil Survey Staff, 2003). L layers include coprogenous earth or sedimentary peat (mostly organic), diatomaceous earth (mostly siliceous), and marl (mostly calcareous). The L symbol is not used in transitional horizon designations."@en ] ;
+    skos:exactMatch <http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/L> ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "L" ;
+    skos:prefLabel "L layers FAO"@en ;
+    eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilHorizonsFAO .
 
 eusoilvoc:LandUseBareCover a skos:Concept,
         sosa:ObservableProperty ;
@@ -9100,10 +9218,10 @@ eusoilvoc:Nanoplastics a skos:Concept ;
         eusoilvoc:SoilPollutants,
         eusoilvoc:SoilPollution,
         eusoilvoc:SoilThreats ;
-    skos:definition [ dcterms:source nalt:323563 ;
-            rdf:value "Nanoparticles made out of plastic materials."@en ],
-        [ dcterms:source agrovoc:c_f5ac9b8e ;
-            rdf:value "Plastic particles of size ranging from 1 to 100 nanometres (nm) (0.001 µm-0.1 µm)."@en ] ;
+    skos:definition [ dcterms:source agrovoc:c_f5ac9b8e ;
+            rdf:value "Plastic particles of size ranging from 1 to 100 nanometres (nm) (0.001 µm-0.1 µm)."@en ],
+        [ dcterms:source nalt:323563 ;
+            rdf:value "Nanoparticles made out of plastic materials."@en ] ;
     skos:exactMatch agrovoc:c_f5ac9b8e,
         nalt:323563 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
@@ -9153,6 +9271,42 @@ eusoilvoc:NonproteinNitrogenContent a skos:Concept ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
     skos:prefLabel "nonprotein nitrogen content"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:NitrogenContent .
+
+eusoilvoc:OHorizonsOrLayersFAO a skos:Concept ;
+    skos:altLabel "O horizon or layer"@en,
+        "O horizons or layers"@en ;
+    skos:broader eusoilvoc:SoilHorizonsFAO ;
+    skos:broaderTransitive eusoilvoc:Soil,
+        eusoilvoc:SoilDescription,
+        eusoilvoc:SoilHorizons,
+        eusoilvoc:SoilHorizonsFAO,
+        eusoilvoc:SoilMorphologicalFeatures ;
+    skos:definition [ dcterms:source <http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/O> ;
+            rdf:value "These are layers dominated by organic material consisting of undecomposed or partially decomposed litter, such as leaves, needles, twigs, moss and lichens, that has accumulated on the surface; they may be on top of either mineral or organic soils. O horizons are not saturated with water for prolonged periods. The mineral fraction of such material is only a small percentage of the volume of the material and is generally much less than half of the weight. An O layer may be at the surface of a mineral soil or at any depth beneath the surface where it is buried. A horizon formed by illuviation of organic material into mineral subsoil is not an O horizon, although some horizons formed in this manner contain much organic matter."@en ] ;
+    skos:exactMatch <http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/O> ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "O" ;
+    skos:prefLabel "O horizons or layers FAO"@en ;
+    eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilHorizonsFAO .
+
+eusoilvoc:OrganicHorizonsUSDA a skos:Concept ;
+    skos:altLabel "organic horizon"@en,
+        "organic horizons"@en ;
+    skos:broader eusoilvoc:SoilHorizonsUSDA ;
+    skos:broaderTransitive eusoilvoc:Soil,
+        eusoilvoc:SoilDescription,
+        eusoilvoc:SoilHorizons,
+        eusoilvoc:SoilHorizonsUSDA,
+        eusoilvoc:SoilMorphologicalFeatures ;
+    skos:closeMatch she:OrganicHorizons ;
+    skos:definition [ dcterms:source agrovoc:c_a4326722,
+                <https://en.wikipedia.org/wiki/Soil_horizon> ;
+            rdf:value "This layer generally forms above the mineral soil or occurs in an organic soil profile. The \"O\" stands for organic matter."@en ] ;
+    skos:exactMatch agrovoc:c_a4326722,
+        nalt:55521 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:prefLabel "organic horizons USDA"@en ;
+    eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilHorizonsUSDA .
 
 eusoilvoc:OrganomineralComplexes a skos:Concept ;
     skos:altLabel "organomineral complex"@en ;
@@ -9253,6 +9407,23 @@ eusoilvoc:PolygeneticSoilTypes a skos:Concept ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
     skos:prefLabel "polygenetic soil types"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilTypes .
+
+eusoilvoc:RLayersFAO a skos:Concept ;
+    skos:altLabel "R layer"@en,
+        "R layers"@en ;
+    skos:broader eusoilvoc:SoilHorizonsFAO ;
+    skos:broaderTransitive eusoilvoc:Soil,
+        eusoilvoc:SoilDescription,
+        eusoilvoc:SoilHorizons,
+        eusoilvoc:SoilHorizonsFAO,
+        eusoilvoc:SoilMorphologicalFeatures ;
+    skos:definition [ dcterms:source <http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/R> ;
+            rdf:value "These consist of hard bedrock underlying the soil. Granite, basalt, quartzite and indurated limestone or sandstone are examples of bedrock that are designated R. Air-dry or drier chunks of an R layer when placed in water will not slake within 24 hours. The R layer is sufficiently coherent when moist to make hand digging with a spade impractical, although it may be chipped or scraped. Some R layers can be ripped with heavy power equipment. The bedrock may contain cracks, but these are so few and so small that few roots can penetrate. The cracks may be coated or filled with clay or other material."@en ] ;
+    skos:exactMatch <http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/R> ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "R" ;
+    skos:prefLabel "R layers FAO"@en ;
+    eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilHorizonsFAO .
 
 eusoilvoc:ReductionOfSoilWaterRetention a skos:Concept ;
     dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#anx_I> ;
@@ -10260,9 +10431,9 @@ eusoilvoc:SoilQuality a skos:Concept ;
     skos:definition [ dcterms:source benchmarks:soil-quality ;
             rdf:value "The degree to which the inherent properties of a soil facilitate user-defined soil functions. A soil with ‘high soil quality’ can deliver the desired functions, whereas a soil with ‘low soil quality’ can only deliver those functions at sub-optimal rates."@en ],
         [ dcterms:source she:SoilQuality ;
-            rdf:value "Soil quality is defined as the inherent capacity which provides the basic frame within which a soil evolves."@en ],
-        [ dcterms:source she:SoilQuality ;
             rdf:value "The definition of soil quality and soil health is the capacity of a soil to function within ecosystems and land-use boundaries to sustain biological productivity, maintain environmental quality, and promote plant and animal health."@en ],
+        [ dcterms:source she:SoilQuality ;
+            rdf:value "Soil quality is defined as the inherent capacity which provides the basic frame within which a soil evolves."@en ],
         [ dcterms:source gemet:7884 ;
             rdf:value "All current positive or negative properties with regard to soil utilization and soil functions."@en ],
         [ dcterms:source iso11074:3.466 ;
@@ -10881,6 +11052,23 @@ eusoilvoc:Termites a skos:Concept ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
     skos:prefLabel "termites"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilMacrofauna .
+
+eusoilvoc:WLayersFAO a skos:Concept ;
+    skos:altLabel "W layer"@en,
+        "W layers"@en ;
+    skos:broader eusoilvoc:SoilHorizonsFAO ;
+    skos:broaderTransitive eusoilvoc:Soil,
+        eusoilvoc:SoilDescription,
+        eusoilvoc:SoilHorizons,
+        eusoilvoc:SoilHorizonsFAO,
+        eusoilvoc:SoilMorphologicalFeatures ;
+    skos:definition [ dcterms:source <http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/W> ;
+            rdf:value "These are water layers in soils or water submerging soils, either permanently or cyclic within the time frame of 24 hours. Some organic soils float on water. In such cases, the W symbol may be used at the end of the soil description to indicate the floating character. In other cases, shallow water (i.e. water not deeper than 1 m) may cover the soil permanently, as in the case of shallow lakes, or cyclic, as in tidal flats. The symbol W is then used to indicate the depth of submergence at the start of the horizon or layer sequence. The occurrence of tidal water can be indicated by (W)."@en ] ;
+    skos:exactMatch <http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/W> ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "W" ;
+    skos:prefLabel "W layers FAO"@en ;
+    eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilHorizonsFAO .
 
 eusoilvoc:WaterPurification a skos:Concept ;
     skos:broader eusoilvoc:SoilFunctions ;
@@ -13484,25 +13672,6 @@ eusoilvoc:SolubleCationTotal a skos:Concept,
     skos:prefLabel "soluble cation total"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilSolutes .
 
-eusoilvoc:SpodicHorizons a skos:Concept ;
-    skos:altLabel "spodic horizon"@en ;
-    skos:broader eusoilvoc:DiagnosticHorizons,
-        eusoilvoc:SoilHorizons ;
-    skos:broaderTransitive eusoilvoc:DiagnosticHorizons,
-        eusoilvoc:Soil,
-        eusoilvoc:SoilDescription,
-        eusoilvoc:SoilHorizons,
-        eusoilvoc:SoilMorphologicalFeatures ;
-    skos:definition [ dcterms:source agrovoc:c_6843b260,
-                <http://www.fao.org/docrep/w8594e/w8594e09.htm#spodic%20horizon> ;
-            rdf:value "The spodic horizon (from Gr. spodos, wood ash) is a dark coloured subsurface horizon which contains illuvial amorphous substances composed of organic matter and aluminium, with or without iron. "@en ] ;
-    skos:exactMatch agrovoc:c_6843b260,
-        nalt:63390 ;
-    skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "spodic horizons"@en ;
-    eusoilvoc:skosmosHierarchyParent eusoilvoc:DiagnosticHorizons,
-        eusoilvoc:SoilHorizons .
-
 eusoilvoc:StonySoils a skos:Concept ;
     skos:altLabel "stony soil"@en ;
     skos:broader eusoilvoc:TexturalSoilTypes ;
@@ -14190,24 +14359,6 @@ eusoilvoc:CarbonateContents a skos:Concept,
     skos:prefLabel "carbonate contents"@en ;
     sosa:hasProcedure eusoilvoc:ISO10693 ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:Carbonate .
-
-eusoilvoc:DiagnosticHorizons a skos:Concept ;
-    skos:altLabel "diagnostic horizon"@en ;
-    skos:broader eusoilvoc:SoilHorizons ;
-    skos:broaderTransitive eusoilvoc:Soil,
-        eusoilvoc:SoilDescription,
-        eusoilvoc:SoilHorizons,
-        eusoilvoc:SoilMorphologicalFeatures ;
-    skos:definition [ dcterms:source agrovoc:c_29ac0905,
-                <https://en.wikipedia.org/wiki/Soil_horizon#Diagnostic_subsurface_horizons> ;
-            rdf:value "The diagnostic horizons at the soil surface are called epipedons (from the Greek 'epi, \"over\", and pedon, \"soil\"). The presence or absence of these particular diagnostic surface horizons help soil scientists determine the place of a soil within the Soil classification system."@en ] ;
-    skos:exactMatch agrovoc:c_29ac0905,
-        nalt:33019 ;
-    skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:narrower eusoilvoc:SpodicHorizons ;
-    skos:narrowerTransitive eusoilvoc:SpodicHorizons ;
-    skos:prefLabel "diagnostic horizons"@en ;
-    eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilHorizons .
 
 eusoilvoc:EarthwormDiversityInSoil a skos:Concept,
         sosa:ObservableProperty ;
@@ -14962,13 +15113,13 @@ eusoilvoc:SoilLeaching a skos:Concept ;
         eusoilvoc:SoilProcesses,
         eusoilvoc:SoilTransport ;
     skos:closeMatch agrovoc:c_15591 ;
-    skos:definition [ dcterms:source <https://doi.org/10.4324/9780203021231> ;
+    skos:definition [ dcterms:source gemet:11224,
+                "Porteous, A., Dictionary of Environmental Science and Technology - Second Edition, John Wiley & Sons, Chichester, 1996"@en ;
+            rdf:value "The removal of water or any soluble constituents from the soil. Leaching often occurs with soil constituents such as nitrate fertilizers with the result that nitrates end up in potable waters."@en ],
+        [ dcterms:source <https://doi.org/10.4324/9780203021231> ;
             rdf:value "A managed salt-removal process in which water equal to the leaching requirement is applied to a field and allowed to flow through and beyond the root zone to remove excess salts."@en ],
         [ dcterms:source spp:SoilLeaching ;
-            rdf:value "leaching of nutrients and pesticides"@en ],
-        [ dcterms:source gemet:11224,
-                "Porteous, A., Dictionary of Environmental Science and Technology - Second Edition, John Wiley & Sons, Chichester, 1996"@en ;
-            rdf:value "The removal of water or any soluble constituents from the soil. Leaching often occurs with soil constituents such as nitrate fertilizers with the result that nitrates end up in potable waters."@en ] ;
+            rdf:value "leaching of nutrients and pesticides"@en ] ;
     skos:exactMatch spp:SoilLeaching,
         gemet:11224 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
@@ -15281,6 +15432,24 @@ eusoilvoc:SplashErosion a skos:Concept ;
     skos:prefLabel "splash erosion"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:WaterErosion .
 
+eusoilvoc:SpodicHorizonsUSDA a skos:Concept ;
+    skos:altLabel "spodic horizon"@en,
+        "spodic horizons"@en ;
+    skos:broader eusoilvoc:DiagnosticHorizonsUSDA,
+        eusoilvoc:SoilHorizonsUSDA ;
+    skos:broaderTransitive eusoilvoc:DiagnosticHorizonsUSDA,
+        eusoilvoc:Soil,
+        eusoilvoc:SoilDescription,
+        eusoilvoc:SoilHorizons,
+        eusoilvoc:SoilHorizonsUSDA,
+        eusoilvoc:SoilMorphologicalFeatures ;
+    skos:closeMatch agrovoc:c_6843b260 ;
+    skos:exactMatch nalt:63390 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:prefLabel "spodic horizons USDA"@en ;
+    eusoilvoc:skosmosHierarchyParent eusoilvoc:DiagnosticHorizonsUSDA,
+        eusoilvoc:SoilHorizonsUSDA .
+
 eusoilvoc:SpringtailDiversityInSoil a skos:Concept,
         sosa:ObservableProperty ;
     dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#anx_I> ;
@@ -15509,6 +15678,26 @@ eusoilvoc:ConventionalDrainage a skos:Concept ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
     skos:prefLabel "conventional drainage"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilDrainage .
+
+eusoilvoc:DiagnosticHorizonsUSDA a skos:Concept ;
+    skos:altLabel "diagnostic horizon"@en,
+        "diagnostic horizons"@en ;
+    skos:broader eusoilvoc:SoilHorizonsUSDA ;
+    skos:broaderTransitive eusoilvoc:Soil,
+        eusoilvoc:SoilDescription,
+        eusoilvoc:SoilHorizons,
+        eusoilvoc:SoilHorizonsUSDA,
+        eusoilvoc:SoilMorphologicalFeatures ;
+    skos:definition [ dcterms:source agrovoc:c_29ac0905,
+                <https://en.wikipedia.org/wiki/Soil_horizon#Diagnostic_subsurface_horizons> ;
+            rdf:value "The diagnostic horizons at the soil surface are called epipedons (from the Greek 'epi, \"over\", and pedon, \"soil\"). The presence or absence of these particular diagnostic surface horizons help soil scientists determine the place of a soil within the Soil classification system."@en ] ;
+    skos:exactMatch agrovoc:c_29ac0905,
+        nalt:33019 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:narrower eusoilvoc:SpodicHorizonsUSDA ;
+    skos:narrowerTransitive eusoilvoc:SpodicHorizonsUSDA ;
+    skos:prefLabel "diagnostic horizons USDA"@en ;
+    eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilHorizonsUSDA .
 
 eusoilvoc:EarthwormAbundanceInSoil a skos:Concept,
         sosa:ObservableProperty ;
@@ -16358,10 +16547,10 @@ eusoilvoc:SoilTrafficability a skos:Concept ;
         eusoilvoc:SoilFunctions,
         eusoilvoc:SoilPhysicalProperties,
         eusoilvoc:SoilProperties ;
-    skos:definition [ dcterms:source agrovoc:c_093ee711 ;
-            rdf:value "Characterize the bearing capacity of soil, temporally dependent on the soil moisture. Overload causes unfavorable soil compaction."@en ],
-        [ dcterms:source spp:SoilTrafficability ;
-            rdf:value "ability to withstand vehicular traffic"@en ] ;
+    skos:definition [ dcterms:source spp:SoilTrafficability ;
+            rdf:value "ability to withstand vehicular traffic"@en ],
+        [ dcterms:source agrovoc:c_093ee711 ;
+            rdf:value "Characterize the bearing capacity of soil, temporally dependent on the soil moisture. Overload causes unfavorable soil compaction."@en ] ;
     skos:exactMatch agrovoc:c_093ee711,
         spp:SoilTrafficability ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
@@ -18401,7 +18590,8 @@ eusoilvoc:AcrisolsWRB2006 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2006 .
 
 eusoilvoc:AcrisolsWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=119> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=119>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=197> ;
     calwrb:hasPrincipalQualifier eusoilvoc:AbrupticWRB2014,
         eusoilvoc:AlbicWRB2014,
         eusoilvoc:AnthraquicWRB2014,
@@ -18473,6 +18663,7 @@ eusoilvoc:AcrisolsWRB2014 a skos:Concept ;
             rdf:value "Acrisols have a higher clay content in the subsoil than in the topsoil, as a result of pedogenetic processes (especially clay migration) leading to an argic subsoil horizon. Acrisols have low-activity clays in the argic horizon and a low base saturation in the 50–100 cm depth. Many Acrisols correlate with Red yellow podzolic soils (e.g. Indonesia), Argissolos (Brazil), Kurosols (Australia), Sols ferralitiques fortement ou moyennement désaturés (France) and Ultisols with low-activity clays (United States of America)."@en ] ;
     skos:exactMatch agrovoc:c_101 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "AC" ;
     skos:prefLabel "Acrisols WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014 .
 
@@ -19075,7 +19266,8 @@ eusoilvoc:AlisolsWRB2006 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2006 .
 
 eusoilvoc:AlisolsWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=121> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=121>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=197> ;
     calwrb:hasPrincipalQualifier eusoilvoc:AbrupticWRB2014,
         eusoilvoc:AlbicWRB2014,
         eusoilvoc:AnthraquicWRB2014,
@@ -19149,6 +19341,7 @@ eusoilvoc:AlisolsWRB2014 a skos:Concept ;
             rdf:value "Alisols have a higher clay content in the subsoil than in the topsoil, as a result of pedogenetic processes (especially clay migration) leading to an argic subsoil horizon. Alisols have high-activity clays throughout the argic horizon and a low base saturation in the 50–100 cm depth. They occur predominantly in humid tropical, humid subtropical and humid temperate regions. Many Alisols correlate with Parabraunerden (Germany), Argissolos (Brazil), Ultisols with high-activity clays (United States of America), Kurosols (Australia), and Fersialsols and Sols fersiallitiques très lessivés (France)."@en ] ;
     skos:exactMatch agrovoc:c_479c499a ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "AL" ;
     skos:prefLabel "Alisols WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014 .
 
@@ -19420,7 +19613,8 @@ eusoilvoc:AndosolsWRB2006 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2006 .
 
 eusoilvoc:AndosolsWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=104> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=104>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=197> ;
     calwrb:hasPrincipalQualifier eusoilvoc:AluandicWRB2014,
         eusoilvoc:AnthraquicWRB2014,
         eusoilvoc:CalcicWRB2014,
@@ -19492,6 +19686,7 @@ eusoilvoc:AndosolsWRB2014 a skos:Concept ;
             rdf:value "Andosols accommodate soils that develop in glass-rich volcanic ejecta under almost any climate (except under hyperarid climate conditions). However, Andosols may also develop in other silicate-rich materials under acid weathering in humid and perhumid climates. Many Andosols belong to Kuroboku (Japan), Andisols (United States of America), Andosols and Vitrisols (France), and Volcanic ash soils (Russia)."@en ] ;
     skos:exactMatch agrovoc:c_404 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "AN" ;
     skos:prefLabel "Andosols WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014 .
 
@@ -19735,7 +19930,8 @@ eusoilvoc:AnthrosolsWRB2006 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2006 .
 
 eusoilvoc:AnthrosolsWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=96> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=197>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=96> ;
     calwrb:hasPrincipalQualifier eusoilvoc:HorticWRB2014,
         eusoilvoc:HydragricWRB2014,
         eusoilvoc:IrragricWRB2014,
@@ -19793,6 +19989,7 @@ eusoilvoc:AnthrosolsWRB2014 a skos:Concept ;
             rdf:value "Anthrosols comprise soils that have been modified profoundly through human activities, such as addition of organic or mineral material, charcoal or household wastes, or irrigation and cultivation. The group includes soils otherwise known as Plaggen soils, Paddy soils, Oasis soils, or Terra Preta de Indio. Many of them correspond to Highly cultivated soils and Anciently irrigated soils (Russia), Terrestrische anthropogene Böden (Germany), Anthroposols (Australia) and Anthrosols (China)."@en ] ;
     skos:exactMatch agrovoc:c_4515b13e ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "AT" ;
     skos:prefLabel "Anthrosols WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014 .
 
@@ -20133,7 +20330,8 @@ eusoilvoc:ArenosolsWRB2006 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2006 .
 
 eusoilvoc:ArenosolsWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=124> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=124>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=197> ;
     calwrb:hasPrincipalQualifier eusoilvoc:AlbicWRB2014,
         eusoilvoc:BrunicWRB2014,
         eusoilvoc:CalcaricWRB2014,
@@ -20203,6 +20401,7 @@ eusoilvoc:ArenosolsWRB2014 a skos:Concept ;
             rdf:value "Arenosols comprise deep sandy soils. This includes soils in residual sands after in situ weathering of usually quartz-rich sediments or rock, and soils in recently deposited sands such as dunes in deserts and beach lands. Corresponding soils in other classification systems include Psamments (United States of America), Sols minéraux bruts and Sols peu évolués (France), Arenic Rudosols/Tenosols (Australia), Psammozems (Russia) and Neossolos (Brazil)."@en ] ;
     skos:exactMatch agrovoc:c_601 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "AR" ;
     skos:prefLabel "Arenosols WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014 .
 
@@ -20581,14 +20780,14 @@ eusoilvoc:Biomass a skos:Concept ;
     skos:definition [ dcterms:source gemet:883,
                 "The Environment Encyclopedia and Directory, Europa Publications Ltd., London, 1994"@en ;
             rdf:value "Biomass refers strictly speaking to the total weight of all the living things in an ecosystem. However, it has come to refer to the amount of plant and crop material that could be produced in an ecosystem for making biofuels and other raw materials used in industry, for example."@en ],
+        [ dcterms:source inrae:c_432,
+                "Adapté de : Fischesser, B., et al. (2017) Le guide illustré de l’écologie. Delachaux et Niestlé [ISBN : 978-2-6030-2527-7]" ;
+            rdf:value "The mass of organic matter in plant and animal communities per unit area or volume, estimated at a given time."@en ],
         [ dcterms:source nalt:15955,
                 "NAL Thesaurus Staff" ;
             rdf:value "The total amount of organic matter present in an organism, population, ecosystem or given area."@en ],
         [ dcterms:source agrovoc:c_926 ;
-            rdf:value "The total weight of all the biological material or the combined mass of all the animals and plants inhabiting a defined area; usually expressed as dry weight per area."@en ],
-        [ dcterms:source inrae:c_432,
-                "Adapté de : Fischesser, B., et al. (2017) Le guide illustré de l’écologie. Delachaux et Niestlé [ISBN : 978-2-6030-2527-7]" ;
-            rdf:value "The mass of organic matter in plant and animal communities per unit area or volume, estimated at a given time."@en ] ;
+            rdf:value "The total weight of all the biological material or the combined mass of all the animals and plants inhabiting a defined area; usually expressed as dry weight per area."@en ] ;
     skos:exactMatch agrovoc:c_926,
         spp:Biomass,
         inrae:c_432,
@@ -21241,7 +21440,8 @@ eusoilvoc:CalcisolsWRB2006 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2006 .
 
 eusoilvoc:CalcisolsWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=117> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=117>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=197> ;
     calwrb:hasPrincipalQualifier eusoilvoc:CambicWRB2014,
         eusoilvoc:GypsicWRB2014,
         eusoilvoc:HaplicWRB2014,
@@ -21299,6 +21499,7 @@ eusoilvoc:CalcisolsWRB2014 a skos:Concept ;
             rdf:value "Calcisols accommodate soils with substantial accumulation of secondary carbonates. Calcisols are widespread in arid and semi-arid environments, often associated with highly calcareous parent materials. Many Calcisols have formerly been called Desert soils. In the United States of America most of them belong to the Calcids, and in Australia to the Calcarosols. In the Soil Map of the World (FAO–UNESCO, 1971–1981) most of them belong to the Xerosols and to a lesser extent to the Yermosols."@en ] ;
     skos:exactMatch agrovoc:c_ea60e31f ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "CL" ;
     skos:prefLabel "Calcisols WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014 .
 
@@ -21583,7 +21784,8 @@ eusoilvoc:CambisolsWRB2006 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2006 .
 
 eusoilvoc:CambisolsWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=123> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=123>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=197> ;
     calwrb:hasPrincipalQualifier eusoilvoc:AndicWRB2014,
         eusoilvoc:AnthraquicWRB2014,
         eusoilvoc:CalcaricWRB2014,
@@ -21673,6 +21875,7 @@ eusoilvoc:CambisolsWRB2014 a skos:Concept ;
             rdf:value "Cambisols combine soils with at least an incipient subsurface soil formation. Transformation of parent material is evident from structure formation and mostly brownish discoloration, increasing clay percentage, and/or carbonate removal. Other soil classification systems refer to many Cambisols as Braunerden and Terrae fuscae (Germany), Sols bruns (France), burozems (Russia) and Tenosols (Australia). The name Cambisols was coined for the Soil Map of the World (FAO–UNESCO, 1971–1981) and later adopted by Brazil (Cambissolos). In the United States of America they were formerly called Brown soils/Brown forest soils and are now named Inceptisols."@en ] ;
     skos:exactMatch agrovoc:c_1224 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "CM" ;
     skos:prefLabel "Cambisols WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014 .
 
@@ -21897,7 +22100,8 @@ eusoilvoc:ChernozemsWRB2006 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2006 .
 
 eusoilvoc:ChernozemsWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=111> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=111>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=197> ;
     calwrb:hasPrincipalQualifier eusoilvoc:CalcicWRB2014,
         eusoilvoc:DuricWRB2014,
         eusoilvoc:FluvicWRB2014,
@@ -21958,6 +22162,7 @@ eusoilvoc:ChernozemsWRB2014 a skos:Concept ;
             rdf:value "Chernozems accommodate soils with a thick blackish mineral surface layer that is rich in organic matter. The Russian soil scientist V.V. Dokuchaev coined the name Chernozem in 1883 to denote the typical soils of the tall-grass steppes in continental Russia. Many Chernozems correspond to Kalktschernoseme (Germany), Chernosols (France), Eluviated black soils (Canada) and Chernossolos (Brazil). In the United States of America they were formerly called Calcareous black soils and belong now to several Suborders (especially Udolls) of the Mollisols."@en ] ;
     skos:exactMatch agrovoc:c_1533 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "CH" ;
     skos:prefLabel "Chernozems WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014 .
 
@@ -22305,7 +22510,8 @@ eusoilvoc:CryosolsWRB2006 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2006 .
 
 eusoilvoc:CryosolsWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=98> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=197>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=98> ;
     calwrb:hasPrincipalQualifier eusoilvoc:AlicWRB2014,
         eusoilvoc:CalcicWRB2014,
         eusoilvoc:CambicWRB2014,
@@ -22380,6 +22586,7 @@ eusoilvoc:CryosolsWRB2014 a skos:Concept ;
             rdf:value "Cryosols comprise mineral soils formed in a permafrost environment. The subsurface layers (cryic horizon) are permanently frozen, and if present, water occurs in the form of ice. Cryogenic processes are the dominant soil-forming processes in most Cryosols. Cryosols are widely known as Permafrost soils, Cryomorphic soils or Polar desert soils. Other common names for many Cryosols are Gelisols (United States of America) and Cryozems (Russia)."@en ] ;
     skos:exactMatch agrovoc:c_829043c3 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "CR" ;
     skos:prefLabel "Cryosols WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014 .
 
@@ -22652,7 +22859,8 @@ eusoilvoc:DurisolsWRB2006 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2006 .
 
 eusoilvoc:DurisolsWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=115> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=115>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=197> ;
     calwrb:hasPrincipalQualifier eusoilvoc:AcricWRB2014,
         eusoilvoc:AlicWRB2014,
         eusoilvoc:CalcicWRB2014,
@@ -22708,6 +22916,7 @@ eusoilvoc:DurisolsWRB2014 a skos:Concept ;
             rdf:value "Durisols are associated mainly with old surfaces in arid and semi-arid environments and accommodate shallow to moderately deep, moderately well- to well-drained soils that contain cemented secondary silica (SiO2) within 100 cm of the soil surface. Many Durisols are known as Hardpan soils or Duric Kandosols (Australia), Dorbank (South Africa), or Durids (United States of America). In the Soil Map of the World (FAO–UNESCO, 1971–1981) they are the Duripan phases of other soils, e.g. of Calcisols."@en ] ;
     skos:exactMatch agrovoc:c_51ec138f ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "DU" ;
     skos:prefLabel "Durisols WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014 .
 
@@ -24834,7 +25043,8 @@ eusoilvoc:FerralsolsWRB2006 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2006 .
 
 eusoilvoc:FerralsolsWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=108> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=108>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=197> ;
     calwrb:hasPrincipalQualifier eusoilvoc:AcricWRB2014,
         eusoilvoc:FerriticWRB2014,
         eusoilvoc:FolicWRB2014,
@@ -24897,6 +25107,7 @@ eusoilvoc:FerralsolsWRB2014 a skos:Concept ;
             rdf:value "Ferralsols represent the classical, deeply weathered, red or yellow soils of the humid tropics. These soils have diffuse horizon boundaries, a clay assemblage dominated by low-activity clays (mainly kaolinite) and a high content of sesquioxides. Local names usually refer to the colour of the soil. Many Ferralsols are known as Oxisols (United States of America), Latossolos (Brazil), Alítico, Ferrítico and Ferralítico (Cuba), Kandosols (Australia), Sols ferralitiques (France) and Ferralitic soils (Russia)."@en ] ;
     skos:exactMatch agrovoc:c_2858 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "FR" ;
     skos:prefLabel "Ferralsols WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014 .
 
@@ -25346,7 +25557,8 @@ eusoilvoc:FluvisolsWRB2006 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2006 .
 
 eusoilvoc:FluvisolsWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=125> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=125>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=197> ;
     calwrb:hasPrincipalQualifier eusoilvoc:AnofluvicWRB2014,
         eusoilvoc:CalcaricWRB2014,
         eusoilvoc:DolomiticWRB2014,
@@ -25412,6 +25624,7 @@ eusoilvoc:FluvisolsWRB2014 a skos:Concept ;
             rdf:value "Fluvisols accommodate genetically young soils in fluvial, lacustrine or marine deposits. Despite their name, Fluvisols are not restricted to river sediments (Latin fluvius, river); they also occur in lacustrine and marine deposits. Many Fluvisols correlate with Alluvial soils (Russia), Stratic Rudosols (Australia), Fluvents (United States of America), Auenböden (Germany), Neossolos (Brazil), and Sols minéraux bruts d’apport alluvial ou colluvial or Sols peu évolués non climatiques d’apport alluvial ou colluvial 158 World reference base for soil resources 2014 (France). The position of Fluvisols in the key was changed several times during history of FAO and WRB classification systems. The current 3rd edition of WRB puts them further down and shifts some former Fluvisols to other RSGs, especially to Solonchaks and Gleysols."@en ] ;
     skos:exactMatch agrovoc:c_3000 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "FL" ;
     skos:prefLabel "Fluvisols WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014 .
 
@@ -26477,7 +26690,8 @@ eusoilvoc:GleysolsWRB2006 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2006 .
 
 eusoilvoc:GleysolsWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=103> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=103>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=197> ;
     calwrb:hasPrincipalQualifier eusoilvoc:AnthraquicWRB2014,
         eusoilvoc:CalcaricWRB2014,
         eusoilvoc:CalcicWRB2014,
@@ -26562,6 +26776,7 @@ eusoilvoc:GleysolsWRB2014 a skos:Concept ;
             rdf:value "Gleysols comprise soils saturated with groundwater for long enough periods to develop reducing conditions resulting in gleyic properties, including underwater and tidal soils. This pattern is essentially made up of reddish, brownish or yellowish colours at aggregate surfaces and/or in the upper soil layers, in combination with greyish/bluish colours inside the aggregates and/or deeper in the soil. Many underwater soils have only the latter. Gleysols with a thionic horizon or hypersulfidic material (acid sulfate soils) are common. Redox processes may also be caused by upmoving gases, like CO2 or CH4. Common names for many Gleysols are Gley (former Soviet Union), Gleyzems (Russia), Gleye, Marschen, Watten and Unterwasserböden (Germany), Gleissolos (Brazil) and Hydrosols (Australia). In the United States of America many Gleysols belong to Aquic Suborders and Endoaquic Great Groups of various Orders (Aqualfs, Aquents, Aquepts, Aquolls, etc.) or to the Wassents."@en ] ;
     skos:exactMatch agrovoc:c_3276 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "GL" ;
     skos:prefLabel "Gleysols WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014 .
 
@@ -27013,7 +27228,8 @@ eusoilvoc:GypsisolsWRB2006 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2006 .
 
 eusoilvoc:GypsisolsWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=116> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=116>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=197> ;
     calwrb:hasPrincipalQualifier eusoilvoc:CalcicWRB2014,
         eusoilvoc:HaplicWRB2014,
         eusoilvoc:HyperskeleticWRB2014,
@@ -27068,6 +27284,7 @@ eusoilvoc:GypsisolsWRB2014 a skos:Concept ;
             rdf:value "Gypsisols are soils with substantial accumulation of secondary gypsum (CaSO4·2H2O). These soils are found in the driest parts of the arid climate zone, which explains why leading soil classification systems labelled many of them Desert grey-brown soils (former Soviet Union). The Soil Map of the World (FAO–UNESCO, 1971–1981) accommodates them among Yermosols or Xerosols. In the United States of America most of them belong to the Gypsids."@en ] ;
     skos:exactMatch agrovoc:c_61704b51 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "GY" ;
     skos:prefLabel "Gypsisols WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014 .
 
@@ -27737,7 +27954,8 @@ eusoilvoc:HistosolsWRB2006 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2006 .
 
 eusoilvoc:HistosolsWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=95> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=197>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=95> ;
     calwrb:hasPrincipalQualifier eusoilvoc:AndicWRB2014,
         eusoilvoc:CalcicWRB2014,
         eusoilvoc:CryicWRB2014,
@@ -27806,6 +28024,7 @@ eusoilvoc:HistosolsWRB2014 a skos:Concept ;
             rdf:value "Histosols comprise soils formed in organic material accumulating as groundwater peat (fen), rainwater peat (raised bog) or mangroves or without water saturation in cool mountain areas. They vary from soils developed in predominantly moss peat in arctic, subarctic and boreal regions, via moss peat (Sphagnum species), reeds/sedge peat (fen) and forest peat in temperate regions to mangrove peat and swamp forest peat in the humid tropics. Histosols are found at all altitudes, but the vast majority occurs in lowlands. Common names are Peat soils, Muck soils, Bog soils and Organic soils. Many Histosols belong to Moore, Felshumusböden and Skeletthumusböden (Germany), Organosols (Australia), Organossolos (Brazil), Peat soils (Russia), Organic order (Canada) and Histosols and Histels (United States of America)."@en ] ;
     skos:exactMatch agrovoc:c_3636 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "HS" ;
     skos:prefLabel "Histosols WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014 .
 
@@ -29376,7 +29595,8 @@ eusoilvoc:KastanozemsWRB2006 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2006 .
 
 eusoilvoc:KastanozemsWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=112> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=112>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=197> ;
     calwrb:hasPrincipalQualifier eusoilvoc:CalcicWRB2014,
         eusoilvoc:DuricWRB2014,
         eusoilvoc:FluvicWRB2014,
@@ -29441,6 +29661,7 @@ eusoilvoc:KastanozemsWRB2014 a skos:Concept ;
             rdf:value "Kastanozems accommodate dry grassland soils, among them the soils of the short-grass steppe belt, south of the Eurasian tall-grass steppe belt with Chernozems. Kastanozems have a similar profile to that of Chernozems but the humus-rich surface horizon is thinner and not as dark as that of the Chernozems, and they show more prominent accumulation of secondary carbonates. The chestnut-brown colour of the surface soil is reflected in the name Kastanozem. Common names for many Kastanozems are (Dark) Chestnut soils (Russia), Kalktschernoseme (Germany), (Dark) Brown soils (Canada), Ustolls and Xerolls (United States of America) and Chernossolos (Brazil)."@en ] ;
     skos:exactMatch agrovoc:c_4079 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "KS" ;
     skos:prefLabel "Kastanozems WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014 .
 
@@ -29742,7 +29963,8 @@ eusoilvoc:LeptosolsWRB2006 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2006 .
 
 eusoilvoc:LeptosolsWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=99> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=197>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=99> ;
     calwrb:hasPrincipalQualifier eusoilvoc:BrunicWRB2014,
         eusoilvoc:CalcaricWRB2014,
         eusoilvoc:CambicWRB2014,
@@ -29820,6 +30042,7 @@ eusoilvoc:LeptosolsWRB2014 a skos:Concept ;
             rdf:value "Leptosols comprise very thin soils over continuous rock and soils that are extremely rich in coarse fragments. Leptosols are particularly common in mountainous regions. Leptosols include Lithosols of the Soil Map of the World (FAO–UNESCO, 1971–1981), Lithic subgroups of the Entisol Order (United States of America), Leptic Rudosols or Tenosols (Australia), and Petrozems and Litozems (Russia). In many national systems and in the Soil Map of the World, Leptosols on calcareous rocks belong to Rendzinas and those on other rocks to Rankers. Continuous rock at the surface is considered nonsoil in many soil classification systems."@en ] ;
     skos:exactMatch agrovoc:c_da0af025 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "LP" ;
     skos:prefLabel "Leptosols WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014 .
 
@@ -30049,7 +30272,8 @@ eusoilvoc:LixisolsWRB2006 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2006 .
 
 eusoilvoc:LixisolsWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=120> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=120>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=197> ;
     calwrb:hasPrincipalQualifier eusoilvoc:AbrupticWRB2014,
         eusoilvoc:AlbicWRB2014,
         eusoilvoc:AnthraquicWRB2014,
@@ -30125,6 +30349,7 @@ eusoilvoc:LixisolsWRB2014 a skos:Concept ;
             rdf:value "Lixisols have a higher clay content in the subsoil than in the topsoil, as a result of pedogenetic processes (especially clay migration) leading to an argic subsoil horizon. Lixisols have low-activity clays in the argic horizon and a high base saturation in the 50–100 cm depth. Many Lixisols are included in Red yellow podzolic soils (e.g. Indonesia), Chromosols (Australia), Argissolos (Brazil), Sols ferralitiques faiblement desaturés appauvris (France) and Alfisols with low-activity clays (United States of America)."@en ] ;
     skos:exactMatch agrovoc:c_7283bd0a ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "LX" ;
     skos:prefLabel "Lixisols WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014 .
 
@@ -30629,7 +30854,8 @@ eusoilvoc:LuvisolsWRB2006 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2006 .
 
 eusoilvoc:LuvisolsWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=122> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=122>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=197> ;
     calwrb:hasPrincipalQualifier eusoilvoc:AbrupticWRB2014,
         eusoilvoc:AlbicWRB2014,
         eusoilvoc:AnthraquicWRB2014,
@@ -30710,6 +30936,7 @@ eusoilvoc:LuvisolsWRB2014 a skos:Concept ;
             rdf:value "Luvisols have a higher clay content in the subsoil than in the topsoil, as a result of pedogenetic processes (especially clay migration) leading to an argic subsoil horizon. Luvisols have high-activity clays throughout the argic horizon and a high base saturation in the 50–100 cm depth. Many Luvisols are known as Texturally-differentiated soils and part of Metamorphic soils (Russia), Sols lessivés (France), Parabraunerden (Germany), Chromosols (Australia) and Luvissolos (Brazil). In the United States of America, they were formerly named Grey-brown podzolic soils and belong now to the Alfisols with high-activity clays."@en ] ;
     skos:exactMatch agrovoc:c_4470 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "LV" ;
     skos:prefLabel "Luvisols WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014 .
 
@@ -31299,7 +31526,8 @@ eusoilvoc:NitisolsWRB2006 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2006 .
 
 eusoilvoc:NitisolsWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=107> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=107>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=197> ;
     calwrb:hasPrincipalQualifier eusoilvoc:AcricWRB2014,
         eusoilvoc:AlicWRB2014,
         eusoilvoc:AnthraquicWRB2014,
@@ -31355,6 +31583,7 @@ eusoilvoc:NitisolsWRB2014 a skos:Concept ;
         inrae:c_4965,
         nalt:216357 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "NT" ;
     skos:prefLabel "Nitisols WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014 .
 
@@ -32726,7 +32955,8 @@ eusoilvoc:PhaeozemsWRB2006 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2006 .
 
 eusoilvoc:PhaeozemsWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=113> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=113>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=197> ;
     calwrb:hasPrincipalQualifier eusoilvoc:CalcaricWRB2014,
         eusoilvoc:CambicWRB2014,
         eusoilvoc:ChernicWRB2014,
@@ -32809,6 +33039,7 @@ eusoilvoc:PhaeozemsWRB2014 a skos:Concept ;
             rdf:value "Phaeozems accommodate soils of relatively wet grassland and forest regions in moderately continental climates. Phaeozems are much like Chernozems and Kastanozems but are leached more intensively. Consequently, they have dark, humusrich surface horizons that, in comparison with Chernozems and Kastanozems, are less rich in bases. Phaeozems are either free of secondary carbonates or have them only at greater depths. They all have a high base saturation in the upper metre of the soil. Commonly used names for many Phaeozems are Brunizems (Argentina and France), Dark grey forest soils and Leached and Podzolized chernozems (former Soviet Union), Tschernoseme (Germany) and Chernossolos (Brazil). In the Soil Map of the World (FAO–UNESCO, 1971–1981) they belong to the Phaeozems and partly to the Greyzems. Dusky-red prairie soils was their name in older systems of the United States of America, where most of them now belong to Udolls and Albolls."@en ] ;
     skos:exactMatch agrovoc:c_5755 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "PH" ;
     skos:prefLabel "Phaeozems WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014 .
 
@@ -33132,7 +33363,8 @@ eusoilvoc:PlanosolsWRB2006 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2006 .
 
 eusoilvoc:PlanosolsWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=109> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=109>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=197> ;
     calwrb:hasPrincipalQualifier eusoilvoc:AcricWRB2014,
         eusoilvoc:AlbicWRB2014,
         eusoilvoc:AlicWRB2014,
@@ -33213,6 +33445,7 @@ eusoilvoc:PlanosolsWRB2014 a skos:Concept ;
             rdf:value "Planosols are soils with a mostly light-coloured horizon that shows signs of periodic water stagnation and that abruptly overlies a dense, slowly permeable subsoil with significantly more clay. The name Planosols was coined in 1938 in the United States of America, where now most of them are included in the Great Groups of the Albaqualfs, Albaquults and Argialbolls. The name has been adopted in Brazil (Planossolos)."@en ] ;
     skos:exactMatch agrovoc:c_5953 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "PL" ;
     skos:prefLabel "Planosols WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014 .
 
@@ -33619,7 +33852,8 @@ eusoilvoc:PlinthosolsWRB2006 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2006 .
 
 eusoilvoc:PlinthosolsWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=106> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=106>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=197> ;
     calwrb:hasPrincipalQualifier eusoilvoc:AlbicWRB2014,
         eusoilvoc:FolicWRB2014,
         eusoilvoc:GericWRB2014,
@@ -33675,6 +33909,7 @@ eusoilvoc:PlinthosolsWRB2014 a skos:Concept ;
             rdf:value "Plinthosols are soils with plinthite, petroplinthite or pisoliths. Plinthite is a Fe-rich (in some cases also Mn-rich), humus-poor mixture of kaolinitic clay (and other products of strong weathering such as gibbsite) with quartz and other constituents. It usually changes irreversibly to a layer with hard concretions or nodules or to a hardpan on exposure to repeated wetting and drying. Petroplinthite is a continuous or fractured sheet of connected, strongly cemented to indurated concretions or nodules or concentrations in platy, polygonal or reticulate patterns. Pisoliths are discrete, strongly cemented to indurated concretions or nodules. Both petroplinthite and pisoliths develop from plinthite by hardening. Traditional names are Groundwater Laterite Soils and Perched Water Laterite Soils. Many of these soils are known as Plintossolos (Brazil), Sols gris latéritiques (France), Petroferric Kandosols (Australia) and Plinthaquox, Plinthaqualfs, Plinthoxeralfs, Plinthustalfs, Plinthaquults, Plinthohumults, Plinthudults and Plinthustults (United States of America)."@en ] ;
     skos:exactMatch agrovoc:c_309e7c25 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "PT" ;
     skos:prefLabel "Plinthosols WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014 .
 
@@ -33854,7 +34089,8 @@ eusoilvoc:PodzolsWRB2006 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2006 .
 
 eusoilvoc:PodzolsWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=105> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=105>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=197> ;
     calwrb:hasPrincipalQualifier eusoilvoc:AlbicWRB2014,
         eusoilvoc:AlicWRB2014,
         eusoilvoc:AndicWRB2014,
@@ -33920,6 +34156,7 @@ eusoilvoc:PodzolsWRB2014 a skos:Concept ;
             rdf:value "Podzols have an illuvial horizon with accumulation of black organic matter and/or reddish Fe oxides. This illuvial horizon is typically overlain by an ash-grey eluvial horizon. Podzols occur in humid areas in the boreal and temperate zones and locally also in the tropics. The name Podzol is used in most national soil classification systems; other names for many of these soils are Spodosols (China and United States of America), Espodossolos (Brazil) and Podosols (Australia)."@en ] ;
     skos:exactMatch agrovoc:c_6044 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "PZ" ;
     skos:prefLabel "Podzols WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014 .
 
@@ -34518,7 +34755,8 @@ eusoilvoc:RegosolsWRB2006 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2006 .
 
 eusoilvoc:RegosolsWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=126> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=126>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=197> ;
     calwrb:hasPrincipalQualifier eusoilvoc:BrunicWRB2014,
         eusoilvoc:CalcaricWRB2014,
         eusoilvoc:ColluvicWRB2014,
@@ -34589,6 +34827,7 @@ eusoilvoc:RegosolsWRB2014 a skos:Concept ;
             rdf:value "Regosols are very weakly developed mineral soils in unconsolidated materials that do not have a mollic or umbric horizon, are not very thin or very rich in coarse fragments (Leptosols), not sandy (Arenosols), and not with fluvic materials (Fluvisols). Regosols are extensive in eroding lands and accumulation zones, particularly in arid and semiarid areas and in mountainous terrain. Many Regosols correlate with soil taxa that are marked by incipient soil formation such as Entisols (United States of America), Rudosols (Australia), Regosole (Germany), Sols peu évolués régosoliques d’érosion or even Sols minéraux bruts d’apport éolien ou volcanique (France), Pelozems (Russia) and Neossolos (Brazil)."@en ] ;
     skos:exactMatch agrovoc:c_6492 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "RG" ;
     skos:prefLabel "Regosols WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014 .
 
@@ -34873,7 +35112,8 @@ eusoilvoc:RendzicLeptosolsFAO1988 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:LeptosolsFAO1988 .
 
 eusoilvoc:RetisolsWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=118> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=118>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=197> ;
     calwrb:hasPrincipalQualifier eusoilvoc:AlbicWRB2014,
         eusoilvoc:DystricWRB2014,
         eusoilvoc:EndocalcaricWRB2014,
@@ -34935,6 +35175,7 @@ eusoilvoc:RetisolsWRB2014 a skos:Concept ;
             rdf:value "Retisols have a clay illuviation horizon with an interfingering of bleached coarsertextured soil material into the illuviation horizon forming a net-like pattern. The interfingering bleached coarser-textured material is characterized by a partial removal of clay and free iron oxides. There may be also bleached coarser-textured material falling from the overlying horizon into cracks in the illuvial horizon. Many Retisols correlate with the Podzoluvisols of the Soil Map of the World (FAO–UNESCO, 1971–1981). In other systems they are called Soddy-podzolic or Sodzolic soils (Russia), Fahlerden (Germany), and Glossaqualfs, Glossocryalfs and Glossudalfs (United States of America). Albeluvisols of the former editions of WRB are included in the concept of Retisols."@en ] ;
     skos:exactMatch agrovoc:c_ff831af0 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "RT" ;
     skos:prefLabel "Retisols WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014 .
 
@@ -35905,7 +36146,8 @@ eusoilvoc:SolonetzWRB2006 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2006 .
 
 eusoilvoc:SolonetzWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=100> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=100>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=197> ;
     calwrb:hasPrincipalQualifier eusoilvoc:AbrupticWRB2014,
         eusoilvoc:CalcicWRB2014,
         eusoilvoc:ChromicWRB2014,
@@ -35966,6 +36208,7 @@ eusoilvoc:SolonetzWRB2014 a skos:Concept ;
             rdf:value "Solonetz have a dense, strongly structured, clayey subsurface horizon that has a high proportion of adsorbed Na and in some cases also Mg ions. Solonetz that contain free soda (Na2CO3) are strongly alkaline (field pH > 8.5). Common international names are Alkali soils and Sodic soils. In national soil classification systems many Solonetz correlate with Sodosols (Australia), the Solonetzic Order (Canada) and Solonetz (Russia). In the United States of America, they belong to the Natric Great Groups of several Orders."@en ] ;
     skos:exactMatch agrovoc:c_7232 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "SN" ;
     skos:prefLabel "Solonetz WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014 .
 
@@ -36404,7 +36647,8 @@ eusoilvoc:StagnosolsWRB2006 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2006 .
 
 eusoilvoc:StagnosolsWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=110> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=110>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=197> ;
     calwrb:hasPrincipalQualifier eusoilvoc:AcricWRB2014,
         eusoilvoc:AlbicWRB2014,
         eusoilvoc:AlicWRB2014,
@@ -36486,6 +36730,7 @@ eusoilvoc:StagnosolsWRB2014 a skos:Concept ;
             rdf:value "Stagnosols are soils with perched water. They show periodically reducing conditions resulting in stagnic properties. Stagnosols have a mottled layer (with oxides predominantly inside the aggregates) with or without an overlying layer with albic material. Redox processes may also be caused by intruding liquids other than water (e.g. gasoline). A common name in many national soil classification systems for most Stagnosols is Pseudogley. In the United States of America many Stagnosols belong to Aquic Suborders and Epiaquic Great Groups of various Orders (Aqualfs, Aquults, Aquents, Aquepts and Aquolls)."@en ] ;
     skos:exactMatch agrovoc:c_d9028da2 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "ST" ;
     skos:prefLabel "Stagnosols WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014 .
 
@@ -36931,7 +37176,8 @@ eusoilvoc:TechnosolsWRB2006 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2006 .
 
 eusoilvoc:TechnosolsWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=97> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=197>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=97> ;
     calwrb:hasPrincipalQualifier eusoilvoc:CryicWRB2014,
         eusoilvoc:EkranicWRB2014,
         eusoilvoc:GarbicWRB2014,
@@ -37017,6 +37263,7 @@ eusoilvoc:TechnosolsWRB2014 a skos:Concept ;
             rdf:value "Technosols combine soils whose properties and pedogenesis are dominated by their technical origin. They contain a significant amount of artefacts (something in the soil recognizably made or strongly altered by humans or extracted from greater depths) or are sealed by technic hard material (hard material created by humans, having properties unlike natural rock) or contain a geomembrane. They include soils from wastes (landfills, sludge, cinders, mine spoils and ashes), pavements with their underlying unconsolidated materials, soils with geomembranes and constructed soils. Technosols are often referred to as Urban or Mine soils. They are recognized in the Russian soil classification system as Technogenic superficial formations and in the Australian soil classification, they are included in Anthroposols."@en ] ;
     skos:exactMatch agrovoc:c_3a0750ba ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "TC" ;
     skos:prefLabel "Technosols WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014 .
 
@@ -37981,7 +38228,8 @@ eusoilvoc:UmbrisolsWRB2006 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2006 .
 
 eusoilvoc:UmbrisolsWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=114> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=114>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=197> ;
     calwrb:hasPrincipalQualifier eusoilvoc:AcricWRB2014,
         eusoilvoc:AlicWRB2014,
         eusoilvoc:BrunicWRB2014,
@@ -38068,6 +38316,7 @@ eusoilvoc:UmbrisolsWRB2014 a skos:Concept ;
             rdf:value "Umbrisols have a significant accumulation of organic matter in the mineral surface soil and a low base saturation somewhere within the first metre (in most cases in the mineral surface soil). Umbrisols are the logical counterpart of soils with a chernic or mollic horizon and a high base saturation throughout (Chernozems, Kastanozems and Phaeozems). Many of these soils are classified in other systems as several Great Groups of Entisols and Inceptisols (United States of America), Sombric Brunisols and Humic Regosols (France), Mountain-meadow soils (former USSR) and Mucky-dark-humus soils (Russia), Brown podzolic soils (e.g. Indonesia) and Umbrisols (Romania). In the Soil Map of the World (FAO–UNESCO, 1971–1981) most of them belong to Humic Cambisols and Umbric Regosols."@en ] ;
     skos:exactMatch agrovoc:c_9e95a849 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "UM" ;
     skos:prefLabel "Umbrisols WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014 .
 
@@ -38371,7 +38620,8 @@ eusoilvoc:VertisolsWRB2006 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2006 .
 
 eusoilvoc:VertisolsWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=101> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=101>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=197> ;
     calwrb:hasPrincipalQualifier eusoilvoc:AnthraquicWRB2014,
         eusoilvoc:CalcicWRB2014,
         eusoilvoc:ChromicWRB2014,
@@ -38433,6 +38683,7 @@ eusoilvoc:VertisolsWRB2014 a skos:Concept ;
             rdf:value "Vertisols are heavy clay soils with a high proportion of swelling clays. These soils form deep wide cracks from the surface downward when they dry out, which happens in most years. Common local names for Vertisols are Black cotton soils and Regur (India), Black turf soils (South Africa) or Margalites (Indonesia). In national soil classification systems they are called Slitozems or Dark vertic soils (Russia), Vertosols (Australia), Vertissolos (Brazil) and Vertisols (United States of America)."@en ] ;
     skos:exactMatch agrovoc:c_8199 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "VR" ;
     skos:prefLabel "Vertisols WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014 .
 
@@ -47055,10 +47306,10 @@ eusoilvoc:SoilInorganicCarbon a skos:Concept,
     skos:definition [ dcterms:source nalt:338945,
                 "NAL Thesaurus Staff" ;
             rdf:value "Soil inorganic carbon (SIC) is the result of mineral weathering. It is derived from soil carbonates and usually concentrated below the topsoil. Most of SIC is in the form of calcium carbonate (CaCO3) in lower soil layers of arid and semi-arid regions of the world."@en ],
-        [ dcterms:source glosis_cl:physioChemicalPropertyCode-Carinorg ;
-            rdf:value "Inorganic carbon in soil primarily consists of carbonates like calcium carbonate and magnesium carbonate. It contributes to soil pH buffering and is a significant feature of arid and calcareous soils. Excess inorganic carbon can immobilize certain nutrients, requiring careful management in agricultural systems. Source: Soil Science Society of America."@en ],
         [ dcterms:source agrovoc:c_e3783c76 ;
-            rdf:value "Content or amount of total inorganic carbon in soil"@en ] ;
+            rdf:value "Content or amount of total inorganic carbon in soil"@en ],
+        [ dcterms:source glosis_cl:physioChemicalPropertyCode-Carinorg ;
+            rdf:value "Inorganic carbon in soil primarily consists of carbonates like calcium carbonate and magnesium carbonate. It contributes to soil pH buffering and is a significant feature of arid and calcareous soils. Excess inorganic carbon can immobilize certain nutrients, requiring careful management in agricultural systems. Source: Soil Science Society of America."@en ] ;
     skos:exactMatch agrovoc:c_e3783c76,
         glosis_cl:physioChemicalPropertyCode-Carinorg,
         nalt:338945 ;
@@ -49115,10 +49366,10 @@ eusoilvoc:BaseSaturation a skos:Concept,
                 nalt:15975,
                 "NAL Thesaurus Staff" ;
             rdf:value "The ratio of the quantity of exchangeable bases to the cation exchange capacity."@en ],
-        [ dcterms:source glosis_cl:physioChemicalPropertyCode-Bascal ;
-            rdf:value "Base saturation represents the percentage of the soil's cation exchange capacity (CEC) occupied by basic cations such as calcium (Ca²⁺), magnesium (Mg²⁺), potassium (K⁺), and sodium (Na⁺). Higher base saturation typically correlates with higher fertility and a greater ability to supply essential nutrients to plants. This parameter also influences soil pH buffering capacity. Source: Brady & Weil (2017)."@en ],
         [ dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#anx_I> ;
-            rdf:value "Ratio of Ca + Mg + K to effective cation exchange capacity."@en ] ;
+            rdf:value "Ratio of Ca + Mg + K to effective cation exchange capacity."@en ],
+        [ dcterms:source glosis_cl:physioChemicalPropertyCode-Bascal ;
+            rdf:value "Base saturation represents the percentage of the soil's cation exchange capacity (CEC) occupied by basic cations such as calcium (Ca²⁺), magnesium (Mg²⁺), potassium (K⁺), and sodium (Na⁺). Higher base saturation typically correlates with higher fertility and a greater ability to supply essential nutrients to plants. This parameter also influences soil pH buffering capacity. Source: Brady & Weil (2017)."@en ] ;
     skos:exactMatch agrovoc:c_dbde833c,
         glosis_cl:physioChemicalPropertyCode-Bascal,
         nalt:15975,
@@ -50159,7 +50410,8 @@ eusoilvoc:SoilWaterContents a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilWaterPhysicalProperties .
 
 eusoilvoc:SolonchaksWRB2014 a skos:Concept ;
-    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=102> ;
+    dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=102>,
+        <https://www.fao.org/4/i3794en/I3794en.pdf#page=197> ;
     calwrb:hasPrincipalQualifier eusoilvoc:CalcicWRB2014,
         eusoilvoc:FluvicWRB2014,
         eusoilvoc:GleyicWRB2014,
@@ -50230,6 +50482,7 @@ eusoilvoc:SolonchaksWRB2014 a skos:Concept ;
             rdf:value "Solonchaks have a high concentration of soluble salts at some time in the year. Solonchaks are largely confined to the arid and semi-arid climate zones and to coastal regions in all climates. Common international names are Saline soils and Salt-affected soils. In national soil classification systems many Solonchaks belong to Halomorphic soils (Russia), Halosols (China) and Salids (United States of America)."@en ] ;
     skos:exactMatch agrovoc:c_7231 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "SC" ;
     skos:prefLabel "Solonchaks WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:RSG2014,
         eusoilvoc:SalineSoils .
@@ -58221,10 +58474,10 @@ eusoilvoc:SoilMoisturePotential a skos:Concept ;
         eusoilvoc:SoilPhysicalProperties,
         eusoilvoc:SoilProperties,
         eusoilvoc:SoilWaterPhysicalProperties ;
-    skos:definition [ dcterms:source <https://doi.org/10.4324/9780203021231> ;
-            rdf:value "The work that a unit quantity of water in an equilibrium soil-moisture system can do when moving to a reference pool of pure water at atmospheric pressure, at the same temperature and level."@en ],
-        [ dcterms:source spp:SoilMoisturePotential ;
-            rdf:value "the amount of work that a unit quantity of water in an equilibrium soil-moisture system is capable of doing when it moves to a pool of water in the reference state at the same temperature."@en ] ;
+    skos:definition [ dcterms:source spp:SoilMoisturePotential ;
+            rdf:value "the amount of work that a unit quantity of water in an equilibrium soil-moisture system is capable of doing when it moves to a pool of water in the reference state at the same temperature."@en ],
+        [ dcterms:source <https://doi.org/10.4324/9780203021231> ;
+            rdf:value "The work that a unit quantity of water in an equilibrium soil-moisture system can do when moving to a reference pool of pure water at atmospheric pressure, at the same temperature and level."@en ] ;
     skos:exactMatch spp:SoilMoisturePotential ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
     skos:narrower eusoilvoc:SoilGravitationalPotential,
@@ -58321,10 +58574,10 @@ eusoilvoc:SoilTotalCarbon a skos:Concept,
         eusoilvoc:SoilComponents,
         eusoilvoc:SoilProperties,
         eusoilvoc:SoilSubstance ;
-    skos:definition [ dcterms:source glosis_cl:physioChemicalPropertyCode-Cartot ;
-            rdf:value "Total carbon in soil includes both organic carbon (from plant and microbial residues) and inorganic carbon (primarily carbonates). It is a fundamental component of soil organic matter, influencing soil fertility, structure, and water retention. High carbon levels are associated with better soil health and productivity. Source: USDA NRCS."@en ],
-        [ dcterms:source agrovoc:c_24fb4269 ;
-            rdf:value "Content or amount of total carbon in soil, including organic carbon and carbon from lime."@en ] ;
+    skos:definition [ dcterms:source agrovoc:c_24fb4269 ;
+            rdf:value "Content or amount of total carbon in soil, including organic carbon and carbon from lime."@en ],
+        [ dcterms:source glosis_cl:physioChemicalPropertyCode-Cartot ;
+            rdf:value "Total carbon in soil includes both organic carbon (from plant and microbial residues) and inorganic carbon (primarily carbonates). It is a fundamental component of soil organic matter, influencing soil fertility, structure, and water retention. High carbon levels are associated with better soil health and productivity. Source: USDA NRCS."@en ] ;
     skos:exactMatch agrovoc:c_24fb4269,
         glosis_cl:physioChemicalPropertyCode-Cartot ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
@@ -60770,22 +61023,28 @@ eusoilvoc:SoilHorizons a skos:Concept ;
         nalt:1558,
         she:SoilHorizons ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:narrower eusoilvoc:AHorizons,
-        eusoilvoc:BHorizons,
-        eusoilvoc:CHorizons,
-        eusoilvoc:DiagnosticHorizons,
-        eusoilvoc:EHorizons,
-        eusoilvoc:Hardpans,
-        eusoilvoc:OrganicHorizons,
-        eusoilvoc:SpodicHorizons ;
-    skos:narrowerTransitive eusoilvoc:AHorizons,
-        eusoilvoc:BHorizons,
-        eusoilvoc:CHorizons,
-        eusoilvoc:DiagnosticHorizons,
-        eusoilvoc:EHorizons,
-        eusoilvoc:Hardpans,
-        eusoilvoc:OrganicHorizons,
-        eusoilvoc:SpodicHorizons ;
+    skos:narrower eusoilvoc:SoilHorizonsFAO,
+        eusoilvoc:SoilHorizonsUSDA ;
+    skos:narrowerTransitive eusoilvoc:AHorizonsFAO,
+        eusoilvoc:AHorizonsUSDA,
+        eusoilvoc:BHorizonsFAO,
+        eusoilvoc:BHorizonsUSDA,
+        eusoilvoc:CHorizonsOrLayersFAO,
+        eusoilvoc:CHorizonsUSDA,
+        eusoilvoc:DiagnosticHorizonsUSDA,
+        eusoilvoc:EHorizonsFAO,
+        eusoilvoc:EHorizonsUSDA,
+        eusoilvoc:HHorizonsOrLayersFAO,
+        eusoilvoc:HardpansUSDA,
+        eusoilvoc:ILayersFAO,
+        eusoilvoc:LLayersFAO,
+        eusoilvoc:OHorizonsOrLayersFAO,
+        eusoilvoc:OrganicHorizonsUSDA,
+        eusoilvoc:RLayersFAO,
+        eusoilvoc:SoilHorizonsFAO,
+        eusoilvoc:SoilHorizonsUSDA,
+        eusoilvoc:SpodicHorizonsUSDA,
+        eusoilvoc:WLayersFAO ;
     skos:prefLabel "soil horizons"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilMorphologicalFeatures .
 
@@ -61489,6 +61748,32 @@ eusoilvoc:RegosolsFAO1988 a skos:Concept ;
     skos:notation "RG" ;
     skos:prefLabel "Regosols FAO 1988"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:MajorSoilGroupingsFAO1988 .
+
+eusoilvoc:SoilHorizonsUSDA a skos:Concept ;
+    skos:broader eusoilvoc:SoilHorizons ;
+    skos:broaderTransitive eusoilvoc:Soil,
+        eusoilvoc:SoilDescription,
+        eusoilvoc:SoilHorizons,
+        eusoilvoc:SoilMorphologicalFeatures ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:narrower eusoilvoc:AHorizonsUSDA,
+        eusoilvoc:BHorizonsUSDA,
+        eusoilvoc:CHorizonsUSDA,
+        eusoilvoc:DiagnosticHorizonsUSDA,
+        eusoilvoc:EHorizonsUSDA,
+        eusoilvoc:HardpansUSDA,
+        eusoilvoc:OrganicHorizonsUSDA,
+        eusoilvoc:SpodicHorizonsUSDA ;
+    skos:narrowerTransitive eusoilvoc:AHorizonsUSDA,
+        eusoilvoc:BHorizonsUSDA,
+        eusoilvoc:CHorizonsUSDA,
+        eusoilvoc:DiagnosticHorizonsUSDA,
+        eusoilvoc:EHorizonsUSDA,
+        eusoilvoc:HardpansUSDA,
+        eusoilvoc:OrganicHorizonsUSDA,
+        eusoilvoc:SpodicHorizonsUSDA ;
+    skos:prefLabel "soil horizons USDA"@en ;
+    eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilHorizons .
 
 eusoilvoc:SolonetzFAO1988 a skos:Concept ;
     dcterms:source <https://www.fao.org/fileadmin/user_upload/soils/docs/isricu_i9264_001.pdf#page=22> ;
@@ -62833,42 +63118,6 @@ eusoilvoc:SodicWRB2006 a skos:Concept ;
         eusoilvoc:HypoWRB2006 ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:QualifiersWRB2006 .
 
-eusoilvoc:SoilMorphologicalFeatures a skos:Concept ;
-    skos:altLabel "soil morphological feature"@en ;
-    skos:broader eusoilvoc:SoilDescription ;
-    skos:broaderTransitive eusoilvoc:Soil,
-        eusoilvoc:SoilDescription ;
-    skos:exactMatch agrovoc:c_7179,
-        nalt:26939 ;
-    skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:narrower eusoilvoc:SoilCrusts,
-        eusoilvoc:SoilHorizons,
-        eusoilvoc:SoilMicromorphologicalFeatures,
-        eusoilvoc:SoilProfiles,
-        eusoilvoc:WheelTracks ;
-    skos:narrowerTransitive eusoilvoc:AHorizons,
-        eusoilvoc:BHorizons,
-        eusoilvoc:CHorizons,
-        eusoilvoc:DiagnosticHorizons,
-        eusoilvoc:EHorizons,
-        eusoilvoc:Hardpans,
-        eusoilvoc:OrganicHorizons,
-        eusoilvoc:SoilAlgalCrusts,
-        eusoilvoc:SoilBiologicalCrusts,
-        eusoilvoc:SoilChemicalCrusts,
-        eusoilvoc:SoilCrusts,
-        eusoilvoc:SoilDepositionalCrusts,
-        eusoilvoc:SoilHorizons,
-        eusoilvoc:SoilMicrobioticCrusts,
-        eusoilvoc:SoilMicromorphologicalFeatures,
-        eusoilvoc:SoilPhysicalCrusts,
-        eusoilvoc:SoilProfiles,
-        eusoilvoc:SoilStructuralCrusts,
-        eusoilvoc:SpodicHorizons,
-        eusoilvoc:WheelTracks ;
-    skos:prefLabel "soil morphological features"@en ;
-    eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilDescription .
-
 eusoilvoc:SoilWaterTransmissionIndex a skos:Concept ;
     skos:broader eusoilvoc:SoilStructureIndex ;
     skos:broaderTransitive eusoilvoc:Soil,
@@ -63407,6 +63656,36 @@ eusoilvoc:SoilDensity a skos:Concept ;
     skos:prefLabel "soil density"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilChemicophysicalProperties,
         eusoilvoc:SoilPhysicalProperties .
+
+eusoilvoc:SoilHorizonsFAO a skos:Concept ;
+    skos:broader eusoilvoc:SoilHorizons ;
+    skos:broaderTransitive eusoilvoc:Soil,
+        eusoilvoc:SoilDescription,
+        eusoilvoc:SoilHorizons,
+        eusoilvoc:SoilMorphologicalFeatures ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:narrower eusoilvoc:AHorizonsFAO,
+        eusoilvoc:BHorizonsFAO,
+        eusoilvoc:CHorizonsOrLayersFAO,
+        eusoilvoc:EHorizonsFAO,
+        eusoilvoc:HHorizonsOrLayersFAO,
+        eusoilvoc:ILayersFAO,
+        eusoilvoc:LLayersFAO,
+        eusoilvoc:OHorizonsOrLayersFAO,
+        eusoilvoc:RLayersFAO,
+        eusoilvoc:WLayersFAO ;
+    skos:narrowerTransitive eusoilvoc:AHorizonsFAO,
+        eusoilvoc:BHorizonsFAO,
+        eusoilvoc:CHorizonsOrLayersFAO,
+        eusoilvoc:EHorizonsFAO,
+        eusoilvoc:HHorizonsOrLayersFAO,
+        eusoilvoc:ILayersFAO,
+        eusoilvoc:LLayersFAO,
+        eusoilvoc:OHorizonsOrLayersFAO,
+        eusoilvoc:RLayersFAO,
+        eusoilvoc:WLayersFAO ;
+    skos:prefLabel "soil horizons FAO"@en ;
+    eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilHorizons .
 
 eusoilvoc:CarbonRemovalsAndCarbonFarmingRegulation a skos:Concept ;
     dcterms:source <https://eur-lex.europa.eu/eli/reg/2024/3012/oj> ;
@@ -65723,10 +66002,10 @@ eusoilvoc:NitrogenTotal a skos:Concept,
         eusoilvoc:SoilNutrients,
         eusoilvoc:SoilProperties,
         eusoilvoc:SoilSubstance ;
-    skos:definition [ dcterms:source glosis_cl:physioChemicalPropertyCode-Nittot ;
-            rdf:value "Total nitrogen encompasses all nitrogen forms in soil, including organic nitrogen in humus and inorganic nitrogen such as ammonium (NH₄⁺) and nitrate (NO₃⁻). Nitrogen is essential for plant growth, being a vital component of amino acids, proteins, and chlorophyll. Total nitrogen is a key indicator of soil fertility and its capacity to sustain long-term crop productivity. Source: Brady & Weil (2017)."@en ],
-        [ dcterms:source agrovoc:c_bdc779f4 ;
-            rdf:value "Content or amount of total nitrogen in soil."@en ] ;
+    skos:definition [ dcterms:source agrovoc:c_bdc779f4 ;
+            rdf:value "Content or amount of total nitrogen in soil."@en ],
+        [ dcterms:source glosis_cl:physioChemicalPropertyCode-Nittot ;
+            rdf:value "Total nitrogen encompasses all nitrogen forms in soil, including organic nitrogen in humus and inorganic nitrogen such as ammonium (NH₄⁺) and nitrate (NO₃⁻). Nitrogen is essential for plant growth, being a vital component of amino acids, proteins, and chlorophyll. Total nitrogen is a key indicator of soil fertility and its capacity to sustain long-term crop productivity. Source: Brady & Weil (2017)."@en ] ;
     skos:exactMatch agrovoc:c_bdc779f4,
         glosis_cl:physioChemicalPropertyCode-Nittot ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
@@ -65965,6 +66244,54 @@ eusoilvoc:SoilEngineeringFunctions a skos:Concept ;
         eusoilvoc:WaterQuality ;
     skos:prefLabel "soil engineering functions"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilFunctions .
+
+eusoilvoc:SoilMorphologicalFeatures a skos:Concept ;
+    skos:altLabel "soil morphological feature"@en ;
+    skos:broader eusoilvoc:SoilDescription ;
+    skos:broaderTransitive eusoilvoc:Soil,
+        eusoilvoc:SoilDescription ;
+    skos:exactMatch agrovoc:c_7179,
+        nalt:26939 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:narrower eusoilvoc:SoilCrusts,
+        eusoilvoc:SoilHorizons,
+        eusoilvoc:SoilMicromorphologicalFeatures,
+        eusoilvoc:SoilProfiles,
+        eusoilvoc:WheelTracks ;
+    skos:narrowerTransitive eusoilvoc:AHorizonsFAO,
+        eusoilvoc:AHorizonsUSDA,
+        eusoilvoc:BHorizonsFAO,
+        eusoilvoc:BHorizonsUSDA,
+        eusoilvoc:CHorizonsOrLayersFAO,
+        eusoilvoc:CHorizonsUSDA,
+        eusoilvoc:DiagnosticHorizonsUSDA,
+        eusoilvoc:EHorizonsFAO,
+        eusoilvoc:EHorizonsUSDA,
+        eusoilvoc:HHorizonsOrLayersFAO,
+        eusoilvoc:HardpansUSDA,
+        eusoilvoc:ILayersFAO,
+        eusoilvoc:LLayersFAO,
+        eusoilvoc:OHorizonsOrLayersFAO,
+        eusoilvoc:OrganicHorizonsUSDA,
+        eusoilvoc:RLayersFAO,
+        eusoilvoc:SoilAlgalCrusts,
+        eusoilvoc:SoilBiologicalCrusts,
+        eusoilvoc:SoilChemicalCrusts,
+        eusoilvoc:SoilCrusts,
+        eusoilvoc:SoilDepositionalCrusts,
+        eusoilvoc:SoilHorizons,
+        eusoilvoc:SoilHorizonsFAO,
+        eusoilvoc:SoilHorizonsUSDA,
+        eusoilvoc:SoilMicrobioticCrusts,
+        eusoilvoc:SoilMicromorphologicalFeatures,
+        eusoilvoc:SoilPhysicalCrusts,
+        eusoilvoc:SoilProfiles,
+        eusoilvoc:SoilStructuralCrusts,
+        eusoilvoc:SpodicHorizonsUSDA,
+        eusoilvoc:WLayersFAO,
+        eusoilvoc:WheelTracks ;
+    skos:prefLabel "soil morphological features"@en ;
+    eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilDescription .
 
 eusoilvoc:SpecifiersWRB2022 a skos:Concept ;
     dcterms:source <https://wrb.isric.org/files/WRB_fourth_edition_2022-12-18_errata_correction_2024-09-24.pdf#page=153>,
@@ -66610,9 +66937,9 @@ eusoilvoc:SoilErosion a skos:Concept ;
     skos:definition [ dcterms:source benchmarks:soil-erosion ;
             rdf:value "The wearing away of the land surface by water, wind, ice, gravity or other natural or anthropogenic agents that abrade, detach and remove soil particles or rock material from one point on the earth’s surface, for deposition elsewhere."@en ],
         [ dcterms:source she:SoilErosion ;
-            rdf:value "Soil erosion refers to the loss of fertile topsoil after erosive rain events on sensitive soils, largely in the absence of sufficient vegetation cover."@en ],
-        [ dcterms:source she:SoilErosion ;
             rdf:value "Soil erosion is the detachment, transport and sedimentation of soil particles by water or by wind."@en ],
+        [ dcterms:source she:SoilErosion ;
+            rdf:value "Soil erosion refers to the loss of fertile topsoil after erosive rain events on sensitive soils, largely in the absence of sufficient vegetation cover."@en ],
         [ dcterms:source gemet:7858,
                 "Bates, R.L.; Jackson, J.A., Glossary of Geology - Third Edition, American Geological Institute, Alexandria, USA, 1987"@en ;
             rdf:value "Detachment and movement of topsoil or soil material from the upper part of the profile, by the action of wind or running water, especially as a result of changes brought about by human activity, such as unsuitable or mismanaged agriculture."@en ] ;
@@ -66807,10 +67134,10 @@ eusoilvoc:SoilMoistureContents a skos:Concept,
     skos:closeMatch inrae:c_16362 ;
     skos:definition [ dcterms:source <https://doi.org/10.4324/9780203021231> ;
             rdf:value "The amount of water removed from soil by heating at 105°C to constant weight, expressed as a fraction or percentage on a mass or volume basis. On a gravimetric basis it equals the difference between wet and dry soil mass divided by dry soil mass."@en ],
-        [ dcterms:source glosis_lh:moistureContentProperty ;
-            rdf:value "The Moisture Content measures the amount of water present in soil, expressed as a percentage of its dry weight. This property is critical for assessing soil water retention, irrigation needs, and plant-available water. Source: Hillel, D. (2004). Introduction to Environmental Soil Physics."@en ],
         [ dcterms:source agrovoc:c_7208 ;
-            rdf:value "Soil-water content is the basic state characteristic of soil; it expresses the relative quantity of water in the soil. Soil-water content can be expressed as the ratio of water amount and the amount of soil."@en ] ;
+            rdf:value "Soil-water content is the basic state characteristic of soil; it expresses the relative quantity of water in the soil. Soil-water content can be expressed as the ratio of water amount and the amount of soil."@en ],
+        [ dcterms:source glosis_lh:moistureContentProperty ;
+            rdf:value "The Moisture Content measures the amount of water present in soil, expressed as a percentage of its dry weight. This property is critical for assessing soil water retention, irrigation needs, and plant-available water. Source: Hillel, D. (2004). Introduction to Environmental Soil Physics."@en ] ;
     skos:exactMatch agrovoc:c_7208,
         spp:SoilMoistureContent,
         glosis_lh:moistureContentProperty ;
@@ -68720,92 +69047,6 @@ eusoilvoc:RSG1998 a skos:Concept ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:SoilClassificationWRB1998,
         eusoilvoc:WRBReferenceSoilGroups .
 
-eusoilvoc:SoilDescription a skos:Concept ;
-    skos:broader eusoilvoc:Soil ;
-    skos:broaderTransitive eusoilvoc:Soil ;
-    skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:narrower eusoilvoc:CropClass,
-        eusoilvoc:FragmentClass,
-        eusoilvoc:HumanInfluenceClass,
-        eusoilvoc:KoeppenClass,
-        eusoilvoc:LandUseClass,
-        eusoilvoc:Pedon,
-        eusoilvoc:PorosityClass,
-        eusoilvoc:ProfileDescriptionStatus,
-        eusoilvoc:SlopeGradientClass,
-        eusoilvoc:SlopeOrientationClass,
-        eusoilvoc:SoilContaminationInvestigation,
-        eusoilvoc:SoilDepthRootableClass,
-        eusoilvoc:SoilHealthAssessment,
-        eusoilvoc:SoilInformation,
-        eusoilvoc:SoilLandscapes,
-        eusoilvoc:SoilMorphologicalFeatures,
-        eusoilvoc:SoilOrganicMatterClass,
-        eusoilvoc:SoilSequences,
-        eusoilvoc:SoilSurveys,
-        eusoilvoc:SoilWaterInfiltrationRateClass,
-        eusoilvoc:SoilZonation,
-        eusoilvoc:Subsoil,
-        eusoilvoc:TextureFieldClass,
-        eusoilvoc:TextureLabClass,
-        eusoilvoc:Topsoil,
-        eusoilvoc:VegetationClass ;
-    skos:narrowerTransitive eusoilvoc:AHorizons,
-        eusoilvoc:BHorizons,
-        eusoilvoc:CHorizons,
-        eusoilvoc:CropClass,
-        eusoilvoc:DiagnosticHorizons,
-        eusoilvoc:DigitalSoilMapping,
-        eusoilvoc:EHorizons,
-        eusoilvoc:FragmentClass,
-        eusoilvoc:Hardpans,
-        eusoilvoc:HumanInfluenceClass,
-        eusoilvoc:KoeppenClass,
-        eusoilvoc:LandUseClass,
-        eusoilvoc:OrganicHorizons,
-        eusoilvoc:Pedon,
-        eusoilvoc:PorosityClass,
-        eusoilvoc:ProfileDescriptionStatus,
-        eusoilvoc:SlopeGradientClass,
-        eusoilvoc:SlopeOrientationClass,
-        eusoilvoc:SoilAlgalCrusts,
-        eusoilvoc:SoilAnalysis,
-        eusoilvoc:SoilBiologicalCrusts,
-        eusoilvoc:SoilChemicalCrusts,
-        eusoilvoc:SoilContaminationInvestigation,
-        eusoilvoc:SoilCrusts,
-        eusoilvoc:SoilDepositionalCrusts,
-        eusoilvoc:SoilDepthRootableClass,
-        eusoilvoc:SoilExposureTypes,
-        eusoilvoc:SoilHealthAssessment,
-        eusoilvoc:SoilHorizons,
-        eusoilvoc:SoilInformation,
-        eusoilvoc:SoilInvestigations,
-        eusoilvoc:SoilLandscapes,
-        eusoilvoc:SoilMaps,
-        eusoilvoc:SoilMicrobioticCrusts,
-        eusoilvoc:SoilMicromorphologicalFeatures,
-        eusoilvoc:SoilMorphologicalFeatures,
-        eusoilvoc:SoilOrganicMatterClass,
-        eusoilvoc:SoilPhysicalCrusts,
-        eusoilvoc:SoilProfiles,
-        eusoilvoc:SoilSampling,
-        eusoilvoc:SoilSequences,
-        eusoilvoc:SoilStructuralCrusts,
-        eusoilvoc:SoilSurveyGuidelines,
-        eusoilvoc:SoilSurveys,
-        eusoilvoc:SoilWaterInfiltrationRateClass,
-        eusoilvoc:SoilZonation,
-        eusoilvoc:SpodicHorizons,
-        eusoilvoc:Subsoil,
-        eusoilvoc:TextureFieldClass,
-        eusoilvoc:TextureLabClass,
-        eusoilvoc:Topsoil,
-        eusoilvoc:VegetationClass,
-        eusoilvoc:WheelTracks ;
-    skos:prefLabel "soil description"@en ;
-    eusoilvoc:skosmosHierarchyParent eusoilvoc:Soil .
-
 eusoilvoc:RSG2006 a skos:Concept ;
     dcterms:source <https://www.fao.org/fileadmin/templates/nr/images/resources/pdf_documents/wrb2007_red.pdf#page=127>,
         <https://www.fao.org/fileadmin/templates/nr/images/resources/pdf_documents/wrb2007_red.pdf#page=63> ;
@@ -69104,6 +69345,104 @@ eusoilvoc:AmphiWRB2014 a skos:Concept ;
     skos:notation "..m" ;
     skos:prefLabel "Amphi- WRB 2014"@en ;
     eusoilvoc:skosmosHierarchyParent eusoilvoc:SpecifiersWRB2014 .
+
+eusoilvoc:SoilDescription a skos:Concept ;
+    skos:broader eusoilvoc:Soil ;
+    skos:broaderTransitive eusoilvoc:Soil ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:narrower eusoilvoc:CropClass,
+        eusoilvoc:FragmentClass,
+        eusoilvoc:HumanInfluenceClass,
+        eusoilvoc:KoeppenClass,
+        eusoilvoc:LandUseClass,
+        eusoilvoc:Pedon,
+        eusoilvoc:PorosityClass,
+        eusoilvoc:ProfileDescriptionStatus,
+        eusoilvoc:SlopeGradientClass,
+        eusoilvoc:SlopeOrientationClass,
+        eusoilvoc:SoilContaminationInvestigation,
+        eusoilvoc:SoilDepthRootableClass,
+        eusoilvoc:SoilHealthAssessment,
+        eusoilvoc:SoilInformation,
+        eusoilvoc:SoilLandscapes,
+        eusoilvoc:SoilMorphologicalFeatures,
+        eusoilvoc:SoilOrganicMatterClass,
+        eusoilvoc:SoilSequences,
+        eusoilvoc:SoilSurveys,
+        eusoilvoc:SoilWaterInfiltrationRateClass,
+        eusoilvoc:SoilZonation,
+        eusoilvoc:Subsoil,
+        eusoilvoc:TextureFieldClass,
+        eusoilvoc:TextureLabClass,
+        eusoilvoc:Topsoil,
+        eusoilvoc:VegetationClass ;
+    skos:narrowerTransitive eusoilvoc:AHorizonsFAO,
+        eusoilvoc:AHorizonsUSDA,
+        eusoilvoc:BHorizonsFAO,
+        eusoilvoc:BHorizonsUSDA,
+        eusoilvoc:CHorizonsOrLayersFAO,
+        eusoilvoc:CHorizonsUSDA,
+        eusoilvoc:CropClass,
+        eusoilvoc:DiagnosticHorizonsUSDA,
+        eusoilvoc:DigitalSoilMapping,
+        eusoilvoc:EHorizonsFAO,
+        eusoilvoc:EHorizonsUSDA,
+        eusoilvoc:FragmentClass,
+        eusoilvoc:HHorizonsOrLayersFAO,
+        eusoilvoc:HardpansUSDA,
+        eusoilvoc:HumanInfluenceClass,
+        eusoilvoc:ILayersFAO,
+        eusoilvoc:KoeppenClass,
+        eusoilvoc:LLayersFAO,
+        eusoilvoc:LandUseClass,
+        eusoilvoc:OHorizonsOrLayersFAO,
+        eusoilvoc:OrganicHorizonsUSDA,
+        eusoilvoc:Pedon,
+        eusoilvoc:PorosityClass,
+        eusoilvoc:ProfileDescriptionStatus,
+        eusoilvoc:RLayersFAO,
+        eusoilvoc:SlopeGradientClass,
+        eusoilvoc:SlopeOrientationClass,
+        eusoilvoc:SoilAlgalCrusts,
+        eusoilvoc:SoilAnalysis,
+        eusoilvoc:SoilBiologicalCrusts,
+        eusoilvoc:SoilChemicalCrusts,
+        eusoilvoc:SoilContaminationInvestigation,
+        eusoilvoc:SoilCrusts,
+        eusoilvoc:SoilDepositionalCrusts,
+        eusoilvoc:SoilDepthRootableClass,
+        eusoilvoc:SoilExposureTypes,
+        eusoilvoc:SoilHealthAssessment,
+        eusoilvoc:SoilHorizons,
+        eusoilvoc:SoilHorizonsFAO,
+        eusoilvoc:SoilHorizonsUSDA,
+        eusoilvoc:SoilInformation,
+        eusoilvoc:SoilInvestigations,
+        eusoilvoc:SoilLandscapes,
+        eusoilvoc:SoilMaps,
+        eusoilvoc:SoilMicrobioticCrusts,
+        eusoilvoc:SoilMicromorphologicalFeatures,
+        eusoilvoc:SoilMorphologicalFeatures,
+        eusoilvoc:SoilOrganicMatterClass,
+        eusoilvoc:SoilPhysicalCrusts,
+        eusoilvoc:SoilProfiles,
+        eusoilvoc:SoilSampling,
+        eusoilvoc:SoilSequences,
+        eusoilvoc:SoilStructuralCrusts,
+        eusoilvoc:SoilSurveyGuidelines,
+        eusoilvoc:SoilSurveys,
+        eusoilvoc:SoilWaterInfiltrationRateClass,
+        eusoilvoc:SoilZonation,
+        eusoilvoc:SpodicHorizonsUSDA,
+        eusoilvoc:Subsoil,
+        eusoilvoc:TextureFieldClass,
+        eusoilvoc:TextureLabClass,
+        eusoilvoc:Topsoil,
+        eusoilvoc:VegetationClass,
+        eusoilvoc:WLayersFAO,
+        eusoilvoc:WheelTracks ;
+    skos:prefLabel "soil description"@en ;
+    eusoilvoc:skosmosHierarchyParent eusoilvoc:Soil .
 
 eusoilvoc:AnoWRB2014 a skos:Concept ;
     dcterms:source <https://www.fao.org/4/i3794en/I3794en.pdf#page=199>,
@@ -88635,9 +88974,9 @@ eusoilvoc:Soil a skos:Concept ;
     dcterms:source <https://eur-lex.europa.eu/eli/dir/2025/2360/oj> ;
     skos:closeMatch she:Soils ;
     skos:definition [ dcterms:source benchmarks:soil ;
-            rdf:value "The top layer of the Earth’s crust situated between the bedrock and the land surface, which is composed of mineral particles, organic matter, water, air and living organisms."@en ],
-        [ dcterms:source benchmarks:soil ;
             rdf:value "Soil, the biologically active, porous medium that has developed in the uppermost layer of Earth’s crust and is one of the principal substrata of life on Earth. Soil is a complex, dynamic, and living system that is formed over time through the interaction of physical, chemical, and biological processes. It is composed of mineral particles of varying sizes, organic matter, water, and air, all of which interact to form a matrix that supports plant growth and provides a habitat for soil organisms."@en ],
+        [ dcterms:source benchmarks:soil ;
+            rdf:value "The top layer of the Earth’s crust situated between the bedrock and the land surface, which is composed of mineral particles, organic matter, water, air and living organisms."@en ],
         [ dcterms:source gemet:7843,
                 "Collins English Dictionary, Harper Collins Publishers, Glasgow, 1994"@en ;
             rdf:value "The top layer of the land surface of the earth that is composed of disintegrated rock particles, humus, water and air."@en ],
@@ -88678,7 +89017,8 @@ eusoilvoc:Soil a skos:Concept ;
         eusoilvoc:SoilThreats,
         eusoilvoc:Subsoil,
         eusoilvoc:Topsoil ;
-    skos:narrowerTransitive eusoilvoc:AHorizons,
+    skos:narrowerTransitive eusoilvoc:AHorizonsFAO,
+        eusoilvoc:AHorizonsUSDA,
         eusoilvoc:AbrupticWRB1998,
         eusoilvoc:AbrupticWRB2006,
         eusoilvoc:AbrupticWRB2014,
@@ -88850,7 +89190,8 @@ eusoilvoc:Soil a skos:Concept ;
         eusoilvoc:ArzicWRB2014,
         eusoilvoc:ArzicWRB2022,
         eusoilvoc:AvailableWaterHoldingCapacity,
-        eusoilvoc:BHorizons,
+        eusoilvoc:BHorizonsFAO,
+        eusoilvoc:BHorizonsUSDA,
         eusoilvoc:BarkMulches,
         eusoilvoc:BasalticSoils,
         eusoilvoc:BaseSaturation,
@@ -88898,7 +89239,8 @@ eusoilvoc:Soil a skos:Concept ;
         eusoilvoc:BulkDensityPeat,
         eusoilvoc:BulkDensityWholeSoil,
         eusoilvoc:BuriedSoils,
-        eusoilvoc:CHorizons,
+        eusoilvoc:CHorizonsOrLayersFAO,
+        eusoilvoc:CHorizonsUSDA,
         eusoilvoc:Cadmium,
         eusoilvoc:CadmiumExtractableElements,
         eusoilvoc:CadmiumTotalElements,
@@ -89098,7 +89440,7 @@ eusoilvoc:Soil a skos:Concept ;
         eusoilvoc:DensicWRB2022,
         eusoilvoc:Desealing,
         eusoilvoc:DesertSoils,
-        eusoilvoc:DiagnosticHorizons,
+        eusoilvoc:DiagnosticHorizonsUSDA,
         eusoilvoc:DifferenticWRB2014,
         eusoilvoc:DifferenticWRB2022,
         eusoilvoc:DigitalSoilMapping,
@@ -89150,7 +89492,8 @@ eusoilvoc:Soil a skos:Concept ;
         eusoilvoc:DystricWRB2006,
         eusoilvoc:DystricWRB2014,
         eusoilvoc:DystricWRB2022,
-        eusoilvoc:EHorizons,
+        eusoilvoc:EHorizonsFAO,
+        eusoilvoc:EHorizonsUSDA,
         eusoilvoc:EarthwormAbundanceInSoil,
         eusoilvoc:EarthwormDiversityInSoil,
         eusoilvoc:Earthworms,
@@ -89530,6 +89873,7 @@ eusoilvoc:Soil a skos:Concept ;
         eusoilvoc:GypsumContents,
         eusoilvoc:GypsumForms,
         eusoilvoc:GypsumWeight,
+        eusoilvoc:HHorizonsOrLayersFAO,
         eusoilvoc:HabitatProvisionCapacity,
         eusoilvoc:Habitats,
         eusoilvoc:Halloysite,
@@ -89559,7 +89903,7 @@ eusoilvoc:Soil a skos:Concept ;
         eusoilvoc:HaplicWRB2022,
         eusoilvoc:HaplicXerosolsFAO1974,
         eusoilvoc:HaplicYermosolsFAO1974,
-        eusoilvoc:Hardpans,
+        eusoilvoc:HardpansUSDA,
         eusoilvoc:Harrowing,
         eusoilvoc:HarshConsistence,
         eusoilvoc:HarvestingErosion,
@@ -89709,6 +90053,7 @@ eusoilvoc:Soil a skos:Concept ;
         eusoilvoc:HyposulfidicWRB2022,
         eusoilvoc:HypothionicWRB2014,
         eusoilvoc:HypothionicWRB2022,
+        eusoilvoc:ILayersFAO,
         eusoilvoc:IgneousRockSoils,
         eusoilvoc:Illites,
         eusoilvoc:IlliticSoils,
@@ -89776,6 +90121,7 @@ eusoilvoc:Soil a skos:Concept ;
         eusoilvoc:KatofluvicWRB2022,
         eusoilvoc:KatoloamicWRB2022,
         eusoilvoc:KoeppenClass,
+        eusoilvoc:LLayersFAO,
         eusoilvoc:LabileSolutes,
         eusoilvoc:LamellicWRB1998,
         eusoilvoc:LamellicWRB2006,
@@ -90070,6 +90416,7 @@ eusoilvoc:Soil a skos:Concept ;
         eusoilvoc:NutrientBufferingCapacity,
         eusoilvoc:NutrientDynamics,
         eusoilvoc:NutrientMobilisationCapacity,
+        eusoilvoc:OHorizonsOrLayersFAO,
         eusoilvoc:OchricAndosolsFAO1974,
         eusoilvoc:OchricWRB1998,
         eusoilvoc:OchricWRB2014,
@@ -90082,7 +90429,7 @@ eusoilvoc:Soil a skos:Concept ;
         eusoilvoc:OmbricWRB2022,
         eusoilvoc:OrchardSoils,
         eusoilvoc:OrganicAmendments,
-        eusoilvoc:OrganicHorizons,
+        eusoilvoc:OrganicHorizonsUSDA,
         eusoilvoc:OrganicMulches,
         eusoilvoc:OrganicSoils,
         eusoilvoc:OrganolimnicWRB2022,
@@ -90353,6 +90700,7 @@ eusoilvoc:Soil a skos:Concept ;
         eusoilvoc:QualifiersWRB2006,
         eusoilvoc:QualifiersWRB2014,
         eusoilvoc:QualifiersWRB2022,
+        eusoilvoc:RLayersFAO,
         eusoilvoc:RSG1998,
         eusoilvoc:RSG2006,
         eusoilvoc:RSG2014,
@@ -90753,6 +91101,8 @@ eusoilvoc:Soil a skos:Concept ;
         eusoilvoc:SoilHeavyMetalConcentration,
         eusoilvoc:SoilHorizonBoundary,
         eusoilvoc:SoilHorizons,
+        eusoilvoc:SoilHorizonsFAO,
+        eusoilvoc:SoilHorizonsUSDA,
         eusoilvoc:SoilHydraulicConductivity,
         eusoilvoc:SoilHydraulicDiffusivity,
         eusoilvoc:SoilHydraulicGradient,
@@ -91119,7 +91469,7 @@ eusoilvoc:Soil a skos:Concept ;
         eusoilvoc:SplashErosion,
         eusoilvoc:SpodiEpirelocaticWRB2022,
         eusoilvoc:SpodiRelocaticWRB2022,
-        eusoilvoc:SpodicHorizons,
+        eusoilvoc:SpodicHorizonsUSDA,
         eusoilvoc:SpodicWRB1998,
         eusoilvoc:SpodicWRB2006,
         eusoilvoc:SpodicWRB2014,
@@ -91364,6 +91714,7 @@ eusoilvoc:Soil a skos:Concept ;
         eusoilvoc:VoidRatio,
         eusoilvoc:VolcanicSoils,
         eusoilvoc:VoronicWRB2006,
+        eusoilvoc:WLayersFAO,
         eusoilvoc:WRBQualifiers,
         eusoilvoc:WRBReferenceSoilGroups,
         eusoilvoc:WRBSpecifiers,

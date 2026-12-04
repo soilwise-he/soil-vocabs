@@ -1,3 +1,4 @@
+@prefix agrovoc: <http://aims.fao.org/aos/agrovoc/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix eusoilvoc: <https://w3id.org/eusoilvoc#> .
 @prefix nalt: <https://lod.nal.usda.gov/nalt/> .
@@ -30,7 +31,10 @@ eusoilvoc:AridisolsUSDA a skos:Concept ;
     skos:altLabel "Aridisols"@en,
         "Aridisol"@en ;
     skos:broader eusoilvoc:USDASoilOrders ;
-    skos:exactMatch nalt:12092 ;
+    skos:definition [ dcterms:source agrovoc:c_490e91f0 ;
+            rdf:value "Aridisols are soils that are too dry for the growth of mesophytic plants. They are common in the deserts of the world."@en ] ;
+    skos:exactMatch agrovoc:c_490e91f0,
+        nalt:12092 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
     skos:prefLabel "Aridisols USDA"@en .
 
@@ -38,7 +42,10 @@ eusoilvoc:EntisolsUSDA a skos:Concept ;
     skos:altLabel "Entisols"@en,
         "Entisol"@en ;
     skos:broader eusoilvoc:USDASoilOrders ;
-    skos:exactMatch nalt:11535 ;
+    skos:definition [ dcterms:source agrovoc:c_b10d627e ;
+            rdf:value "Entisols are soils that show little or no evidence of pedogenic horizon development."@en ] ;
+    skos:exactMatch agrovoc:c_b10d627e,
+        nalt:11535 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
     skos:prefLabel "Entisols USDA"@en .
 
@@ -46,7 +53,10 @@ eusoilvoc:GelisolsUSDA a skos:Concept ;
     skos:altLabel "Gelisols"@en,
         "Gelisol"@en ;
     skos:broader eusoilvoc:USDASoilOrders ;
-    skos:exactMatch nalt:42526 ;
+    skos:definition [ dcterms:source agrovoc:c_44ac37ac ;
+            rdf:value "Gelisols, one of the 12 soil orders in the U.S. Soil Taxonomy, are characterized by permafrost conditions."@en ] ;
+    skos:exactMatch agrovoc:c_44ac37ac,
+        nalt:42526 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
     skos:prefLabel "Gelisols USDA"@en .
 
@@ -62,7 +72,10 @@ eusoilvoc:InceptisolsUSDA a skos:Concept ;
     skos:altLabel "Inceptisols"@en,
         "Inceptisol"@en ;
     skos:broader eusoilvoc:USDASoilOrders ;
-    skos:exactMatch nalt:10070 ;
+    skos:definition [ dcterms:source agrovoc:c_90831e99 ;
+            rdf:value "Inceptisols are soils of semiarid to humid environments that generally exhibit only moderate degrees of soil weathering and development."@en ] ;
+    skos:exactMatch agrovoc:c_90831e99,
+        nalt:10070 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
     skos:prefLabel "Inceptisols USDA"@en .
 
@@ -70,7 +83,10 @@ eusoilvoc:MollisolsUSDA a skos:Concept ;
     skos:altLabel "Mollisols"@en,
         "Mollisol"@en ;
     skos:broader eusoilvoc:USDASoilOrders ;
-    skos:exactMatch nalt:6020 ;
+    skos:definition [ dcterms:source agrovoc:c_ca2631da ;
+            rdf:value "Mollisols are soils that have a dark colored surface horizon relatively high in content of organic matter. The soils are base rich throughout and therefore quite fertile."@en ] ;
+    skos:exactMatch agrovoc:c_ca2631da,
+        nalt:6020 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
     skos:prefLabel "Mollisols USDA"@en .
 
@@ -87,8 +103,11 @@ eusoilvoc:SpodosolsUSDA a skos:Concept ;
         "Spodosol"@en ;
     skos:broader eusoilvoc:USDASoilOrders ;
     skos:definition [ dcterms:source nalt:11601 ;
-            rdf:value "Acidic forest soil of low fertility"@en ] ;
-    skos:exactMatch nalt:11601 ;
+            rdf:value "Acidic forest soil of low fertility"@en ],
+        [ dcterms:source agrovoc:c_36874 ;
+            rdf:value "Spodosols are acid soils characterized by a subsurface accumulation of humus that is complexed with Al and Fe."@en ] ;
+    skos:exactMatch agrovoc:c_36874,
+        nalt:11601 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
     skos:prefLabel "Spodosols USDA"@en .
 
@@ -128,6 +147,97 @@ eusoilvoc:USDASoilOrders a skos:Concept ;
         eusoilvoc:UltisolsUSDA,
         eusoilvoc:VertisolsUSDA ;
     skos:prefLabel "USDA soil orders"@en .
+
+eusoilvoc:SoilHorizonsUSDA skos:narrower eusoilvoc:AHorizonsUSDA,
+        eusoilvoc:BHorizonsUSDA,
+        eusoilvoc:CHorizonsUSDA,
+        eusoilvoc:DiagnosticHorizonsUSDA,
+        eusoilvoc:EHorizonsUSDA,
+        eusoilvoc:HardpansUSDA,
+        eusoilvoc:OrganicHorizonsUSDA,
+        eusoilvoc:SpodicHorizonsUSDA .
+
+eusoilvoc:AHorizonsUSDA a skos:Concept ;
+    skos:altLabel "A horizons"@en,
+        "A horizon"@en ;
+    skos:broader eusoilvoc:SoilHorizonsUSDA ;
+    skos:exactMatch agrovoc:c_47a98f68,
+        nalt:1556 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:prefLabel "A horizons USDA"@en .
+
+eusoilvoc:BHorizonsUSDA a skos:Concept ;
+    skos:altLabel "B horizons"@en,
+        "B horizon"@en ;
+    skos:broader eusoilvoc:SoilHorizonsUSDA ;
+    skos:definition [ dcterms:source agrovoc:c_6381571a ;
+            rdf:value "B horizons form below an O, A, or E horizon and they have undergone sufficient changes during soil genesis, such that the properties of their original parent material are no longer discernible."@en ] ;
+    skos:exactMatch agrovoc:c_6381571a,
+        nalt:14413 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:prefLabel "B horizons USDA"@en .
+
+eusoilvoc:CHorizonsUSDA a skos:Concept ;
+    skos:altLabel "C horizons"@en,
+        "C horizon"@en ;
+    skos:broader eusoilvoc:SoilHorizonsUSDA ;
+    skos:exactMatch agrovoc:c_016fddeb,
+        nalt:20702 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:prefLabel "C horizons USDA"@en .
+
+eusoilvoc:DiagnosticHorizonsUSDA a skos:Concept ;
+    skos:altLabel "diagnostic horizons"@en,
+        "diagnostic horizon"@en ;
+    skos:broader eusoilvoc:SoilHorizonsUSDA ;
+    skos:exactMatch agrovoc:c_29ac0905,
+        nalt:33019 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:narrower eusoilvoc:SpodicHorizonsUSDA ;
+    skos:prefLabel "diagnostic horizons USDA"@en .
+
+eusoilvoc:EHorizonsUSDA a skos:Concept ;
+    skos:altLabel "E horizons"@en,
+        "E horizon"@en ;
+    skos:broader eusoilvoc:SoilHorizonsUSDA ;
+    skos:definition [ dcterms:source agrovoc:c_f4fd14d8 ;
+            rdf:value "E (short for eluviated), is most commonly used to label a horizon that has been significantly leached of clay, iron, and aluminum oxides, which leaves a concentration of resistant minerals, such as quartz, in the sand and silt sizes. "@en ] ;
+    skos:exactMatch agrovoc:c_f4fd14d8,
+        nalt:35059 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:prefLabel "E horizons USDA"@en .
+
+eusoilvoc:HardpansUSDA a skos:Concept ;
+    skos:altLabel "hardpans"@en,
+        "hardpan"@en ;
+    skos:broader eusoilvoc:SoilHorizonsUSDA ;
+    skos:definition [ dcterms:source agrovoc:c_c27ddf24 ;
+            rdf:value "A hardened soil layer in the lower A or in the B horizon caused by cementation of soil particles with organic matter or with materials such as silica or calcium carbonate. The hardness does not change appreciably with changes in moisture content, and pieces of the hard layer do not disintegrate in water."@en ] ;
+    skos:exactMatch agrovoc:c_c27ddf24,
+        nalt:213766 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:prefLabel "hardpans USDA"@en .
+
+eusoilvoc:OrganicHorizonsUSDA a skos:Concept ;
+    skos:altLabel "organic horizons"@en,
+        "organic horizon"@en ;
+    skos:broader eusoilvoc:SoilHorizonsUSDA ;
+    skos:definition [ dcterms:source agrovoc:c_a4326722 ;
+            rdf:value "This layer generally forms above the mineral soil or occurs in an organic soil profile. The \"O\" stands for organic matter."@en ] ;
+    skos:exactMatch agrovoc:c_a4326722,
+        nalt:55521 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:prefLabel "organic horizons USDA"@en .
+
+eusoilvoc:SpodicHorizonsUSDA a skos:Concept ;
+    skos:altLabel "spodic horizons"@en,
+        "spodic horizon"@en ;
+    skos:broader eusoilvoc:DiagnosticHorizonsUSDA,
+        eusoilvoc:SoilHorizonsUSDA ;
+    skos:closeMatch agrovoc:c_6843b260 ;
+    skos:exactMatch nalt:63390 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:prefLabel "spodic horizons USDA"@en .
 
 eusoilvoc:AcceleratedErosion a skos:Concept ;
     skos:broader eusoilvoc:SoilErosion ;

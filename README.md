@@ -46,38 +46,51 @@ docker build -f docker/Dockerfile -t soilvoc .
 
 ### CSV interchange
 
-Cell 22 of `soil_vocabs.ipynb` contains the complete, self-contained exporter
+The `soil_vocabs.ipynb` notebook contains the complete, self-contained exporter
 from `SoilVoc.ttl` to `SoilVoc_concepts.csv`. The master CSV uses these columns:
 
 ```csv
-id,type,prefLabel,altLabel,definition,broader,narrower,property,exactMatch,closeMatch,definitionSource,conceptSource
+id,type,prefLabel,altLabel,definition,broader,narrower,property,exactMatch,closeMatch,definitionSource,conceptSource,broadMatch,unit,hasIndicator,isIndicatorOf,notation,hasQualifier,hasPrincipalQualifier,hasSupplementaryQualifier,permitsSpecifier,baseQualifier,usesSpecifier
 ```
 
 - `type` explicitly lists `skos:Concept` and, where applicable,
   `sosa:ObservableProperty` or `sosa:Procedure`. Types are not inferred from mappings.
+- `prefLabel`, `altLabel` and `definition` contain English (`@en`) text.
+  `notation` contains `skos:notation` codes, written without a language tag or
+  datatype.
 - Relationship columns contain full concept URIs, not labels. `broader` and
   `narrower` contain only reciprocal SKOS links. `property` belongs only to
   procedures and records explicit `sosa:isProcedureFor` links; restoration also
   creates the inverse `sosa:hasProcedure`. Specialized procedures may have a
   broader procedure and no direct `property` value.
+- `exactMatch`, `closeMatch` and `broadMatch` contain external SKOS mapping URIs.
+  `unit` records `qudt:hasUnit`. `hasIndicator` and `isIndicatorOf` record
+  `bao:BAO_0095002` and `bao:BAO_0002586`; both directions are stored explicitly.
+- `hasQualifier`, `hasPrincipalQualifier`, `hasSupplementaryQualifier`,
+  `permitsSpecifier`, `baseQualifier` and `usesSpecifier` record the WRB
+  properties of the same names declared in `viewer/data/ontology.ttl`
+  (`calwrb:` for the principal and supplementary qualifier properties,
+  `eusoilvoc:` for the others). Restoration adds no inverse or super-property
+  links for them.
 - List values use the exact separator ` | `. Escape literal pipes as `\|` and
   backslashes as `\\`. Semicolons are ordinary text. CSV quoting handles commas,
   quotes and line breaks. Literal whitespace is preserved.
 - `definition` and `definitionSource` are positionally paired lists. Retain empty
   source positions, including leading/trailing ones. A missing source preserves
   a direct definition literal; a supplied source creates a definition blank node
-  with `rdf:value` and `dcterms:source`. `conceptSource` records separate
-  concept-level provenance.
+  with `rdf:value` and `dcterms:source`. When a definition has several sources,
+  list them in the same position separated by single spaces (URIs cannot
+  contain spaces). `conceptSource` records separate concept-level provenance.
 
 The exporter and restoration script support the current English, single-scheme
-SoilVoc profile. They reject
-unsupported RDF, unknown columns, dangling references, inconsistent hierarchies
-and invalid procedure links instead of silently dropping information. Scheme and
+SoilVoc profile. They reject unsupported RDF, unknown columns, dangling
+hierarchy or procedure references, inconsistent hierarchies and invalid
+procedure links instead of silently dropping information. Scheme and
 top-concept declarations are reconstructed. Comparison includes every triple,
 ignores blank-node identifiers, and exits nonzero on a mismatch.
 
 Headers `ID`, `sourceLink`/`source link` and `isProcedureFor` are accepted as
-aliases for `id`, `definitionSource` and `property`. All twelve master columns
+aliases for `id`, `definitionSource` and `property`. All master columns
 remain required: feedback templates still need a separate reviewed import step
 to supply IDs/types and reconcile reciprocal links. Curated modules remain the
 authoritative sources; CSV restoration is an explicitly requested operation.

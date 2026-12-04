@@ -4,26 +4,6 @@
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
-eusoilvoc:AridisolsUSDA skos:definition [ dcterms:source agrovoc:c_490e91f0 ;
-            rdf:value "Aridisols are soils that are too dry for the growth of mesophytic plants. They are common in the deserts of the world."@en ] ;
-    skos:exactMatch agrovoc:c_490e91f0 .
-
-eusoilvoc:EntisolsUSDA skos:definition [ dcterms:source agrovoc:c_b10d627e ;
-            rdf:value "Entisols are soils that show little or no evidence of pedogenic horizon development."@en ] ;
-    skos:exactMatch agrovoc:c_b10d627e .
-
-eusoilvoc:GelisolsUSDA skos:definition [ dcterms:source agrovoc:c_44ac37ac ;
-            rdf:value "Gelisols, one of the 12 soil orders in the U.S. Soil Taxonomy, are characterized by permafrost conditions."@en ] ;
-    skos:exactMatch agrovoc:c_44ac37ac .
-
-eusoilvoc:InceptisolsUSDA skos:definition [ dcterms:source agrovoc:c_90831e99 ;
-            rdf:value "Inceptisols are soils of semiarid to humid environments that generally exhibit only moderate degrees of soil weathering and development."@en ] ;
-    skos:exactMatch agrovoc:c_90831e99 .
-
-eusoilvoc:MollisolsUSDA skos:definition [ dcterms:source agrovoc:c_ca2631da ;
-            rdf:value "Mollisols are soils that have a dark colored surface horizon relatively high in content of organic matter. The soils are base rich throughout and therefore quite fertile."@en ] ;
-    skos:exactMatch agrovoc:c_ca2631da .
-
 eusoilvoc:SoilAcidification skos:definition [ dcterms:source agrovoc:c_a97faca7 ;
             rdf:value "The lowering of the soil pH of the build-up of hydrogen and aluminium ions in the soil and the leaching of base cations such as calcium, magnesium, potassium and sodium. Soil acidification negatively affects soil fertility and compromises the production capacity of most agricultural soils."@en ] ;
     skos:exactMatch agrovoc:c_a97faca7 .
@@ -37,17 +17,6 @@ eusoilvoc:SoilMicropore skos:closeMatch agrovoc:c_35319 .
 eusoilvoc:SoilVolumetricMoistureContents skos:definition [ dcterms:source agrovoc:c_4b440f7a ;
             rdf:value "The volumetric water content is the volume of water per unit volume of soil, expressed as a percentage of the volume."@en ] ;
     skos:exactMatch agrovoc:c_4b440f7a .
-
-eusoilvoc:SpodosolsUSDA skos:definition [ dcterms:source agrovoc:c_36874 ;
-            rdf:value "Spodosols are acid soils characterized by a subsurface accumulation of humus that is complexed with Al and Fe."@en ] ;
-    skos:exactMatch agrovoc:c_36874 .
-
-eusoilvoc:AHorizons a skos:Concept ;
-    skos:altLabel "A horizon"@en ;
-    skos:broader eusoilvoc:SoilHorizons ;
-    skos:exactMatch agrovoc:c_47a98f68 ;
-    skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "A horizons"@en .
 
 eusoilvoc:AcidSoils a skos:Concept ;
     skos:altLabel "acid soil"@en ;
@@ -172,15 +141,6 @@ eusoilvoc:Arsenic a skos:Concept ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
     skos:prefLabel "arsenic"@en .
 
-eusoilvoc:BHorizons a skos:Concept ;
-    skos:altLabel "B horizon"@en ;
-    skos:broader eusoilvoc:SoilHorizons ;
-    skos:definition [ dcterms:source agrovoc:c_6381571a ;
-            rdf:value "B horizons form below an O, A, or E horizon and they have undergone sufficient changes during soil genesis, such that the properties of their original parent material are no longer discernible."@en ] ;
-    skos:exactMatch agrovoc:c_6381571a ;
-    skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "B horizons"@en .
-
 eusoilvoc:BarkMulches a skos:Concept ;
     skos:altLabel "bark mulch"@en ;
     skos:broader eusoilvoc:OrganicMulches ;
@@ -242,13 +202,6 @@ eusoilvoc:BuriedSoils a skos:Concept ;
     skos:exactMatch agrovoc:c_1154 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
     skos:prefLabel "buried soils"@en .
-
-eusoilvoc:CHorizons a skos:Concept ;
-    skos:altLabel "C horizon"@en ;
-    skos:broader eusoilvoc:SoilHorizons ;
-    skos:exactMatch agrovoc:c_016fddeb ;
-    skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "C horizons"@en .
 
 eusoilvoc:CalamineSoils a skos:Concept ;
     skos:altLabel "calamine soil"@en ;
@@ -425,15 +378,6 @@ eusoilvoc:DuneSoils a skos:Concept ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
     skos:prefLabel "dune soils"@en .
 
-eusoilvoc:EHorizons a skos:Concept ;
-    skos:altLabel "E horizon"@en ;
-    skos:broader eusoilvoc:SoilHorizons ;
-    skos:definition [ dcterms:source agrovoc:c_f4fd14d8 ;
-            rdf:value "E (short for eluviated), is most commonly used to label a horizon that has been significantly leached of clay, iron, and aluminum oxides, which leaves a concentration of resistant minerals, such as quartz, in the sand and silt sizes. "@en ] ;
-    skos:exactMatch agrovoc:c_f4fd14d8 ;
-    skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "E horizons"@en .
-
 eusoilvoc:Earthworms skos:broader eusoilvoc:SoilOrganisms .
 
 eusoilvoc:EdaphicFactors a skos:Concept ;
@@ -601,15 +545,6 @@ eusoilvoc:Halloysite a skos:Concept ;
     skos:exactMatch agrovoc:c_15838 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
     skos:prefLabel "halloysite"@en .
-
-eusoilvoc:Hardpans a skos:Concept ;
-    skos:altLabel "hardpan"@en ;
-    skos:broader eusoilvoc:SoilHorizons ;
-    skos:definition [ dcterms:source agrovoc:c_c27ddf24 ;
-            rdf:value "A hardened soil layer in the lower A or in the B horizon caused by cementation of soil particles with organic matter or with materials such as silica or calcium carbonate. The hardness does not change appreciably with changes in moisture content, and pieces of the hard layer do not disintegrate in water."@en ] ;
-    skos:exactMatch agrovoc:c_c27ddf24 ;
-    skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "hardpans"@en .
 
 eusoilvoc:Harrowing a skos:Concept ;
     skos:broader eusoilvoc:SoilTillage ;
@@ -1011,15 +946,6 @@ eusoilvoc:OrchardSoils a skos:Concept ;
     skos:exactMatch agrovoc:c_5378 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
     skos:prefLabel "orchard soils"@en .
-
-eusoilvoc:OrganicHorizons a skos:Concept ;
-    skos:altLabel "organic horizon"@en ;
-    skos:broader eusoilvoc:SoilHorizons ;
-    skos:definition [ dcterms:source agrovoc:c_a4326722 ;
-            rdf:value "This layer generally forms above the mineral soil or occurs in an organic soil profile. The \"O\" stands for organic matter."@en ] ;
-    skos:exactMatch agrovoc:c_a4326722 ;
-    skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "organic horizons"@en .
 
 eusoilvoc:OrganicSoils a skos:Concept ;
     skos:altLabel "organic soil"@en ;
@@ -2029,14 +1955,6 @@ eusoilvoc:DeepTillage a skos:Concept ;
     skos:narrower eusoilvoc:Subsoiling ;
     skos:prefLabel "deep tillage"@en .
 
-eusoilvoc:DiagnosticHorizons a skos:Concept ;
-    skos:altLabel "diagnostic horizon"@en ;
-    skos:broader eusoilvoc:SoilHorizons ;
-    skos:exactMatch agrovoc:c_29ac0905 ;
-    skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:narrower eusoilvoc:SpodicHorizons ;
-    skos:prefLabel "diagnostic horizons"@en .
-
 eusoilvoc:FreeLivingNematodes a skos:Concept ;
     skos:altLabel "free-living nematode"@en ;
     skos:broader eusoilvoc:Nematodes,
@@ -2293,16 +2211,6 @@ eusoilvoc:SoilWaterBalance a skos:Concept ;
 
 eusoilvoc:SoilpH skos:broader eusoilvoc:SoilChemicophysicalProperties ;
     skos:narrower eusoilvoc:RhizospherePH .
-
-eusoilvoc:SpodicHorizons a skos:Concept ;
-    skos:altLabel "spodic horizon"@en ;
-    skos:broader eusoilvoc:DiagnosticHorizons,
-        eusoilvoc:SoilHorizons ;
-    skos:definition [ dcterms:source agrovoc:c_6843b260 ;
-            rdf:value "The spodic horizon (from Gr. spodos, wood ash) is a dark coloured subsurface horizon which contains illuvial amorphous substances composed of organic matter and aluminium, with or without iron. "@en ] ;
-    skos:exactMatch agrovoc:c_6843b260 ;
-    skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:prefLabel "spodic horizons"@en .
 
 eusoilvoc:Subsoil a skos:Concept ;
     skos:broader eusoilvoc:Soil,
@@ -2897,14 +2805,6 @@ eusoilvoc:SoilHorizons a skos:Concept ;
             rdf:value "In soil science: relatively uniform materials that extend laterally, continuously or discontinuously, throughout the pedounit; it runs approximately parallel to the surface of the ground and differs from the related horizons in many chemical, physical and biological properties."@en ] ;
     skos:exactMatch agrovoc:c_32749 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
-    skos:narrower eusoilvoc:AHorizons,
-        eusoilvoc:BHorizons,
-        eusoilvoc:CHorizons,
-        eusoilvoc:DiagnosticHorizons,
-        eusoilvoc:EHorizons,
-        eusoilvoc:Hardpans,
-        eusoilvoc:OrganicHorizons,
-        eusoilvoc:SpodicHorizons ;
     skos:prefLabel "soil horizons"@en .
 
 eusoilvoc:SoilSciences a skos:Concept ;

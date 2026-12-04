@@ -160,6 +160,17 @@ eusoilvoc:SoilHorizonBoundary a skos:Concept ;
         eusoilvoc:BoundaryTopography ;
     skos:prefLabel "soil horizon boundary"@en .
 
+eusoilvoc:SoilHorizons skos:narrower eusoilvoc:SoilHorizonsFAO,
+        eusoilvoc:SoilHorizonsUSDA .
+
+eusoilvoc:SoilHorizonsFAO a skos:Concept ;
+    skos:broader eusoilvoc:SoilHorizons ;
+    skos:prefLabel "soil horizons FAO"@en .
+
+eusoilvoc:SoilHorizonsUSDA a skos:Concept ;
+    skos:broader eusoilvoc:SoilHorizons ;
+    skos:prefLabel "soil horizons USDA"@en .
+
 eusoilvoc:SoilMesofauna a skos:Concept ;
     skos:prefLabel "soil mesofauna"@en .
 
