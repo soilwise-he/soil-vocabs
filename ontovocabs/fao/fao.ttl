@@ -15,6 +15,8 @@ eusoilvoc:SoilClassificationFAO1974 a skos:Concept ;
     skos:prefLabel "Soil classification FAO 1974"@en .
 
 eusoilvoc:MajorSoilGroupingsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19>,
+        <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
     skos:broader eusoilvoc:SoilClassificationFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
     skos:narrower eusoilvoc:AcrisolsFAO1974,
@@ -46,192 +48,1271 @@ eusoilvoc:MajorSoilGroupingsFAO1974 a skos:Concept ;
     skos:prefLabel "Major soil groupings FAO 1974"@en .
 
 eusoilvoc:AcrisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
     skos:altLabel "Acrisols"@en,
         "Acrisol"@en ;
     skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:narrower eusoilvoc:FerricAcrisolsFAO1974,
+        eusoilvoc:GleyicAcrisolsFAO1974,
+        eusoilvoc:HumicAcrisolsFAO1974,
+        eusoilvoc:OrthicAcrisolsFAO1974,
+        eusoilvoc:PlinthicAcrisolsFAO1974 ;
+    skos:notation "A" ;
     skos:prefLabel "Acrisols FAO 1974"@en .
 
+eusoilvoc:FerricAcrisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Ferric Acrisols"@en,
+        "Ferric Acrisol"@en ;
+    skos:broader eusoilvoc:AcrisolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Af" ;
+    skos:prefLabel "Ferric Acrisols FAO 1974"@en .
+
+eusoilvoc:GleyicAcrisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Gleyic Acrisols"@en,
+        "Gleyic Acrisol"@en ;
+    skos:broader eusoilvoc:AcrisolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Ag" ;
+    skos:prefLabel "Gleyic Acrisols FAO 1974"@en .
+
+eusoilvoc:HumicAcrisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Humic Acrisols"@en,
+        "Humic Acrisol"@en ;
+    skos:broader eusoilvoc:AcrisolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Ah" ;
+    skos:prefLabel "Humic Acrisols FAO 1974"@en .
+
+eusoilvoc:OrthicAcrisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Orthic Acrisols"@en,
+        "Orthic Acrisol"@en ;
+    skos:broader eusoilvoc:AcrisolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Ao" ;
+    skos:prefLabel "Orthic Acrisols FAO 1974"@en .
+
+eusoilvoc:PlinthicAcrisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Plinthic Acrisols"@en,
+        "Plinthic Acrisol"@en ;
+    skos:broader eusoilvoc:AcrisolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Ap" ;
+    skos:prefLabel "Plinthic Acrisols FAO 1974"@en .
+
 eusoilvoc:AndosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
     skos:altLabel "Andosols"@en,
         "Andosol"@en ;
     skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:narrower eusoilvoc:HumicAndosolsFAO1974,
+        eusoilvoc:MollicAndosolsFAO1974,
+        eusoilvoc:OchricAndosolsFAO1974,
+        eusoilvoc:VitricAndosolsFAO1974 ;
+    skos:notation "T" ;
     skos:prefLabel "Andosols FAO 1974"@en .
 
+eusoilvoc:HumicAndosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Humic Andosols"@en,
+        "Humic Andosol"@en ;
+    skos:broader eusoilvoc:AndosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Th" ;
+    skos:prefLabel "Humic Andosols FAO 1974"@en .
+
+eusoilvoc:MollicAndosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Mollic Andosols"@en,
+        "Mollic Andosol"@en ;
+    skos:broader eusoilvoc:AndosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Tm" ;
+    skos:prefLabel "Mollic Andosols FAO 1974"@en .
+
+eusoilvoc:OchricAndosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Ochric Andosols"@en,
+        "Ochric Andosol"@en ;
+    skos:broader eusoilvoc:AndosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "To" ;
+    skos:prefLabel "Ochric Andosols FAO 1974"@en .
+
+eusoilvoc:VitricAndosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Vitric Andosols"@en,
+        "Vitric Andosol"@en ;
+    skos:broader eusoilvoc:AndosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Tv" ;
+    skos:prefLabel "Vitric Andosols FAO 1974"@en .
+
 eusoilvoc:ArenosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
     skos:altLabel "Arenosols"@en,
         "Arenosol"@en ;
     skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:narrower eusoilvoc:AlbicArenosolsFAO1974,
+        eusoilvoc:CambicArenosolsFAO1974,
+        eusoilvoc:FerralicArenosolsFAO1974,
+        eusoilvoc:LuvicArenosolsFAO1974 ;
+    skos:notation "Q" ;
     skos:prefLabel "Arenosols FAO 1974"@en .
 
+eusoilvoc:AlbicArenosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Albic Arenosols"@en,
+        "Albic Arenosol"@en ;
+    skos:broader eusoilvoc:ArenosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Qa" ;
+    skos:prefLabel "Albic Arenosols FAO 1974"@en .
+
+eusoilvoc:CambicArenosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Cambic Arenosols"@en,
+        "Cambic Arenosol"@en ;
+    skos:broader eusoilvoc:ArenosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Qc" ;
+    skos:prefLabel "Cambic Arenosols FAO 1974"@en .
+
+eusoilvoc:FerralicArenosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Ferralic Arenosols"@en,
+        "Ferralic Arenosol"@en ;
+    skos:broader eusoilvoc:ArenosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Qf" ;
+    skos:prefLabel "Ferralic Arenosols FAO 1974"@en .
+
+eusoilvoc:LuvicArenosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Luvic Arenosols"@en,
+        "Luvic Arenosol"@en ;
+    skos:broader eusoilvoc:ArenosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Ql" ;
+    skos:prefLabel "Luvic Arenosols FAO 1974"@en .
+
 eusoilvoc:CambisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
     skos:altLabel "Cambisols"@en,
         "Cambisol"@en ;
     skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:narrower eusoilvoc:CalcicCambisolsFAO1974,
+        eusoilvoc:ChromicCambisolsFAO1974,
+        eusoilvoc:DystricCambisolsFAO1974,
+        eusoilvoc:EutricCambisolsFAO1974,
+        eusoilvoc:FerralicCambisolsFAO1974,
+        eusoilvoc:GelicCambisolsFAO1974,
+        eusoilvoc:GleyicCambisolsFAO1974,
+        eusoilvoc:HumicCambisolsFAO1974,
+        eusoilvoc:VerticCambisolsFAO1974 ;
+    skos:notation "B" ;
     skos:prefLabel "Cambisols FAO 1974"@en .
 
+eusoilvoc:CalcicCambisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Calcic Cambisols"@en,
+        "Calcic Cambisol"@en ;
+    skos:broader eusoilvoc:CambisolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Bk" ;
+    skos:prefLabel "Calcic Cambisols FAO 1974"@en .
+
+eusoilvoc:ChromicCambisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Chromic Cambisols"@en,
+        "Chromic Cambisol"@en ;
+    skos:broader eusoilvoc:CambisolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Bc" ;
+    skos:prefLabel "Chromic Cambisols FAO 1974"@en .
+
+eusoilvoc:DystricCambisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Dystric Cambisols"@en,
+        "Dystric Cambisol"@en ;
+    skos:broader eusoilvoc:CambisolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Bd" ;
+    skos:prefLabel "Dystric Cambisols FAO 1974"@en .
+
+eusoilvoc:EutricCambisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Eutric Cambisols"@en,
+        "Eutric Cambisol"@en ;
+    skos:broader eusoilvoc:CambisolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Be" ;
+    skos:prefLabel "Eutric Cambisols FAO 1974"@en .
+
+eusoilvoc:FerralicCambisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Ferralic Cambisols"@en,
+        "Ferralic Cambisol"@en ;
+    skos:broader eusoilvoc:CambisolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Bf" ;
+    skos:prefLabel "Ferralic Cambisols FAO 1974"@en .
+
+eusoilvoc:GelicCambisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Gelic Cambisols"@en,
+        "Gelic Cambisol"@en ;
+    skos:broader eusoilvoc:CambisolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Bx" ;
+    skos:prefLabel "Gelic Cambisols FAO 1974"@en .
+
+eusoilvoc:GleyicCambisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Gleyic Cambisols"@en,
+        "Gleyic Cambisol"@en ;
+    skos:broader eusoilvoc:CambisolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Bg" ;
+    skos:prefLabel "Gleyic Cambisols FAO 1974"@en .
+
+eusoilvoc:HumicCambisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Humic Cambisols"@en,
+        "Humic Cambisol"@en ;
+    skos:broader eusoilvoc:CambisolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Bh" ;
+    skos:prefLabel "Humic Cambisols FAO 1974"@en .
+
+eusoilvoc:VerticCambisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Vertic Cambisols"@en,
+        "Vertic Cambisol"@en ;
+    skos:broader eusoilvoc:CambisolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Bv" ;
+    skos:prefLabel "Vertic Cambisols FAO 1974"@en .
+
 eusoilvoc:ChernozemsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
     skos:altLabel "Chernozems"@en,
         "Chernozem"@en ;
     skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:narrower eusoilvoc:CalcicChernozemsFAO1974,
+        eusoilvoc:GlossicChernozemsFAO1974,
+        eusoilvoc:HaplicChernozemsFAO1974,
+        eusoilvoc:LuvicChernozemsFAO1974 ;
+    skos:notation "C" ;
     skos:prefLabel "Chernozems FAO 1974"@en .
 
+eusoilvoc:CalcicChernozemsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Calcic Chernozems"@en,
+        "Calcic Chernozem"@en ;
+    skos:broader eusoilvoc:ChernozemsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Ck" ;
+    skos:prefLabel "Calcic Chernozems FAO 1974"@en .
+
+eusoilvoc:GlossicChernozemsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Glossic Chernozems"@en,
+        "Glossic Chernozem"@en ;
+    skos:broader eusoilvoc:ChernozemsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Cg" ;
+    skos:prefLabel "Glossic Chernozems FAO 1974"@en .
+
+eusoilvoc:HaplicChernozemsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Haplic Chernozems"@en,
+        "Haplic Chernozem"@en ;
+    skos:broader eusoilvoc:ChernozemsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Ch" ;
+    skos:prefLabel "Haplic Chernozems FAO 1974"@en .
+
+eusoilvoc:LuvicChernozemsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Luvic Chernozems"@en,
+        "Luvic Chernozem"@en ;
+    skos:broader eusoilvoc:ChernozemsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Cl" ;
+    skos:prefLabel "Luvic Chernozems FAO 1974"@en .
+
 eusoilvoc:FerralsolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
     skos:altLabel "Ferralsols"@en,
         "Ferralsol"@en ;
     skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:narrower eusoilvoc:AcricFerralsolsFAO1974,
+        eusoilvoc:HumicFerralsolsFAO1974,
+        eusoilvoc:OrthicFerralsolsFAO1974,
+        eusoilvoc:PlinthicFerralsolsFAO1974,
+        eusoilvoc:RhodicFerralsolsFAO1974,
+        eusoilvoc:XanthicFerralsolsFAO1974 ;
+    skos:notation "F" ;
     skos:prefLabel "Ferralsols FAO 1974"@en .
 
+eusoilvoc:AcricFerralsolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Acric Ferralsols"@en,
+        "Acric Ferralsol"@en ;
+    skos:broader eusoilvoc:FerralsolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Fa" ;
+    skos:prefLabel "Acric Ferralsols FAO 1974"@en .
+
+eusoilvoc:HumicFerralsolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Humic Ferralsols"@en,
+        "Humic Ferralsol"@en ;
+    skos:broader eusoilvoc:FerralsolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Fh" ;
+    skos:prefLabel "Humic Ferralsols FAO 1974"@en .
+
+eusoilvoc:OrthicFerralsolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Orthic Ferralsols"@en,
+        "Orthic Ferralsol"@en ;
+    skos:broader eusoilvoc:FerralsolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Fo" ;
+    skos:prefLabel "Orthic Ferralsols FAO 1974"@en .
+
+eusoilvoc:PlinthicFerralsolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Plinthic Ferralsols"@en,
+        "Plinthic Ferralsol"@en ;
+    skos:broader eusoilvoc:FerralsolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Fp" ;
+    skos:prefLabel "Plinthic Ferralsols FAO 1974"@en .
+
+eusoilvoc:RhodicFerralsolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Rhodic Ferralsols"@en,
+        "Rhodic Ferralsol"@en ;
+    skos:broader eusoilvoc:FerralsolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Fr" ;
+    skos:prefLabel "Rhodic Ferralsols FAO 1974"@en .
+
+eusoilvoc:XanthicFerralsolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Xanthic Ferralsols"@en,
+        "Xanthic Ferralsol"@en ;
+    skos:broader eusoilvoc:FerralsolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Fx" ;
+    skos:prefLabel "Xanthic Ferralsols FAO 1974"@en .
+
 eusoilvoc:FluvisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
     skos:altLabel "Fluvisols"@en,
         "Fluvisol"@en ;
     skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:narrower eusoilvoc:CalcaricFluvisolsFAO1974,
+        eusoilvoc:DystricFluvisolsFAO1974,
+        eusoilvoc:EutricFluvisolsFAO1974,
+        eusoilvoc:ThionicFluvisolsFAO1974 ;
+    skos:notation "J" ;
     skos:prefLabel "Fluvisols FAO 1974"@en .
 
+eusoilvoc:CalcaricFluvisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Calcaric Fluvisols"@en,
+        "Calcaric Fluvisol"@en ;
+    skos:broader eusoilvoc:FluvisolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Jc" ;
+    skos:prefLabel "Calcaric Fluvisols FAO 1974"@en .
+
+eusoilvoc:DystricFluvisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Dystric Fluvisols"@en,
+        "Dystric Fluvisol"@en ;
+    skos:broader eusoilvoc:FluvisolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Jd" ;
+    skos:prefLabel "Dystric Fluvisols FAO 1974"@en .
+
+eusoilvoc:EutricFluvisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Eutric Fluvisols"@en,
+        "Eutric Fluvisol"@en ;
+    skos:broader eusoilvoc:FluvisolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Je" ;
+    skos:prefLabel "Eutric Fluvisols FAO 1974"@en .
+
+eusoilvoc:ThionicFluvisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Thionic Fluvisols"@en,
+        "Thionic Fluvisol"@en ;
+    skos:broader eusoilvoc:FluvisolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Jt" ;
+    skos:prefLabel "Thionic Fluvisols FAO 1974"@en .
+
 eusoilvoc:GleysolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
     skos:altLabel "Gleysols"@en,
         "Gleysol"@en ;
     skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:narrower eusoilvoc:CalcaricGleysolsFAO1974,
+        eusoilvoc:DystricGleysolsFAO1974,
+        eusoilvoc:EutricGleysolsFAO1974,
+        eusoilvoc:GelicGleysolsFAO1974,
+        eusoilvoc:HumicGleysolsFAO1974,
+        eusoilvoc:MollicGleysolsFAO1974,
+        eusoilvoc:PlinthicGleysolsFAO1974 ;
+    skos:notation "G" ;
     skos:prefLabel "Gleysols FAO 1974"@en .
 
+eusoilvoc:CalcaricGleysolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Calcaric Gleysols"@en,
+        "Calcaric Gleysol"@en ;
+    skos:broader eusoilvoc:GleysolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Gc" ;
+    skos:prefLabel "Calcaric Gleysols FAO 1974"@en .
+
+eusoilvoc:DystricGleysolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Dystric Gleysols"@en,
+        "Dystric Gleysol"@en ;
+    skos:broader eusoilvoc:GleysolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Gd" ;
+    skos:prefLabel "Dystric Gleysols FAO 1974"@en .
+
+eusoilvoc:EutricGleysolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Eutric Gleysols"@en,
+        "Eutric Gleysol"@en ;
+    skos:broader eusoilvoc:GleysolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Ge" ;
+    skos:prefLabel "Eutric Gleysols FAO 1974"@en .
+
+eusoilvoc:GelicGleysolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Gelic Gleysols"@en,
+        "Gelic Gleysol"@en ;
+    skos:broader eusoilvoc:GleysolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Gx" ;
+    skos:prefLabel "Gelic Gleysols FAO 1974"@en .
+
+eusoilvoc:HumicGleysolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Humic Gleysols"@en,
+        "Humic Gleysol"@en ;
+    skos:broader eusoilvoc:GleysolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Gh" ;
+    skos:prefLabel "Humic Gleysols FAO 1974"@en .
+
+eusoilvoc:MollicGleysolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Mollic Gleysols"@en,
+        "Mollic Gleysol"@en ;
+    skos:broader eusoilvoc:GleysolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Gm" ;
+    skos:prefLabel "Mollic Gleysols FAO 1974"@en .
+
+eusoilvoc:PlinthicGleysolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Plinthic Gleysols"@en,
+        "Plinthic Gleysol"@en ;
+    skos:broader eusoilvoc:GleysolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Gp" ;
+    skos:prefLabel "Plinthic Gleysols FAO 1974"@en .
+
 eusoilvoc:GreyzemsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
     skos:altLabel "greyzems"@en,
         "greyzem"@en ;
     skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:exactMatch agrovoc:c_3386 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:narrower eusoilvoc:GleyicGreyzemsFAO1974,
+        eusoilvoc:OrthicGreyzemsFAO1974 ;
+    skos:notation "M" ;
     skos:prefLabel "Greyzems FAO 1974"@en .
 
+eusoilvoc:GleyicGreyzemsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Gleyic Greyzems"@en,
+        "Gleyic Greyzem"@en ;
+    skos:broader eusoilvoc:GreyzemsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Mg" ;
+    skos:prefLabel "Gleyic Greyzems FAO 1974"@en .
+
+eusoilvoc:OrthicGreyzemsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Orthic Greyzems"@en,
+        "Orthic Greyzem"@en ;
+    skos:broader eusoilvoc:GreyzemsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Mo" ;
+    skos:prefLabel "Orthic Greyzems FAO 1974"@en .
+
 eusoilvoc:HistosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
     skos:altLabel "Histosols"@en,
         "Histosol"@en ;
     skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:narrower eusoilvoc:DystricHistosolsFAO1974,
+        eusoilvoc:EutricHistosolsFAO1974,
+        eusoilvoc:GelicHistosolsFAO1974 ;
+    skos:notation "O" ;
     skos:prefLabel "Histosols FAO 1974"@en .
 
+eusoilvoc:DystricHistosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Dystric Histosols"@en,
+        "Dystric Histosol"@en ;
+    skos:broader eusoilvoc:HistosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Od" ;
+    skos:prefLabel "Dystric Histosols FAO 1974"@en .
+
+eusoilvoc:EutricHistosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Eutric Histosols"@en,
+        "Eutric Histosol"@en ;
+    skos:broader eusoilvoc:HistosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Oe" ;
+    skos:prefLabel "Eutric Histosols FAO 1974"@en .
+
+eusoilvoc:GelicHistosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Gelic Histosols"@en,
+        "Gelic Histosol"@en ;
+    skos:broader eusoilvoc:HistosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Ox" ;
+    skos:prefLabel "Gelic Histosols FAO 1974"@en .
+
 eusoilvoc:KastanozemsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
     skos:altLabel "Kastanozems"@en,
         "Kastanozem"@en ;
     skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:narrower eusoilvoc:CalcicKastanozemsFAO1974,
+        eusoilvoc:HaplicKastanozemsFAO1974,
+        eusoilvoc:LuvicKastanozemsFAO1974 ;
+    skos:notation "K" ;
     skos:prefLabel "Kastanozems FAO 1974"@en .
 
+eusoilvoc:CalcicKastanozemsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Calcic Kastanozems"@en,
+        "Calcic Kastanozem"@en ;
+    skos:broader eusoilvoc:KastanozemsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Kk" ;
+    skos:prefLabel "Calcic Kastanozems FAO 1974"@en .
+
+eusoilvoc:HaplicKastanozemsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Haplic Kastanozems"@en,
+        "Haplic Kastanozem"@en ;
+    skos:broader eusoilvoc:KastanozemsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Kh" ;
+    skos:prefLabel "Haplic Kastanozems FAO 1974"@en .
+
+eusoilvoc:LuvicKastanozemsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Luvic Kastanozems"@en,
+        "Luvic Kastanozem"@en ;
+    skos:broader eusoilvoc:KastanozemsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Kl" ;
+    skos:prefLabel "Luvic Kastanozems FAO 1974"@en .
+
 eusoilvoc:LithosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
     skos:altLabel "lithosols"@en,
         "lithosol"@en ;
     skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:exactMatch agrovoc:c_4389 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "I" ;
     skos:prefLabel "Lithosols FAO 1974"@en .
 
 eusoilvoc:LuvisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
     skos:altLabel "Luvisols"@en,
         "Luvisol"@en ;
     skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:narrower eusoilvoc:AlbicLuvisolsFAO1974,
+        eusoilvoc:CalcicLuvisolsFAO1974,
+        eusoilvoc:ChromicLuvisolsFAO1974,
+        eusoilvoc:FerricLuvisolsFAO1974,
+        eusoilvoc:GleyicLuvisolsFAO1974,
+        eusoilvoc:OrthicLuvisolsFAO1974,
+        eusoilvoc:PlinthicLuvisolsFAO1974,
+        eusoilvoc:VerticLuvisolsFAO1974 ;
+    skos:notation "L" ;
     skos:prefLabel "Luvisols FAO 1974"@en .
 
+eusoilvoc:AlbicLuvisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Albic Luvisols"@en,
+        "Albic Luvisol"@en ;
+    skos:broader eusoilvoc:LuvisolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "La" ;
+    skos:prefLabel "Albic Luvisols FAO 1974"@en .
+
+eusoilvoc:CalcicLuvisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Calcic Luvisols"@en,
+        "Calcic Luvisol"@en ;
+    skos:broader eusoilvoc:LuvisolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Lk" ;
+    skos:prefLabel "Calcic Luvisols FAO 1974"@en .
+
+eusoilvoc:ChromicLuvisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Chromic Luvisols"@en,
+        "Chromic Luvisol"@en ;
+    skos:broader eusoilvoc:LuvisolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Lc" ;
+    skos:prefLabel "Chromic Luvisols FAO 1974"@en .
+
+eusoilvoc:FerricLuvisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Ferric Luvisols"@en,
+        "Ferric Luvisol"@en ;
+    skos:broader eusoilvoc:LuvisolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Lf" ;
+    skos:prefLabel "Ferric Luvisols FAO 1974"@en .
+
+eusoilvoc:GleyicLuvisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Gleyic Luvisols"@en,
+        "Gleyic Luvisol"@en ;
+    skos:broader eusoilvoc:LuvisolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Lg" ;
+    skos:prefLabel "Gleyic Luvisols FAO 1974"@en .
+
+eusoilvoc:OrthicLuvisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Orthic Luvisols"@en,
+        "Orthic Luvisol"@en ;
+    skos:broader eusoilvoc:LuvisolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Lo" ;
+    skos:prefLabel "Orthic Luvisols FAO 1974"@en .
+
+eusoilvoc:PlinthicLuvisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Plinthic Luvisols"@en,
+        "Plinthic Luvisol"@en ;
+    skos:broader eusoilvoc:LuvisolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Lp" ;
+    skos:prefLabel "Plinthic Luvisols FAO 1974"@en .
+
+eusoilvoc:VerticLuvisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Vertic Luvisols"@en,
+        "Vertic Luvisol"@en ;
+    skos:broader eusoilvoc:LuvisolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Lv" ;
+    skos:prefLabel "Vertic Luvisols FAO 1974"@en .
+
 eusoilvoc:NitosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
     skos:altLabel "Nitosols"@en,
         "Nitosol"@en ;
     skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:narrower eusoilvoc:DystricNitosolsFAO1974,
+        eusoilvoc:EutricNitosolsFAO1974,
+        eusoilvoc:HumicNitosolsFAO1974 ;
+    skos:notation "N" ;
     skos:prefLabel "Nitosols FAO 1974"@en .
 
+eusoilvoc:DystricNitosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Dystric Nitosols"@en,
+        "Dystric Nitosol"@en ;
+    skos:broader eusoilvoc:NitosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Nd" ;
+    skos:prefLabel "Dystric Nitosols FAO 1974"@en .
+
+eusoilvoc:EutricNitosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Eutric Nitosols"@en,
+        "Eutric Nitosol"@en ;
+    skos:broader eusoilvoc:NitosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Ne" ;
+    skos:prefLabel "Eutric Nitosols FAO 1974"@en .
+
+eusoilvoc:HumicNitosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Humic Nitosols"@en,
+        "Humic Nitosol"@en ;
+    skos:broader eusoilvoc:NitosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Nh" ;
+    skos:prefLabel "Humic Nitosols FAO 1974"@en .
+
 eusoilvoc:PhaeozemsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
     skos:altLabel "Phaeozems"@en,
         "Phaeozem"@en ;
     skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:narrower eusoilvoc:CalcaricPhaeozemsFAO1974,
+        eusoilvoc:GleyicPhaeozemsFAO1974,
+        eusoilvoc:HaplicPhaeozemsFAO1974,
+        eusoilvoc:LuvicPhaeozemsFAO1974 ;
+    skos:notation "H" ;
     skos:prefLabel "Phaeozems FAO 1974"@en .
 
+eusoilvoc:CalcaricPhaeozemsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Calcaric Phaeozems"@en,
+        "Calcaric Phaeozem"@en ;
+    skos:broader eusoilvoc:PhaeozemsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Hc" ;
+    skos:prefLabel "Calcaric Phaeozems FAO 1974"@en .
+
+eusoilvoc:GleyicPhaeozemsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Gleyic Phaeozems"@en,
+        "Gleyic Phaeozem"@en ;
+    skos:broader eusoilvoc:PhaeozemsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Hg" ;
+    skos:prefLabel "Gleyic Phaeozems FAO 1974"@en .
+
+eusoilvoc:HaplicPhaeozemsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Haplic Phaeozems"@en,
+        "Haplic Phaeozem"@en ;
+    skos:broader eusoilvoc:PhaeozemsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Hh" ;
+    skos:prefLabel "Haplic Phaeozems FAO 1974"@en .
+
+eusoilvoc:LuvicPhaeozemsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Luvic Phaeozems"@en,
+        "Luvic Phaeozem"@en ;
+    skos:broader eusoilvoc:PhaeozemsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Hl" ;
+    skos:prefLabel "Luvic Phaeozems FAO 1974"@en .
+
 eusoilvoc:PlanosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
     skos:altLabel "Planosols"@en,
         "Planosol"@en ;
     skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:narrower eusoilvoc:DystricPlanosolsFAO1974,
+        eusoilvoc:EutricPlanosolsFAO1974,
+        eusoilvoc:GelicPlanosolsFAO1974,
+        eusoilvoc:HumicPlanosolsFAO1974,
+        eusoilvoc:MollicPlanosolsFAO1974,
+        eusoilvoc:SolodicPlanosolsFAO1974 ;
+    skos:notation "W" ;
     skos:prefLabel "Planosols FAO 1974"@en .
 
+eusoilvoc:DystricPlanosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Dystric Planosols"@en,
+        "Dystric Planosol"@en ;
+    skos:broader eusoilvoc:PlanosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Wd" ;
+    skos:prefLabel "Dystric Planosols FAO 1974"@en .
+
+eusoilvoc:EutricPlanosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Eutric Planosols"@en,
+        "Eutric Planosol"@en ;
+    skos:broader eusoilvoc:PlanosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "We" ;
+    skos:prefLabel "Eutric Planosols FAO 1974"@en .
+
+eusoilvoc:GelicPlanosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Gelic Planosols"@en,
+        "Gelic Planosol"@en ;
+    skos:broader eusoilvoc:PlanosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Wx" ;
+    skos:prefLabel "Gelic Planosols FAO 1974"@en .
+
+eusoilvoc:HumicPlanosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Humic Planosols"@en,
+        "Humic Planosol"@en ;
+    skos:broader eusoilvoc:PlanosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Wh" ;
+    skos:prefLabel "Humic Planosols FAO 1974"@en .
+
+eusoilvoc:MollicPlanosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Mollic Planosols"@en,
+        "Mollic Planosol"@en ;
+    skos:broader eusoilvoc:PlanosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Wm" ;
+    skos:prefLabel "Mollic Planosols FAO 1974"@en .
+
+eusoilvoc:SolodicPlanosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Solodic Planosols"@en,
+        "Solodic Planosol"@en ;
+    skos:broader eusoilvoc:PlanosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Ws" ;
+    skos:prefLabel "Solodic Planosols FAO 1974"@en .
+
 eusoilvoc:PodzolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
     skos:altLabel "Podzols"@en,
         "Podzol"@en ;
     skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:narrower eusoilvoc:FerricPodzolsFAO1974,
+        eusoilvoc:GleyicPodzolsFAO1974,
+        eusoilvoc:HumicPodzolsFAO1974,
+        eusoilvoc:LepticPodzolsFAO1974,
+        eusoilvoc:OrthicPodzolsFAO1974,
+        eusoilvoc:PlacicPodzolsFAO1974 ;
+    skos:notation "P" ;
     skos:prefLabel "Podzols FAO 1974"@en .
 
+eusoilvoc:FerricPodzolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Ferric Podzols"@en,
+        "Ferric Podzol"@en ;
+    skos:broader eusoilvoc:PodzolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Pf" ;
+    skos:prefLabel "Ferric Podzols FAO 1974"@en .
+
+eusoilvoc:GleyicPodzolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Gleyic Podzols"@en,
+        "Gleyic Podzol"@en ;
+    skos:broader eusoilvoc:PodzolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Pg" ;
+    skos:prefLabel "Gleyic Podzols FAO 1974"@en .
+
+eusoilvoc:HumicPodzolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Humic Podzols"@en,
+        "Humic Podzol"@en ;
+    skos:broader eusoilvoc:PodzolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Ph" ;
+    skos:prefLabel "Humic Podzols FAO 1974"@en .
+
+eusoilvoc:LepticPodzolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Leptic Podzols"@en,
+        "Leptic Podzol"@en ;
+    skos:broader eusoilvoc:PodzolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Pl" ;
+    skos:prefLabel "Leptic Podzols FAO 1974"@en .
+
+eusoilvoc:OrthicPodzolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Orthic Podzols"@en,
+        "Orthic Podzol"@en ;
+    skos:broader eusoilvoc:PodzolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Po" ;
+    skos:prefLabel "Orthic Podzols FAO 1974"@en .
+
+eusoilvoc:PlacicPodzolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Placic Podzols"@en,
+        "Placic Podzol"@en ;
+    skos:broader eusoilvoc:PodzolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Pp" ;
+    skos:prefLabel "Placic Podzols FAO 1974"@en .
+
 eusoilvoc:PodzoluvisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
     skos:altLabel "podzoluvisols"@en,
         "podzoluvisol"@en ;
     skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:exactMatch agrovoc:c_6045 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:narrower eusoilvoc:DystricPodzoluvisolsFAO1974,
+        eusoilvoc:EutricPodzoluvisolsFAO1974,
+        eusoilvoc:GleyicPodzoluvisolsFAO1974 ;
+    skos:notation "D" ;
     skos:prefLabel "Podzoluvisols FAO 1974"@en .
 
+eusoilvoc:DystricPodzoluvisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Dystric Podzoluvisols"@en,
+        "Dystric Podzoluvisol"@en ;
+    skos:broader eusoilvoc:PodzoluvisolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Dd" ;
+    skos:prefLabel "Dystric Podzoluvisols FAO 1974"@en .
+
+eusoilvoc:EutricPodzoluvisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Eutric Podzoluvisols"@en,
+        "Eutric Podzoluvisol"@en ;
+    skos:broader eusoilvoc:PodzoluvisolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "De" ;
+    skos:prefLabel "Eutric Podzoluvisols FAO 1974"@en .
+
+eusoilvoc:GleyicPodzoluvisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=20> ;
+    skos:altLabel "Gleyic Podzoluvisols"@en,
+        "Gleyic Podzoluvisol"@en ;
+    skos:broader eusoilvoc:PodzoluvisolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Dg" ;
+    skos:prefLabel "Gleyic Podzoluvisols FAO 1974"@en .
+
 eusoilvoc:RankersFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
     skos:altLabel "rankers"@en,
         "ranker"@en ;
     skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:exactMatch agrovoc:c_6450 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "U" ;
     skos:prefLabel "Rankers FAO 1974"@en .
 
 eusoilvoc:RegosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
     skos:altLabel "Regosols"@en,
         "Regosol"@en ;
     skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:narrower eusoilvoc:CalcaricRegosolsFAO1974,
+        eusoilvoc:DystricRegosolsFAO1974,
+        eusoilvoc:EutricRegosolsFAO1974,
+        eusoilvoc:GelicRegosolsFAO1974 ;
+    skos:notation "R" ;
     skos:prefLabel "Regosols FAO 1974"@en .
 
+eusoilvoc:CalcaricRegosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Calcaric Regosols"@en,
+        "Calcaric Regosol"@en ;
+    skos:broader eusoilvoc:RegosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Rc" ;
+    skos:prefLabel "Calcaric Regosols FAO 1974"@en .
+
+eusoilvoc:DystricRegosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Dystric Regosols"@en,
+        "Dystric Regosol"@en ;
+    skos:broader eusoilvoc:RegosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Rd" ;
+    skos:prefLabel "Dystric Regosols FAO 1974"@en .
+
+eusoilvoc:EutricRegosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Eutric Regosols"@en,
+        "Eutric Regosol"@en ;
+    skos:broader eusoilvoc:RegosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Re" ;
+    skos:prefLabel "Eutric Regosols FAO 1974"@en .
+
+eusoilvoc:GelicRegosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Gelic Regosols"@en,
+        "Gelic Regosol"@en ;
+    skos:broader eusoilvoc:RegosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Rx" ;
+    skos:prefLabel "Gelic Regosols FAO 1974"@en .
+
 eusoilvoc:RendzinasFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
     skos:altLabel "rendzinas"@en,
         "rendzina"@en ;
     skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:closeMatch agrovoc:c_6501 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "E" ;
     skos:prefLabel "Rendzinas FAO 1974"@en .
 
 eusoilvoc:SolonchaksFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
     skos:altLabel "Solonchaks"@en,
         "Solonchak"@en ;
     skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:narrower eusoilvoc:GleyicSolonchaksFAO1974,
+        eusoilvoc:MollicSolonchaksFAO1974,
+        eusoilvoc:OrthicSolonchaksFAO1974,
+        eusoilvoc:TakyricSolonchaksFAO1974 ;
+    skos:notation "Z" ;
     skos:prefLabel "Solonchaks FAO 1974"@en .
 
+eusoilvoc:GleyicSolonchaksFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Gleyic Solonchaks"@en,
+        "Gleyic Solonchak"@en ;
+    skos:broader eusoilvoc:SolonchaksFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Zg" ;
+    skos:prefLabel "Gleyic Solonchaks FAO 1974"@en .
+
+eusoilvoc:MollicSolonchaksFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Mollic Solonchaks"@en,
+        "Mollic Solonchak"@en ;
+    skos:broader eusoilvoc:SolonchaksFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Zm" ;
+    skos:prefLabel "Mollic Solonchaks FAO 1974"@en .
+
+eusoilvoc:OrthicSolonchaksFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Orthic Solonchaks"@en,
+        "Orthic Solonchak"@en ;
+    skos:broader eusoilvoc:SolonchaksFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Zo" ;
+    skos:prefLabel "Orthic Solonchaks FAO 1974"@en .
+
+eusoilvoc:TakyricSolonchaksFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Takyric Solonchaks"@en,
+        "Takyric Solonchak"@en ;
+    skos:broader eusoilvoc:SolonchaksFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Zt" ;
+    skos:prefLabel "Takyric Solonchaks FAO 1974"@en .
+
 eusoilvoc:SolonetzFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
     skos:altLabel "Solonetz"@en ;
     skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:narrower eusoilvoc:GleyicSolonetzFAO1974,
+        eusoilvoc:MollicSolonetzFAO1974,
+        eusoilvoc:OrthicSolonetzFAO1974 ;
+    skos:notation "S" ;
     skos:prefLabel "Solonetz FAO 1974"@en .
 
+eusoilvoc:GleyicSolonetzFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Gleyic Solonetz"@en ;
+    skos:broader eusoilvoc:SolonetzFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Sg" ;
+    skos:prefLabel "Gleyic Solonetz FAO 1974"@en .
+
+eusoilvoc:MollicSolonetzFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Mollic Solonetz"@en ;
+    skos:broader eusoilvoc:SolonetzFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Sm" ;
+    skos:prefLabel "Mollic Solonetz FAO 1974"@en .
+
+eusoilvoc:OrthicSolonetzFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Orthic Solonetz"@en ;
+    skos:broader eusoilvoc:SolonetzFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "So" ;
+    skos:prefLabel "Orthic Solonetz FAO 1974"@en .
+
 eusoilvoc:VertisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
     skos:altLabel "Vertisols"@en,
         "Vertisol"@en ;
     skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:narrower eusoilvoc:ChromicVertisolsFAO1974,
+        eusoilvoc:PellicVertisolsFAO1974 ;
+    skos:notation "V" ;
     skos:prefLabel "Vertisols FAO 1974"@en .
 
+eusoilvoc:ChromicVertisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Chromic Vertisols"@en,
+        "Chromic Vertisol"@en ;
+    skos:broader eusoilvoc:VertisolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Vc" ;
+    skos:prefLabel "Chromic Vertisols FAO 1974"@en .
+
+eusoilvoc:PellicVertisolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Pellic Vertisols"@en,
+        "Pellic Vertisol"@en ;
+    skos:broader eusoilvoc:VertisolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Vp" ;
+    skos:prefLabel "Pellic Vertisols FAO 1974"@en .
+
 eusoilvoc:XerosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
     skos:altLabel "xerosols"@en,
         "xerosol"@en ;
     skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:exactMatch agrovoc:c_8463 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:narrower eusoilvoc:CalcicXerosolsFAO1974,
+        eusoilvoc:GypsicXerosolsFAO1974,
+        eusoilvoc:HaplicXerosolsFAO1974,
+        eusoilvoc:LuvicXerosolsFAO1974 ;
+    skos:notation "X" ;
     skos:prefLabel "Xerosols FAO 1974"@en .
 
+eusoilvoc:CalcicXerosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Calcic Xerosols"@en,
+        "Calcic Xerosol"@en ;
+    skos:broader eusoilvoc:XerosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Xk" ;
+    skos:prefLabel "Calcic Xerosols FAO 1974"@en .
+
+eusoilvoc:GypsicXerosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Gypsic Xerosols"@en,
+        "Gypsic Xerosol"@en ;
+    skos:broader eusoilvoc:XerosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Xy" ;
+    skos:prefLabel "Gypsic Xerosols FAO 1974"@en .
+
+eusoilvoc:HaplicXerosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Haplic Xerosols"@en,
+        "Haplic Xerosol"@en ;
+    skos:broader eusoilvoc:XerosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Xh" ;
+    skos:prefLabel "Haplic Xerosols FAO 1974"@en .
+
+eusoilvoc:LuvicXerosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Luvic Xerosols"@en,
+        "Luvic Xerosol"@en ;
+    skos:broader eusoilvoc:XerosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Xl" ;
+    skos:prefLabel "Luvic Xerosols FAO 1974"@en .
+
 eusoilvoc:YermosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
     skos:altLabel "yermosols"@en,
         "yermosol"@en ;
     skos:broader eusoilvoc:MajorSoilGroupingsFAO1974 ;
     skos:exactMatch agrovoc:c_8484 ;
     skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:narrower eusoilvoc:CalcicYermosolsFAO1974,
+        eusoilvoc:GypsicYermosolsFAO1974,
+        eusoilvoc:HaplicYermosolsFAO1974,
+        eusoilvoc:LuvicYermosolsFAO1974,
+        eusoilvoc:TakyricYermosolsFAO1974 ;
+    skos:notation "Y" ;
     skos:prefLabel "Yermosols FAO 1974"@en .
+
+eusoilvoc:CalcicYermosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Calcic Yermosols"@en,
+        "Calcic Yermosol"@en ;
+    skos:broader eusoilvoc:YermosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Yk" ;
+    skos:prefLabel "Calcic Yermosols FAO 1974"@en .
+
+eusoilvoc:GypsicYermosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Gypsic Yermosols"@en,
+        "Gypsic Yermosol"@en ;
+    skos:broader eusoilvoc:YermosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Yy" ;
+    skos:prefLabel "Gypsic Yermosols FAO 1974"@en .
+
+eusoilvoc:HaplicYermosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Haplic Yermosols"@en,
+        "Haplic Yermosol"@en ;
+    skos:broader eusoilvoc:YermosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Yh" ;
+    skos:prefLabel "Haplic Yermosols FAO 1974"@en .
+
+eusoilvoc:LuvicYermosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Luvic Yermosols"@en,
+        "Luvic Yermosol"@en ;
+    skos:broader eusoilvoc:YermosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Yl" ;
+    skos:prefLabel "Luvic Yermosols FAO 1974"@en .
+
+eusoilvoc:TakyricYermosolsFAO1974 a skos:Concept ;
+    dcterms:source <https://www.fao.org/4/as360e/as360e.pdf#page=19> ;
+    skos:altLabel "Takyric Yermosols"@en,
+        "Takyric Yermosol"@en ;
+    skos:broader eusoilvoc:YermosolsFAO1974 ;
+    skos:inScheme <https://w3id.org/eusoilvoc> ;
+    skos:notation "Yt" ;
+    skos:prefLabel "Takyric Yermosols FAO 1974"@en .
 
 # FAO 1988 Revised Legend. Group and unit notations follow the corrected tables
 # in the 1997 ISRIC reprint of World Soil Resources Report 60, printed pages 16–19.

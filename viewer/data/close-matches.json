@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-11-20T16:48:27.111393+00:00",
-  "vocabularySha256": "ac3eaf7c5e0ac832b051417ba1bdd624da9ba52cce12574564db4ed3c7ddaf0f",
+  "retrievedAt": "2026-12-04T09:26:46.747623+00:00",
+  "vocabularySha256": "6371546d4bfd9dde93f22b0e48b1e111dee338a3687146d9439e2f72333844c0",
   "records": {
     "http://aims.fao.org/aos/agrovoc/c_016fddeb": {
       "source": "agrovoc",
@@ -346,6 +346,17 @@
           "text": "Cambisols"
         }
       ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "http://aims.fao.org/aos/agrovoc/c_1224"
+            }
+          ],
+          "text": "Cambisols combine soils with at least an incipient subsurface soil formation. Transformation of parent material is evident from structure formation and mostly brownish discoloration, increasing clay percentage, and/or carbonate removal. Other soil classification systems refer to many Cambisols as Braunerden and Terrae fuscae (Germany), Sols bruns (France), burozems (Russia) and Tenosols (Australia). The name Cambisols was coined for the Soil Map of the World (FAO–UNESCO, 1971–1981) and later adopted by Brazil (Cambissolos). In the United States of America they were formerly called Brown soils/Brown forest soils and are now named Inceptisols."
+        }
+      ],
       "provenance": {
         "endpoint": "https://agrovoc.fao.org/sparql"
       }
@@ -631,6 +642,17 @@
         {
           "language": "en",
           "text": "Chernozems"
+        }
+      ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "http://aims.fao.org/aos/agrovoc/c_1533"
+            }
+          ],
+          "text": "Chernozems accommodate soils with a thick blackish mineral surface layer that is rich in organic matter. The Russian soil scientist V.V. Dokuchaev coined the name Chernozem in 1883 to denote the typical soils of the tall-grass steppes in continental Russia. Many Chernozems correspond to Kalktschernoseme (Germany), Chernosols (France), Eluviated black soils (Canada) and Chernossolos (Brazil). In the United States of America they were formerly called Calcareous black soils and belong now to several Suborders (especially Udolls) of the Mollisols."
         }
       ],
       "provenance": {
@@ -2067,6 +2089,17 @@
           "text": "Fluvisols"
         }
       ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "http://aims.fao.org/aos/agrovoc/c_3000"
+            }
+          ],
+          "text": "Fluvisols accommodate genetically young soils in fluvial, lacustrine or marine deposits. Despite their name, Fluvisols are not restricted to river sediments (Latin fluvius, river); they also occur in lacustrine and marine deposits. Many Fluvisols correlate with Alluvial soils (Russia), Stratic Rudosols (Australia), Fluvents (United States of America), Auenböden (Germany), Neossolos (Brazil), and Sols minéraux bruts d’apport alluvial ou colluvial or Sols peu évolués non climatiques d’apport alluvial ou colluvial 158 World reference base for soil resources 2014 (France). The position of Fluvisols in the key was changed several times during history of FAO and WRB classification systems. The current 3rd edition of WRB puts them further down and shifts some former Fluvisols to other RSGs, especially to Solonchaks and Gleysols."
+        }
+      ],
       "provenance": {
         "endpoint": "https://agrovoc.fao.org/sparql"
       }
@@ -2113,6 +2146,17 @@
         {
           "language": "en",
           "text": "Plinthosols"
+        }
+      ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "http://aims.fao.org/aos/agrovoc/c_309e7c25"
+            }
+          ],
+          "text": "Plinthosols are soils with plinthite, petroplinthite or pisoliths. Plinthite is a Fe-rich (in some cases also Mn-rich), humus-poor mixture of kaolinitic clay (and other products of strong weathering such as gibbsite) with quartz and other constituents. It usually changes irreversibly to a layer with hard concretions or nodules or to a hardpan on exposure to repeated wetting and drying. Petroplinthite is a continuous or fractured sheet of connected, strongly cemented to indurated concretions or nodules or concentrations in platy, polygonal or reticulate patterns. Pisoliths are discrete, strongly cemented to indurated concretions or nodules. Both petroplinthite and pisoliths develop from plinthite by hardening. Traditional names are Groundwater Laterite Soils and Perched Water Laterite Soils. Many of these soils are known as Plintossolos (Brazil), Sols gris latéritiques (France), Petroferric Kandosols (Australia) and Plinthaquox, Plinthaqualfs, Plinthoxeralfs, Plinthustalfs, Plinthaquults, Plinthohumults, Plinthudults and Plinthustults (United States of America)."
         }
       ],
       "provenance": {
@@ -2331,6 +2375,17 @@
         {
           "language": "en",
           "text": "Gleysols"
+        }
+      ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "http://aims.fao.org/aos/agrovoc/c_3276"
+            }
+          ],
+          "text": "Gleysols comprise soils saturated with groundwater for long enough periods to develop reducing conditions resulting in gleyic properties, including underwater and tidal soils. This pattern is essentially made up of reddish, brownish or yellowish colours at aggregate surfaces and/or in the upper soil layers, in combination with greyish/bluish colours inside the aggregates and/or deeper in the soil. Many underwater soils have only the latter. Gleysols with a thionic horizon or hypersulfidic material (acid sulfate soils) are common. Redox processes may also be caused by upmoving gases, like CO2 or CH4. Common names for many Gleysols are Gley (former Soviet Union), Gleyzems (Russia), Gleye, Marschen, Watten and Unterwasserböden (Germany), Gleissolos (Brazil) and Hydrosols (Australia). In the United States of America many Gleysols belong to Aquic Suborders and Endoaquic Great Groups of various Orders (Aqualfs, Aquents, Aquepts, Aquolls, etc.) or to the Wassents."
         }
       ],
       "provenance": {
@@ -2726,6 +2781,7 @@
           "text": "greyzems"
         }
       ],
+      "definitions": [],
       "provenance": {
         "endpoint": "https://agrovoc.fao.org/sparql"
       }
@@ -3185,6 +3241,17 @@
           "text": "Histosols"
         }
       ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "http://aims.fao.org/aos/agrovoc/c_3636"
+            }
+          ],
+          "text": "Histosols comprise soils formed in organic material accumulating as groundwater peat (fen), rainwater peat (raised bog) or mangroves or without water saturation in cool mountain areas. They vary from soils developed in predominantly moss peat in arctic, subarctic and boreal regions, via moss peat (Sphagnum species), reeds/sedge peat (fen) and forest peat in temperate regions to mangrove peat and swamp forest peat in the humid tropics. Histosols are found at all altitudes, but the vast majority occurs in lowlands. Common names are Peat soils, Muck soils, Bog soils and Organic soils. Many Histosols belong to Moore, Felshumusböden and Skeletthumusböden (Germany), Organosols (Australia), Organossolos (Brazil), Peat soils (Russia), Organic order (Canada) and Histosols and Histels (United States of America)."
+        }
+      ],
       "provenance": {
         "endpoint": "https://agrovoc.fao.org/sparql"
       }
@@ -3508,6 +3575,17 @@
           "text": "Technosols"
         }
       ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "http://aims.fao.org/aos/agrovoc/c_3a0750ba"
+            }
+          ],
+          "text": "Technosols combine soils whose properties and pedogenesis are dominated by their technical origin. They contain a significant amount of artefacts (something in the soil recognizably made or strongly altered by humans or extracted from greater depths) or are sealed by technic hard material (hard material created by humans, having properties unlike natural rock) or contain a geomembrane. They include soils from wastes (landfills, sludge, cinders, mine spoils and ashes), pavements with their underlying unconsolidated materials, soils with geomembranes and constructed soils. Technosols are often referred to as Urban or Mine soils. They are recognized in the Russian soil classification system as Technogenic superficial formations and in the Australian soil classification, they are included in Anthroposols."
+        }
+      ],
       "provenance": {
         "endpoint": "https://agrovoc.fao.org/sparql"
       }
@@ -3553,6 +3631,17 @@
         {
           "language": "en",
           "text": "Kastanozems"
+        }
+      ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "http://aims.fao.org/aos/agrovoc/c_4079"
+            }
+          ],
+          "text": "Kastanozems accommodate dry grassland soils, among them the soils of the short-grass steppe belt, south of the Eurasian tall-grass steppe belt with Chernozems. Kastanozems have a similar profile to that of Chernozems but the humus-rich surface horizon is thinner and not as dark as that of the Chernozems, and they show more prominent accumulation of secondary carbonates. The chestnut-brown colour of the surface soil is reflected in the name Kastanozem. Common names for many Kastanozems are (Dark) Chestnut soils (Russia), Kalktschernoseme (Germany), (Dark) Brown soils (Canada), Ustolls and Xerolls (United States of America) and Chernossolos (Brazil)."
         }
       ],
       "provenance": {
@@ -3734,6 +3823,17 @@
           "text": "Anthrosols"
         }
       ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "http://aims.fao.org/aos/agrovoc/c_4515b13e"
+            }
+          ],
+          "text": "Anthrosols comprise soils that have been modified profoundly through human activities, such as addition of organic or mineral material, charcoal or household wastes, or irrigation and cultivation. The group includes soils otherwise known as Plaggen soils, Paddy soils, Oasis soils, or Terra Preta de Indio. Many of them correspond to Highly cultivated soils and Anciently irrigated soils (Russia), Terrestrische anthropogene Böden (Germany), Anthroposols (Australia) and Anthrosols (China)."
+        }
+      ],
       "provenance": {
         "endpoint": "https://agrovoc.fao.org/sparql"
       }
@@ -3804,6 +3904,17 @@
         {
           "language": "en",
           "text": "Alisols"
+        }
+      ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "http://aims.fao.org/aos/agrovoc/c_479c499a"
+            }
+          ],
+          "text": "Alisols have a higher clay content in the subsoil than in the topsoil, as a result of pedogenetic processes (especially clay migration) leading to an argic subsoil horizon. Alisols have high-activity clays throughout the argic horizon and a low base saturation in the 50–100 cm depth. They occur predominantly in humid tropical, humid subtropical and humid temperate regions. Many Alisols correlate with Parabraunerden (Germany), Argissolos (Brazil), Ultisols with high-activity clays (United States of America), Kurosols (Australia), and Fersialsols and Sols fersiallitiques très lessivés (France)."
         }
       ],
       "provenance": {
@@ -4163,6 +4274,17 @@
           "text": "Durisols"
         }
       ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "http://aims.fao.org/aos/agrovoc/c_51ec138f"
+            }
+          ],
+          "text": "Durisols are associated mainly with old surfaces in arid and semi-arid environments and accommodate shallow to moderately deep, moderately well- to well-drained soils that contain cemented secondary silica (SiO2) within 100 cm of the soil surface. Many Durisols are known as Hardpan soils or Duric Kandosols (Australia), Dorbank (South Africa), or Durids (United States of America). In the Soil Map of the World (FAO–UNESCO, 1971–1981) they are the Duripan phases of other soils, e.g. of Calcisols."
+        }
+      ],
       "provenance": {
         "endpoint": "https://agrovoc.fao.org/sparql"
       }
@@ -4378,6 +4500,17 @@
           "text": "Phaeozems"
         }
       ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "http://aims.fao.org/aos/agrovoc/c_5755"
+            }
+          ],
+          "text": "Phaeozems accommodate soils of relatively wet grassland and forest regions in moderately continental climates. Phaeozems are much like Chernozems and Kastanozems but are leached more intensively. Consequently, they have dark, humusrich surface horizons that, in comparison with Chernozems and Kastanozems, are less rich in bases. Phaeozems are either free of secondary carbonates or have them only at greater depths. They all have a high base saturation in the upper metre of the soil. Commonly used names for many Phaeozems are Brunizems (Argentina and France), Dark grey forest soils and Leached and Podzolized chernozems (former Soviet Union), Tschernoseme (Germany) and Chernossolos (Brazil). In the Soil Map of the World (FAO–UNESCO, 1971–1981) they belong to the Phaeozems and partly to the Greyzems. Dusky-red prairie soils was their name in older systems of the United States of America, where most of them now belong to Udolls and Albolls."
+        }
+      ],
       "provenance": {
         "endpoint": "https://agrovoc.fao.org/sparql"
       }
@@ -4438,6 +4571,17 @@
           "text": "Planosols"
         }
       ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "http://aims.fao.org/aos/agrovoc/c_5953"
+            }
+          ],
+          "text": "Planosols are soils with a mostly light-coloured horizon that shows signs of periodic water stagnation and that abruptly overlies a dense, slowly permeable subsoil with significantly more clay. The name Planosols was coined in 1938 in the United States of America, where now most of them are included in the Great Groups of the Albaqualfs, Albaquults and Argialbolls. The name has been adopted in Brazil (Planossolos)."
+        }
+      ],
       "provenance": {
         "endpoint": "https://agrovoc.fao.org/sparql"
       }
@@ -4460,6 +4604,17 @@
         {
           "language": "en",
           "text": "Arenosols"
+        }
+      ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "http://aims.fao.org/aos/agrovoc/c_601"
+            }
+          ],
+          "text": "Arenosols comprise deep sandy soils. This includes soils in residual sands after in situ weathering of usually quartz-rich sediments or rock, and soils in recently deposited sands such as dunes in deserts and beach lands. Corresponding soils in other classification systems include Psamments (United States of America), Sols minéraux bruts and Sols peu évolués (France), Arenic Rudosols/Tenosols (Australia), Psammozems (Russia) and Neossolos (Brazil)."
         }
       ],
       "provenance": {
@@ -4486,6 +4641,17 @@
           "text": "Podzols"
         }
       ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "http://aims.fao.org/aos/agrovoc/c_6044"
+            }
+          ],
+          "text": "Podzols have an illuvial horizon with accumulation of black organic matter and/or reddish Fe oxides. This illuvial horizon is typically overlain by an ash-grey eluvial horizon. Podzols occur in humid areas in the boreal and temperate zones and locally also in the tropics. The name Podzol is used in most national soil classification systems; other names for many of these soils are Spodosols (China and United States of America), Espodossolos (Brazil) and Podosols (Australia)."
+        }
+      ],
       "provenance": {
         "endpoint": "https://agrovoc.fao.org/sparql"
       }
@@ -4498,6 +4664,7 @@
           "text": "podzoluvisols"
         }
       ],
+      "definitions": [],
       "provenance": {
         "endpoint": "https://agrovoc.fao.org/sparql"
       }
@@ -4568,6 +4735,17 @@
         {
           "language": "en",
           "text": "Gypsisols"
+        }
+      ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "http://aims.fao.org/aos/agrovoc/c_61704b51"
+            }
+          ],
+          "text": "Gypsisols are soils with substantial accumulation of secondary gypsum (CaSO4·2H2O). These soils are found in the driest parts of the arid climate zone, which explains why leading soil classification systems labelled many of them Desert grey-brown soils (former Soviet Union). The Soil Map of the World (FAO–UNESCO, 1971–1981) accommodates them among Yermosols or Xerosols. In the United States of America most of them belong to the Gypsids."
         }
       ],
       "provenance": {
@@ -4687,6 +4865,17 @@
         {
           "language": "en",
           "text": "Regosols"
+        }
+      ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "http://aims.fao.org/aos/agrovoc/c_6492"
+            }
+          ],
+          "text": "Regosols are very weakly developed mineral soils in unconsolidated materials that do not have a mollic or umbric horizon, are not very thin or very rich in coarse fragments (Leptosols), not sandy (Arenosols), and not with fluvic materials (Fluvisols). Regosols are extensive in eroding lands and accumulation zones, particularly in arid and semiarid areas and in mountainous terrain. Many Regosols correlate with soil taxa that are marked by incipient soil formation such as Entisols (United States of America), Rudosols (Australia), Regosole (Germany), Sols peu évolués régosoliques d’érosion or even Sols minéraux bruts d’apport éolien ou volcanique (France), Pelozems (Russia) and Neossolos (Brazil)."
         }
       ],
       "provenance": {
@@ -5673,6 +5862,17 @@
           "text": "Solonchaks"
         }
       ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "http://aims.fao.org/aos/agrovoc/c_7231"
+            }
+          ],
+          "text": "Solonchaks have a high concentration of soluble salts at some time in the year. Solonchaks are largely confined to the arid and semi-arid climate zones and to coastal regions in all climates. Common international names are Saline soils and Salt-affected soils. In national soil classification systems many Solonchaks belong to Halomorphic soils (Russia), Halosols (China) and Salids (United States of America)."
+        }
+      ],
       "provenance": {
         "endpoint": "https://agrovoc.fao.org/sparql"
       }
@@ -5685,6 +5885,17 @@
           "text": "Solonetz"
         }
       ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "http://aims.fao.org/aos/agrovoc/c_7232"
+            }
+          ],
+          "text": "Solonetz have a dense, strongly structured, clayey subsurface horizon that has a high proportion of adsorbed Na and in some cases also Mg ions. Solonetz that contain free soda (Na2CO3) are strongly alkaline (field pH > 8.5). Common international names are Alkali soils and Sodic soils. In national soil classification systems many Solonetz correlate with Sodosols (Australia), the Solonetzic Order (Canada) and Solonetz (Russia). In the United States of America, they belong to the Natric Great Groups of several Orders."
+        }
+      ],
       "provenance": {
         "endpoint": "https://agrovoc.fao.org/sparql"
       }
@@ -5695,6 +5906,17 @@
         {
           "language": "en",
           "text": "Lixisols"
+        }
+      ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "http://aims.fao.org/aos/agrovoc/c_7283bd0a"
+            }
+          ],
+          "text": "Lixisols have a higher clay content in the subsoil than in the topsoil, as a result of pedogenetic processes (especially clay migration) leading to an argic subsoil horizon. Lixisols have low-activity clays in the argic horizon and a high base saturation in the 50–100 cm depth. Many Lixisols are included in Red yellow podzolic soils (e.g. Indonesia), Chromosols (Australia), Argissolos (Brazil), Sols ferralitiques faiblement desaturés appauvris (France) and Alfisols with low-activity clays (United States of America)."
         }
       ],
       "provenance": {
@@ -6031,6 +6253,17 @@
           "text": "Vertisols"
         }
       ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "http://aims.fao.org/aos/agrovoc/c_8199"
+            }
+          ],
+          "text": "Vertisols are heavy clay soils with a high proportion of swelling clays. These soils form deep wide cracks from the surface downward when they dry out, which happens in most years. Common local names for Vertisols are Black cotton soils and Regur (India), Black turf soils (South Africa) or Margalites (Indonesia). In national soil classification systems they are called Slitozems or Dark vertic soils (Russia), Vertosols (Australia), Vertissolos (Brazil) and Vertisols (United States of America)."
+        }
+      ],
       "provenance": {
         "endpoint": "https://agrovoc.fao.org/sparql"
       }
@@ -6053,6 +6286,17 @@
         {
           "language": "en",
           "text": "Cryosols"
+        }
+      ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "http://aims.fao.org/aos/agrovoc/c_829043c3"
+            }
+          ],
+          "text": "Cryosols comprise mineral soils formed in a permafrost environment. The subsurface layers (cryic horizon) are permanently frozen, and if present, water occurs in the form of ice. Cryogenic processes are the dominant soil-forming processes in most Cryosols. Cryosols are widely known as Permafrost soils, Cryomorphic soils or Polar desert soils. Other common names for many Cryosols are Gelisols (United States of America) and Cryozems (Russia)."
         }
       ],
       "provenance": {
@@ -6496,6 +6740,17 @@
           "text": "Umbrisols"
         }
       ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "http://aims.fao.org/aos/agrovoc/c_9e95a849"
+            }
+          ],
+          "text": "Umbrisols have a significant accumulation of organic matter in the mineral surface soil and a low base saturation somewhere within the first metre (in most cases in the mineral surface soil). Umbrisols are the logical counterpart of soils with a chernic or mollic horizon and a high base saturation throughout (Chernozems, Kastanozems and Phaeozems). Many of these soils are classified in other systems as several Great Groups of Entisols and Inceptisols (United States of America), Sombric Brunisols and Humic Regosols (France), Mountain-meadow soils (former USSR) and Mucky-dark-humus soils (Russia), Brown podzolic soils (e.g. Indonesia) and Umbrisols (Romania). In the Soil Map of the World (FAO–UNESCO, 1971–1981) most of them belong to Humic Cambisols and Umbric Regosols."
+        }
+      ],
       "provenance": {
         "endpoint": "https://agrovoc.fao.org/sparql"
       }
@@ -6902,6 +7157,17 @@
           "text": "Stagnosols"
         }
       ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "http://aims.fao.org/aos/agrovoc/c_d9028da2"
+            }
+          ],
+          "text": "Stagnosols are soils with perched water. They show periodically reducing conditions resulting in stagnic properties. Stagnosols have a mottled layer (with oxides predominantly inside the aggregates) with or without an overlying layer with albic material. Redox processes may also be caused by intruding liquids other than water (e.g. gasoline). A common name in many national soil classification systems for most Stagnosols is Pseudogley. In the United States of America many Stagnosols belong to Aquic Suborders and Epiaquic Great Groups of various Orders (Aqualfs, Aquults, Aquents, Aquepts and Aquolls)."
+        }
+      ],
       "provenance": {
         "endpoint": "https://agrovoc.fao.org/sparql"
       }
@@ -6912,6 +7178,17 @@
         {
           "language": "en",
           "text": "Leptosols"
+        }
+      ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "http://aims.fao.org/aos/agrovoc/c_da0af025"
+            }
+          ],
+          "text": "Leptosols comprise very thin soils over continuous rock and soils that are extremely rich in coarse fragments. Leptosols are particularly common in mountainous regions. Leptosols include Lithosols of the Soil Map of the World (FAO–UNESCO, 1971–1981), Lithic subgroups of the Entisol Order (United States of America), Leptic Rudosols or Tenosols (Australia), and Petrozems and Litozems (Russia). In many national systems and in the Soil Map of the World, Leptosols on calcareous rocks belong to Rendzinas and those on other rocks to Rankers. Continuous rock at the surface is considered nonsoil in many soil classification systems."
         }
       ],
       "provenance": {
@@ -7020,6 +7297,17 @@
         {
           "language": "en",
           "text": "Calcisols"
+        }
+      ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "http://aims.fao.org/aos/agrovoc/c_ea60e31f"
+            }
+          ],
+          "text": "Calcisols accommodate soils with substantial accumulation of secondary carbonates. Calcisols are widespread in arid and semi-arid environments, often associated with highly calcareous parent materials. Many Calcisols have formerly been called Desert soils. In the United States of America most of them belong to the Calcids, and in Australia to the Calcarosols. In the Soil Map of the World (FAO–UNESCO, 1971–1981) most of them belong to the Xerosols and to a lesser extent to the Yermosols."
         }
       ],
       "provenance": {
@@ -7164,6 +7452,17 @@
         {
           "language": "en",
           "text": "Retisols"
+        }
+      ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "http://aims.fao.org/aos/agrovoc/c_ff831af0"
+            }
+          ],
+          "text": "Retisols have a clay illuviation horizon with an interfingering of bleached coarsertextured soil material into the illuviation horizon forming a net-like pattern. The interfingering bleached coarser-textured material is characterized by a partial removal of clay and free iron oxides. There may be also bleached coarser-textured material falling from the overlying horizon into cracks in the illuvial horizon. Many Retisols correlate with the Podzoluvisols of the Soil Map of the World (FAO–UNESCO, 1971–1981). In other systems they are called Soddy-podzolic or Sodzolic soils (Russia), Fahlerden (Germany), and Glossaqualfs, Glossocryalfs and Glossudalfs (United States of America). Albeluvisols of the former editions of WRB are included in the concept of Retisols."
         }
       ],
       "provenance": {
@@ -9582,6 +9881,19 @@
           "text": "cropland"
         }
       ],
+      "provenance": {
+        "endpoint": "https://consultation.vocabulaires-ouverts.inrae.fr/rest/v1/thesaurus-inrae/data"
+      }
+    },
+    "http://opendata.inrae.fr/thesaurusINRAE/c_4965": {
+      "source": "inrae",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "nitisol"
+        }
+      ],
+      "definitions": [],
       "provenance": {
         "endpoint": "https://consultation.vocabulaires-ouverts.inrae.fr/rest/v1/thesaurus-inrae/data"
       }
@@ -13567,6 +13879,19 @@
         "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
       }
     },
+    "https://lod.nal.usda.gov/nalt/211604": {
+      "source": "nalt",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "Gleysols"
+        }
+      ],
+      "definitions": [],
+      "provenance": {
+        "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
+      }
+    },
     "https://lod.nal.usda.gov/nalt/213546": {
       "source": "nalt",
       "prefLabels": [
@@ -13619,6 +13944,32 @@
         "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
       }
     },
+    "https://lod.nal.usda.gov/nalt/216303": {
+      "source": "nalt",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "World Reference Base for Soil Resources groups"
+        }
+      ],
+      "definitions": [],
+      "provenance": {
+        "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
+      }
+    },
+    "https://lod.nal.usda.gov/nalt/216335": {
+      "source": "nalt",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "Acrisols"
+        }
+      ],
+      "definitions": [],
+      "provenance": {
+        "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
+      }
+    },
     "https://lod.nal.usda.gov/nalt/216336": {
       "source": "nalt",
       "prefLabels": [
@@ -13640,6 +13991,20 @@
           "text": "Alisols"
         }
       ],
+      "definitions": [],
+      "provenance": {
+        "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
+      }
+    },
+    "https://lod.nal.usda.gov/nalt/216340": {
+      "source": "nalt",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "Andosols"
+        }
+      ],
+      "definitions": [],
       "provenance": {
         "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
       }
@@ -13652,6 +14017,20 @@
           "text": "Anthrosols"
         }
       ],
+      "definitions": [],
+      "provenance": {
+        "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
+      }
+    },
+    "https://lod.nal.usda.gov/nalt/216342": {
+      "source": "nalt",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "Arenosols"
+        }
+      ],
+      "definitions": [],
       "provenance": {
         "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
       }
@@ -13664,6 +14043,33 @@
           "text": "Calcisols"
         }
       ],
+      "definitions": [],
+      "provenance": {
+        "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
+      }
+    },
+    "https://lod.nal.usda.gov/nalt/216344": {
+      "source": "nalt",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "Cambisols"
+        }
+      ],
+      "definitions": [],
+      "provenance": {
+        "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
+      }
+    },
+    "https://lod.nal.usda.gov/nalt/216345": {
+      "source": "nalt",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "Chernozems"
+        }
+      ],
+      "definitions": [],
       "provenance": {
         "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
       }
@@ -13676,6 +14082,7 @@
           "text": "Cryosols"
         }
       ],
+      "definitions": [],
       "provenance": {
         "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
       }
@@ -13688,6 +14095,33 @@
           "text": "Durisols"
         }
       ],
+      "definitions": [],
+      "provenance": {
+        "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
+      }
+    },
+    "https://lod.nal.usda.gov/nalt/216348": {
+      "source": "nalt",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "Ferralsols"
+        }
+      ],
+      "definitions": [],
+      "provenance": {
+        "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
+      }
+    },
+    "https://lod.nal.usda.gov/nalt/216349": {
+      "source": "nalt",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "Fluvisols"
+        }
+      ],
+      "definitions": [],
       "provenance": {
         "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
       }
@@ -13700,6 +14134,20 @@
           "text": "Gypsisols"
         }
       ],
+      "definitions": [],
+      "provenance": {
+        "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
+      }
+    },
+    "https://lod.nal.usda.gov/nalt/216351": {
+      "source": "nalt",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "Kastanozems"
+        }
+      ],
+      "definitions": [],
       "provenance": {
         "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
       }
@@ -13725,6 +14173,46 @@
           "text": "Lixisols"
         }
       ],
+      "definitions": [],
+      "provenance": {
+        "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
+      }
+    },
+    "https://lod.nal.usda.gov/nalt/216356": {
+      "source": "nalt",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "Luvisols"
+        }
+      ],
+      "definitions": [],
+      "provenance": {
+        "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
+      }
+    },
+    "https://lod.nal.usda.gov/nalt/216357": {
+      "source": "nalt",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "Nitisols"
+        }
+      ],
+      "definitions": [],
+      "provenance": {
+        "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
+      }
+    },
+    "https://lod.nal.usda.gov/nalt/216358": {
+      "source": "nalt",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "Phaeozems"
+        }
+      ],
+      "definitions": [],
       "provenance": {
         "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
       }
@@ -13737,6 +14225,20 @@
           "text": "Greyzems"
         }
       ],
+      "definitions": [],
+      "provenance": {
+        "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
+      }
+    },
+    "https://lod.nal.usda.gov/nalt/216360": {
+      "source": "nalt",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "Planosols"
+        }
+      ],
+      "definitions": [],
       "provenance": {
         "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
       }
@@ -13749,6 +14251,59 @@
           "text": "Plinthosols"
         }
       ],
+      "definitions": [],
+      "provenance": {
+        "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
+      }
+    },
+    "https://lod.nal.usda.gov/nalt/216362": {
+      "source": "nalt",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "Podzols"
+        }
+      ],
+      "definitions": [],
+      "provenance": {
+        "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
+      }
+    },
+    "https://lod.nal.usda.gov/nalt/216363": {
+      "source": "nalt",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "Regosols"
+        }
+      ],
+      "definitions": [],
+      "provenance": {
+        "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
+      }
+    },
+    "https://lod.nal.usda.gov/nalt/216364": {
+      "source": "nalt",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "Solonchaks"
+        }
+      ],
+      "definitions": [],
+      "provenance": {
+        "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
+      }
+    },
+    "https://lod.nal.usda.gov/nalt/216365": {
+      "source": "nalt",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "Solonetz"
+        }
+      ],
+      "definitions": [],
       "provenance": {
         "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
       }
@@ -13761,6 +14316,7 @@
           "text": "Stagnosols"
         }
       ],
+      "definitions": [],
       "provenance": {
         "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
       }
@@ -13773,6 +14329,7 @@
           "text": "Technosols"
         }
       ],
+      "definitions": [],
       "provenance": {
         "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
       }
@@ -13785,6 +14342,7 @@
           "text": "Umbrisols"
         }
       ],
+      "definitions": [],
       "provenance": {
         "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
       }
@@ -14790,6 +15348,7 @@
           "text": "Xerosols"
         }
       ],
+      "definitions": [],
       "provenance": {
         "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"
       }
@@ -18317,6 +18876,20 @@
         "sha256": "116b9bc37e86ff500f913c8d29351e589675d4ef2b5d99f4eed2ba72c2c97e23"
       }
     },
+    "https://soilwise-he.github.io/soil-health#Albeluvisols": {
+      "source": "shkg",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "Albeluvisols"
+        }
+      ],
+      "definitions": [],
+      "provenance": {
+        "file": "ontovocabs/shkg/soil_health_KG.ttl",
+        "sha256": "116b9bc37e86ff500f913c8d29351e589675d4ef2b5d99f4eed2ba72c2c97e23"
+      }
+    },
     "https://soilwise-he.github.io/soil-health#Alfisols": {
       "source": "shkg",
       "prefLabels": [
@@ -18325,6 +18898,7 @@
           "text": "alfisols"
         }
       ],
+      "definitions": [],
       "provenance": {
         "file": "ontovocabs/shkg/soil_health_KG.ttl",
         "sha256": "116b9bc37e86ff500f913c8d29351e589675d4ef2b5d99f4eed2ba72c2c97e23"
@@ -18483,6 +19057,7 @@
           "text": "Calcisols"
         }
       ],
+      "definitions": [],
       "provenance": {
         "file": "ontovocabs/shkg/soil_health_KG.ttl",
         "sha256": "116b9bc37e86ff500f913c8d29351e589675d4ef2b5d99f4eed2ba72c2c97e23"
@@ -18496,6 +19071,20 @@
           "text": "calcium"
         }
       ],
+      "provenance": {
+        "file": "ontovocabs/shkg/soil_health_KG.ttl",
+        "sha256": "116b9bc37e86ff500f913c8d29351e589675d4ef2b5d99f4eed2ba72c2c97e23"
+      }
+    },
+    "https://soilwise-he.github.io/soil-health#Cambisols": {
+      "source": "shkg",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "Cambisols"
+        }
+      ],
+      "definitions": [],
       "provenance": {
         "file": "ontovocabs/shkg/soil_health_KG.ttl",
         "sha256": "116b9bc37e86ff500f913c8d29351e589675d4ef2b5d99f4eed2ba72c2c97e23"
@@ -18549,6 +19138,20 @@
           "text": "cation exchange capacity"
         }
       ],
+      "provenance": {
+        "file": "ontovocabs/shkg/soil_health_KG.ttl",
+        "sha256": "116b9bc37e86ff500f913c8d29351e589675d4ef2b5d99f4eed2ba72c2c97e23"
+      }
+    },
+    "https://soilwise-he.github.io/soil-health#Chernozems": {
+      "source": "shkg",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "Chernozems"
+        }
+      ],
+      "definitions": [],
       "provenance": {
         "file": "ontovocabs/shkg/soil_health_KG.ttl",
         "sha256": "116b9bc37e86ff500f913c8d29351e589675d4ef2b5d99f4eed2ba72c2c97e23"
@@ -18788,6 +19391,7 @@
           "text": "entisols"
         }
       ],
+      "definitions": [],
       "provenance": {
         "file": "ontovocabs/shkg/soil_health_KG.ttl",
         "sha256": "116b9bc37e86ff500f913c8d29351e589675d4ef2b5d99f4eed2ba72c2c97e23"
@@ -18872,6 +19476,30 @@
         "sha256": "116b9bc37e86ff500f913c8d29351e589675d4ef2b5d99f4eed2ba72c2c97e23"
       }
     },
+    "https://soilwise-he.github.io/soil-health#Fluvisols": {
+      "source": "shkg",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "Fluvisols"
+        }
+      ],
+      "definitions": [
+        {
+          "language": "en",
+          "sources": [
+            {
+              "uri": "https://soilwise-he.github.io/soil-health#Fluvisols"
+            }
+          ],
+          "text": "Fluvisols are stratified soils found along rivers and lakes, having developed in alluvial deposits."
+        }
+      ],
+      "provenance": {
+        "file": "ontovocabs/shkg/soil_health_KG.ttl",
+        "sha256": "116b9bc37e86ff500f913c8d29351e589675d4ef2b5d99f4eed2ba72c2c97e23"
+      }
+    },
     "https://soilwise-he.github.io/soil-health#FoodProduction": {
       "source": "shkg",
       "prefLabels": [
@@ -18919,6 +19547,20 @@
           "text": "frost heave"
         }
       ],
+      "provenance": {
+        "file": "ontovocabs/shkg/soil_health_KG.ttl",
+        "sha256": "116b9bc37e86ff500f913c8d29351e589675d4ef2b5d99f4eed2ba72c2c97e23"
+      }
+    },
+    "https://soilwise-he.github.io/soil-health#Gleysols": {
+      "source": "shkg",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "Gleysols"
+        }
+      ],
+      "definitions": [],
       "provenance": {
         "file": "ontovocabs/shkg/soil_health_KG.ttl",
         "sha256": "116b9bc37e86ff500f913c8d29351e589675d4ef2b5d99f4eed2ba72c2c97e23"
@@ -19003,6 +19645,20 @@
         "sha256": "116b9bc37e86ff500f913c8d29351e589675d4ef2b5d99f4eed2ba72c2c97e23"
       }
     },
+    "https://soilwise-he.github.io/soil-health#Histosols": {
+      "source": "shkg",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "Histosols"
+        }
+      ],
+      "definitions": [],
+      "provenance": {
+        "file": "ontovocabs/shkg/soil_health_KG.ttl",
+        "sha256": "116b9bc37e86ff500f913c8d29351e589675d4ef2b5d99f4eed2ba72c2c97e23"
+      }
+    },
     "https://soilwise-he.github.io/soil-health#Inputs": {
       "source": "shkg",
       "prefLabels": [
@@ -19037,6 +19693,20 @@
           "text": "iron"
         }
       ],
+      "provenance": {
+        "file": "ontovocabs/shkg/soil_health_KG.ttl",
+        "sha256": "116b9bc37e86ff500f913c8d29351e589675d4ef2b5d99f4eed2ba72c2c97e23"
+      }
+    },
+    "https://soilwise-he.github.io/soil-health#Kastanozems": {
+      "source": "shkg",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "Kastanozems"
+        }
+      ],
+      "definitions": [],
       "provenance": {
         "file": "ontovocabs/shkg/soil_health_KG.ttl",
         "sha256": "116b9bc37e86ff500f913c8d29351e589675d4ef2b5d99f4eed2ba72c2c97e23"
@@ -19103,6 +19773,7 @@
           "text": "Leptosols"
         }
       ],
+      "definitions": [],
       "provenance": {
         "file": "ontovocabs/shkg/soil_health_KG.ttl",
         "sha256": "116b9bc37e86ff500f913c8d29351e589675d4ef2b5d99f4eed2ba72c2c97e23"
@@ -19142,6 +19813,21 @@
           "text": "Lixisols"
         }
       ],
+      "definitions": [],
+      "provenance": {
+        "file": "ontovocabs/shkg/soil_health_KG.ttl",
+        "sha256": "116b9bc37e86ff500f913c8d29351e589675d4ef2b5d99f4eed2ba72c2c97e23"
+      }
+    },
+    "https://soilwise-he.github.io/soil-health#Luvisols": {
+      "source": "shkg",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "Luvisols"
+        }
+      ],
+      "definitions": [],
       "provenance": {
         "file": "ontovocabs/shkg/soil_health_KG.ttl",
         "sha256": "116b9bc37e86ff500f913c8d29351e589675d4ef2b5d99f4eed2ba72c2c97e23"
@@ -19433,6 +20119,20 @@
         "sha256": "116b9bc37e86ff500f913c8d29351e589675d4ef2b5d99f4eed2ba72c2c97e23"
       }
     },
+    "https://soilwise-he.github.io/soil-health#Phaeozems": {
+      "source": "shkg",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "Phaeozems"
+        }
+      ],
+      "definitions": [],
+      "provenance": {
+        "file": "ontovocabs/shkg/soil_health_KG.ttl",
+        "sha256": "116b9bc37e86ff500f913c8d29351e589675d4ef2b5d99f4eed2ba72c2c97e23"
+      }
+    },
     "https://soilwise-he.github.io/soil-health#PipingErosion": {
       "source": "shkg",
       "prefLabels": [
@@ -19485,6 +20185,20 @@
         "sha256": "116b9bc37e86ff500f913c8d29351e589675d4ef2b5d99f4eed2ba72c2c97e23"
       }
     },
+    "https://soilwise-he.github.io/soil-health#Podzols": {
+      "source": "shkg",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "Podzols"
+        }
+      ],
+      "definitions": [],
+      "provenance": {
+        "file": "ontovocabs/shkg/soil_health_KG.ttl",
+        "sha256": "116b9bc37e86ff500f913c8d29351e589675d4ef2b5d99f4eed2ba72c2c97e23"
+      }
+    },
     "https://soilwise-he.github.io/soil-health#PollutedSoils": {
       "source": "shkg",
       "prefLabels": [
@@ -19532,6 +20246,20 @@
           "text": "provisioning services"
         }
       ],
+      "provenance": {
+        "file": "ontovocabs/shkg/soil_health_KG.ttl",
+        "sha256": "116b9bc37e86ff500f913c8d29351e589675d4ef2b5d99f4eed2ba72c2c97e23"
+      }
+    },
+    "https://soilwise-he.github.io/soil-health#Regosols": {
+      "source": "shkg",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "Regosols"
+        }
+      ],
+      "definitions": [],
       "provenance": {
         "file": "ontovocabs/shkg/soil_health_KG.ttl",
         "sha256": "116b9bc37e86ff500f913c8d29351e589675d4ef2b5d99f4eed2ba72c2c97e23"
@@ -20791,6 +21519,7 @@
           "text": "Stagnosols"
         }
       ],
+      "definitions": [],
       "provenance": {
         "file": "ontovocabs/shkg/soil_health_KG.ttl",
         "sha256": "116b9bc37e86ff500f913c8d29351e589675d4ef2b5d99f4eed2ba72c2c97e23"

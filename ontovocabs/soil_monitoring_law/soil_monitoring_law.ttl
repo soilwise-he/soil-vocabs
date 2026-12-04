@@ -974,7 +974,8 @@ eusoilvoc:SoilHeavyMetalConcentration a skos:Concept,
     skos:altLabel "concentration of heavy metals in soil"@en ;
     skos:broader eusoilvoc:SoilChemicalProperties,
         eusoilvoc:SoilDescriptor ;
-    skos:narrower eusoilvoc:SoilAntimonyConcentration,
+    skos:narrower eusoilvoc:ConcentrationOfPotentiallyAvailableHeavyMetalsInSoil,
+        eusoilvoc:SoilAntimonyConcentration,
         eusoilvoc:SoilArsenicConcentration,
         eusoilvoc:SoilCadmiumConcentration,
         eusoilvoc:SoilCobaltConcentration,
@@ -987,6 +988,16 @@ eusoilvoc:SoilHeavyMetalConcentration a skos:Concept,
         eusoilvoc:SoilZincConcentration,
         eusoilvoc:TotalSoilChromiumConcentration ;
     skos:prefLabel "soil heavy metal concentration"@en .
+
+eusoilvoc:ConcentrationOfPotentiallyAvailableHeavyMetalsInSoil a skos:Concept,
+        sosa:ObservableProperty ;
+    dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1>,
+        <https://www.iso.org/standard/60060.html> ;
+    qudt:hasUnit unit:MilliGM-PER-KiloGM ;
+    skos:broader eusoilvoc:SoilHeavyMetalConcentration ;
+    skos:definition [ dcterms:source <https://www.iso.org/standard/60060.html> ;
+            rdf:value "Mass of an individual heavy metal potentially available to the environment, expressed per unit mass of soil. ISO 17586 extracts this fraction with dilute nitric acid; it does not determine the total concentration of the metal."@en ] ;
+    skos:prefLabel "concentration of potentially available heavy metals in soil"@en .
 
 eusoilvoc:SoilBiodiversityLoss a skos:Concept ;
     dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#anx_I> ;
@@ -1106,4 +1117,196 @@ eusoilvoc:SoilDescriptor a skos:Concept ;
     skos:definition [ dcterms:source <https://eur-lex.europa.eu/eli/dir/2025/2360/oj> ;
             rdf:value "a parameter describing a physical, chemical or biological characteristic of soil health"@en ] ;
     skos:prefLabel "soil descriptor"@en .
+
+eusoilvoc:ISO11277 a skos:Concept, sosa:Procedure ;
+    dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1>, <https://www.iso.org/standard/69496.html> ;
+    skos:altLabel "soil particle size determination by sieving and sedimentation"@en ;
+    skos:definition [ dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1> ;
+            rdf:value "Determine the distribution of particle sizes in mineral soil by sieving and sedimentation. The proportions of clay, silt and sand provide the soil texture used in interpreting other descriptors."@en ] ;
+    skos:prefLabel "ISO 11277"@en ;
+    sosa:isProcedureFor eusoilvoc:SoilTexture .
+
+eusoilvoc:ISO11265 a skos:Concept, sosa:Procedure ;
+    dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1>, <https://www.iso.org/standard/85887.html> ;
+    skos:altLabel "specific electrical conductivity measurement in aqueous soil extract"@en ;
+    skos:definition [ dcterms:source <https://www.iso.org/standard/85887.html> ;
+            rdf:value "Measure specific electrical conductivity instrumentally in a water extract prepared from soil."@en ] ;
+    skos:prefLabel "ISO 11265"@en ;
+    sosa:isProcedureFor eusoilvoc:SoilElectricalConductivity .
+
+eusoilvoc:GLOSOLAN-SOP-08 a skos:Concept, sosa:Procedure ;
+    dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1>, <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#ntr2-L_202502360EN.004301-E0002> ;
+    skos:altLabel "GLOSOLAN saturated soil paste extract conductivity measurement"@en ;
+    skos:broader eusoilvoc:electricalConductivityProcedure-ECe_sat ;
+    skos:definition [ dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1> ;
+            rdf:value "Determine electrical conductivity in the extract of a saturated soil paste following the FAO GLOSOLAN procedure. This is the second reference option for electrical conductivity."@en ] ;
+    skos:prefLabel "GLOSOLAN-SOP-08"@en ;
+    sosa:isProcedureFor eusoilvoc:SoilElectricalConductivity .
+
+# These are assessment approaches subject to minimum criteria, not named erosion models.
+eusoilvoc:WaterErosionRateEstimation a skos:Concept, sosa:Procedure ;
+    dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1> ;
+    skos:definition [ dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1> ;
+            rdf:value "Estimate the rate of soil loss by water using soil characteristics such as erodibility, crusting, roughness and stoniness; slope length and steepness; and the erosive effect of rainfall, including its intensity and duration. Account for vegetation cover, crop type, land use, burned areas and erosion controls such as cover crops, reduced tillage and mulching. The overall erosion estimate includes other relevant processes, such as wind, harvest and tillage erosion, and all measures taken to reduce or offset erosion risk, including after fires."@en ] ;
+    skos:prefLabel "water erosion rate estimation"@en ;
+    sosa:isProcedureFor eusoilvoc:SoilErosionRate .
+
+eusoilvoc:WindErosionRateEstimation a skos:Concept, sosa:Procedure ;
+    dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1> ;
+    skos:definition [ dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1> ;
+            rdf:value "Estimate the rate of soil loss by wind from soil erodibility, soil moisture, wind speed and evaporation. Account for vegetation, including crop type, and erosion controls such as windbreaks. Wind erosion contributes to the overall erosion estimate, which also accounts for other relevant processes and all measures taken to reduce or offset erosion risk, including after fires."@en ] ;
+    skos:prefLabel "wind erosion rate estimation"@en ;
+    sosa:isProcedureFor eusoilvoc:SoilErosionRate .
+
+eusoilvoc:EstimationOfSoilErosionFromManagementPractices a skos:Concept, sosa:Procedure ;
+    dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1> ;
+    skos:definition [ dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1> ;
+            rdf:value "Quantify the contribution to soil loss from management such as tillage or removal of harvested biomass, using a published or publicly accessible methodology."@en ] ;
+    skos:prefLabel "estimation of soil erosion from management practices"@en ;
+    sosa:isProcedureFor eusoilvoc:SoilErosionRate .
+
+eusoilvoc:ISO10694 a skos:Concept, sosa:Procedure ;
+    dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1>, <https://www.iso.org/standard/18782.html> ;
+    skos:altLabel "soil organic carbon determination by dry combustion and carbonate subtraction"@en,
+        "ISO 10694 with ISO 10693 carbonate correction"@en ;
+    skos:broader eusoilvoc:carbonOrganicProcedure-OrgC_calcul-tc-ic ;
+    skos:definition [ dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1> ;
+            rdf:value "Obtain total carbon by complete dry combustion (ISO 10694). For the SML organic carbon result, subtract the carbon attributable to carbonates determined according to ISO 10693."@en ] ;
+    skos:prefLabel "ISO 10694"@en ;
+    sosa:isProcedureFor eusoilvoc:SoilOrganicCarbon .
+
+eusoilvoc:ISO10693 a skos:Concept, sosa:Procedure ;
+    dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1>, <https://www.iso.org/standard/18781.html> ;
+    skos:altLabel "volumetric determination of soil carbonate content"@en ;
+    skos:definition [ dcterms:source <https://www.iso.org/standard/18781.html> ;
+            rdf:value "Use a volumetric measurement to determine carbonate content in an air-dried soil sample."@en ] ;
+    skos:prefLabel "ISO 10693"@en ;
+    sosa:isProcedureFor eusoilvoc:CarbonateContents .
+
+eusoilvoc:SOC-EU2018.1999AnnexV a skos:Concept, sosa:Procedure ;
+    dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1>, <https://eur-lex.europa.eu/eli/reg/2018/1999/oj>,
+        <https://www.ipcc-nggip.iges.or.jp/public/2006gl/vol4.html> ;
+    skos:altLabel "inventory estimation of soil organic carbon stocks"@en ;
+    skos:definition [ dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1> ;
+            rdf:value "Estimate stocks, rather than carbon concentration in a sample, using Annex V of Regulation (EU) 2018/1999 and the 2006 IPCC national inventory guidelines."@en ] ;
+    skos:prefLabel "SOC-EU2018.1999AnnexV"@en ;
+    sosa:isProcedureFor eusoilvoc:SoilOrganicCarbonStock .
+
+eusoilvoc:ISO11272 a skos:Concept, sosa:Procedure ;
+    dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1>, <https://www.iso.org/standard/68255.html> ;
+    skos:altLabel "dry bulk density determination"@en ;
+    skos:definition [ dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1> ;
+            rdf:value "Determine dry bulk density in either topsoil or subsoil. The procedure may be adjusted for the proportion of coarse fragments."@en ] ;
+    skos:prefLabel "ISO 11272"@en ;
+    sosa:isProcedureFor eusoilvoc:SubsoilBulkDensity, eusoilvoc:TopsoilBulkDensity .
+
+eusoilvoc:ISO11263 a skos:Concept, sosa:Procedure ;
+    dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1>, <https://www.iso.org/standard/19241.html> ;
+    skos:altLabel "spectrometric determination of Olsen phosphorus"@en ;
+    skos:broader eusoilvoc:extractableElementsProcedure-Extr_nahco3-olsen ;
+    skos:definition [ dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1> ;
+            rdf:value "Extract soil phosphorus with sodium hydrogen carbonate and measure it spectrometrically. This is the preferred method for extractable phosphorus; the law allows alternatives."@en ] ;
+    skos:prefLabel "ISO 11263"@en ;
+    sosa:isProcedureFor eusoilvoc:PhosphorusExtractableElements .
+
+eusoilvoc:ISO54321 a skos:Concept, sosa:Procedure ;
+    dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1>, <https://www.iso.org/standard/75441.html> ;
+    skos:altLabel "aqua regia digestion for soil metal analysis"@en ;
+    skos:definition [ dcterms:source <https://www.iso.org/standard/75441.html> ;
+            rdf:value "Prepare a soil digest for elemental analysis with aqua regia. The digest contains the aqua-regia-soluble fraction; it need not contain all of an element present in the soil."@en ] ;
+    skos:prefLabel "ISO 54321"@en ;
+    sosa:isProcedureFor eusoilvoc:SoilHeavyMetalConcentration,
+        eusoilvoc:SoilAntimonyConcentration, eusoilvoc:SoilArsenicConcentration,
+        eusoilvoc:SoilCadmiumConcentration, eusoilvoc:SoilCobaltConcentration,
+        eusoilvoc:SoilCopperConcentration, eusoilvoc:SoilLeadConcentration,
+        eusoilvoc:SoilMercuryConcentration, eusoilvoc:SoilNickelConcentration,
+        eusoilvoc:SoilThalliumConcentration, eusoilvoc:SoilVanadiumConcentration,
+        eusoilvoc:SoilZincConcentration, eusoilvoc:TotalSoilChromiumConcentration .
+
+eusoilvoc:ISO17586 a skos:Concept, sosa:Procedure ;
+    dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1>, <https://www.iso.org/standard/60060.html> ;
+    skos:altLabel "dilute nitric acid extraction of soil trace elements"@en ;
+    skos:definition [ dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1> ;
+            rdf:value "Extract a potentially environmentally available fraction of soil trace elements with dilute nitric acid. Annex II gives this as an example for optional fraction measurements, not as a substitute for the reference digestion."@en ] ;
+    skos:prefLabel "ISO 17586"@en ;
+    sosa:isProcedureFor eusoilvoc:ConcentrationOfPotentiallyAvailableHeavyMetalsInSoil .
+
+eusoilvoc:ISO11274 a skos:Concept, sosa:Procedure ;
+    dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1>, <https://www.iso.org/standard/68256.html> ;
+    skos:altLabel "laboratory determination of the soil water retention characteristic"@en ;
+    skos:definition [ dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1> ;
+            rdf:value "Measure the water-retention characteristic of a soil sample in the laboratory to determine water holding capacity or air capacity at the sampling point."@en ] ;
+    skos:prefLabel "ISO 11274"@en ;
+    sosa:isProcedureFor eusoilvoc:SoilAirCapacity, eusoilvoc:SoilWaterHoldingCapacity,
+        eusoilvoc:SoilWaterHoldingCapacityExpressedAsWaterMassPercentageOfTotalSoilMass,
+        eusoilvoc:SoilWaterHoldingCapacityExpressedAsWaterVolumePercentageOfTotalSoilVolume .
+
+eusoilvoc:PedotransferEstimationOfSoilWaterHoldingCapacityAndAirCapacity a skos:Concept, sosa:Procedure ;
+    dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1> ;
+    skos:definition [ dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1> ;
+            rdf:value "Estimate water holding capacity or air capacity at a sampling point from other soil properties. Inputs can include particle size distribution, bulk density and organic carbon concentration."@en ] ;
+    skos:prefLabel "pedotransfer estimation of soil water holding capacity and air capacity"@en ;
+    sosa:isProcedureFor eusoilvoc:SoilAirCapacity, eusoilvoc:SoilWaterHoldingCapacity,
+        eusoilvoc:SoilWaterHoldingCapacityExpressedAsWaterMassPercentageOfTotalSoilMass,
+        eusoilvoc:SoilWaterHoldingCapacityExpressedAsWaterVolumePercentageOfTotalSoilVolume .
+
+eusoilvoc:ISO17313 a skos:Concept, sosa:Procedure ;
+    dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1>, <https://www.iso.org/standard/32977.html> ;
+    skos:altLabel "flexible-wall permeameter determination of saturated hydraulic conductivity"@en ;
+    skos:definition [ dcterms:source <https://www.iso.org/standard/32977.html> ;
+            rdf:value "Determine the hydraulic conductivity of saturated porous material in the laboratory with a flexible-wall permeameter."@en ] ;
+    skos:prefLabel "ISO 17313"@en ;
+    sosa:isProcedureFor eusoilvoc:SaturatedHydraulicConductivity .
+
+eusoilvoc:hydraulicConductivityProcedure-KSat_calcul-ptf a skos:Concept, sosa:Procedure ;
+    dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1> ;
+    skos:altLabel "pedotransfer estimation of saturated hydraulic conductivity"@en ;
+    skos:definition [ dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1> ;
+            rdf:value "Estimate saturated hydraulic conductivity at a sampling point from soil properties such as texture, bulk density and organic carbon, using a pedotransfer function."@en ] ;
+    skos:prefLabel "KSat_calcul-ptf"@en ;
+    sosa:isProcedureFor eusoilvoc:SaturatedHydraulicConductivity .
+
+eusoilvoc:AreaBasedEstimationOfSoilHydraulicProperties a skos:Concept, sosa:Procedure ;
+    dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1> ;
+    skos:definition [ dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1> ;
+            rdf:value "Estimate total soil water holding capacity, air capacity and saturated hydraulic conductivity for a soil unit, river basin or sub-basin. For unsealed areas or areas where soil has not been removed, estimate the total for each property. For sealed areas and areas affected by soil removal, consider using zero for each property on impervious surfaces and assigning intermediate values proportionately to semi-impervious and other artificial areas."@en ] ;
+    skos:prefLabel "area-based estimation of soil hydraulic properties"@en ;
+    sosa:isProcedureFor eusoilvoc:SoilAirCapacity, eusoilvoc:SoilWaterHoldingCapacity,
+        eusoilvoc:SaturatedHydraulicConductivity .
+
+eusoilvoc:ISO11261 a skos:Concept, sosa:Procedure ;
+    dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1>, <https://www.iso.org/standard/19239.html> ;
+    skos:altLabel "modified Kjeldahl determination of total soil nitrogen"@en ;
+    skos:broader eusoilvoc:nitrogenTotalProcedure-TotalN_kjeldahl ;
+    skos:definition [ dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1> ;
+            rdf:value "Determine total nitrogen in soil using the modified Kjeldahl method specified in ISO 11261."@en ] ;
+    skos:prefLabel "ISO 11261"@en ;
+    sosa:isProcedureFor eusoilvoc:NitrogenTotal .
+
+eusoilvoc:ISO13878 a skos:Concept, sosa:Procedure ;
+    dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1>, <https://www.iso.org/standard/23117.html> ;
+    skos:altLabel "elemental analysis of total soil nitrogen by dry combustion"@en ;
+    skos:broader eusoilvoc:nitrogenTotalProcedure-TotalN_dc ;
+    skos:definition [ dcterms:source <https://www.iso.org/standard/23117.html> ;
+            rdf:value "Use elemental analysis of a dry-combusted soil sample to measure its total nitrogen content."@en ] ;
+    skos:prefLabel "ISO 13878"@en ;
+    sosa:isProcedureFor eusoilvoc:NitrogenTotal .
+
+eusoilvoc:ISO10390 a skos:Concept, sosa:Procedure ;
+    dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1>, <https://www.iso.org/standard/75243.html> ;
+    skos:altLabel "soil pH measurement in water or salt solution"@en ;
+    skos:definition [ dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1> ;
+            rdf:value "Measure soil pH using water, potassium chloride solution or calcium chloride solution as the medium."@en ] ;
+    skos:prefLabel "ISO 10390"@en ;
+    sosa:isProcedureFor eusoilvoc:SoilpH .
+
+eusoilvoc:ISO11260 a skos:Concept, sosa:Procedure ;
+    dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#d1e115-0-1>, <https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502360#anx_I>, <https://www.iso.org/standard/60566.html> ;
+    skos:altLabel "barium chloride determination of effective cation exchange capacity and base saturation"@en ;
+    skos:definition [ dcterms:source <https://eur-lex.europa.eu/eli/dir/2025/2360/oj> ;
+            rdf:value "Use barium chloride to determine effective cation exchange capacity and exchangeable calcium, magnesium, potassium and sodium. These measurements support the SML base saturation descriptor; its Annex I numerator includes calcium, magnesium and potassium, not sodium."@en ] ;
+    skos:prefLabel "ISO 11260"@en ;
+    sosa:isProcedureFor eusoilvoc:BaseSaturation, eusoilvoc:CationExchangeCapacityEffective,
+        eusoilvoc:CalciumExchangeableBase, eusoilvoc:MagnesiumExchangeableBases,
+        eusoilvoc:PotassiumExchangeableBases, eusoilvoc:SodiumExchangeableBases .
 

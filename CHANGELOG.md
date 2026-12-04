@@ -2,6 +2,20 @@
 
 Important changes to SoilVoc, newest first. Small corrections are left out; the [commit history](https://github.com/soilwise-he/soil-vocabs/commits/main/SoilVoc.ttl) has every change.
 
+## 2026-12-04 — Soil Monitoring Law measurement and estimation procedures
+
+SoilVoc now links 36 observable properties to 22 procedures for measuring or estimating soil descriptors under [Annex II, Part B of the EU Soil Monitoring Law](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32025L2360#page=45).
+
+- Added 21 new procedure concepts and reused the [GloSIS pedotransfer procedure for saturated hydraulic conductivity](https://w3id.org/eusoilvoc#hydraulicConductivityProcedure-KSat_calcul-ptf).
+- The procedures include 14 ISO standards, such as [ISO 10390](https://w3id.org/eusoilvoc#ISO10390) for soil pH and [ISO 11277](https://w3id.org/eusoilvoc#ISO11277) for soil texture, as well as methods for estimating [soil erosion rate](https://w3id.org/eusoilvoc#SoilErosionRate).
+
+## 2026-12-03 — Four WRB editions and two FAO–UNESCO soil legends
+
+Soil group URIs and preferred labels in the WRB and FAO modules now identify the classification system and edition. For example, *Acrisols WRB 2022* and *Acrisols FAO 1988* are distinct concepts that both retain *Acrisols* as an alternative label.
+
+- The **World Reference Base for Soil Resources (WRB)** module covers the 1998, 2006 (updated 2007), 2014 (updated 2015) and 2022 (corrected 2024) editions. It lists 30 Reference Soil Groups for 1998 and 32 for each later edition. Each edition records which qualifiers apply to each group and how specifiers modify qualifiers. [WRB classification model](ontovocabs/wrb/README.md)
+- The **FAO–UNESCO Soil Map of the World** module covers all 106 soil units across 26 major groups in the 1974 Legend and all 153 units across 28 major groupings in the 1988 Revised Legend. Both editions include the published group and unit codes. In 1974, Lithosols (`I`), Rendzinas (`E`) and Rankers (`U`) are undivided groups that also count as soil units. [1974 legend, pp. 12–13](https://www.fao.org/4/as360e/as360e.pdf#page=19) · [FAO classification module](ontovocabs/fao/fao.ttl)
+
 ## 2026-11-20 — Carbon farming (CRCF), MARVIC and MRV4SOC terms
 
 Added 27 concepts from the EU Carbon Removals and Carbon Farming Regulation and 7 terms used by the MARVIC and MRV4SOC projects. SoilVoc now has 1,606 concepts.
