@@ -16,6 +16,7 @@ const sources = [
   { prefix: '//soilhealthbenchmarks.eu/glossary/', uri: 'https://soilhealthbenchmarks.eu/glossary/', label: 'Soil Health BENCHMARKS Glossary' },
   { prefix: '//imash.leeds.ac.uk/ontologies/atu/SoilPhysics.owl#', uri: 'http://imash.leeds.ac.uk/ontologies/atu/SoilPhysics.owl', label: 'Soil Property and Process Ontology' },
   { prefix: '//data.geoscience.earth/ncl/ISO11074v2025/', uri: 'https://data.geoscience.earth/ncl/ISO11074v2025', label: 'ISO 11074:2025' },
+  { prefix: '//inspire.ec.europa.eu/codelist/', uri: 'http://inspire.ec.europa.eu/codelist', label: 'INSPIRE code lists' },
   ...['codelists', 'procedure', 'layerhorizon', 'siteplot', 'profile', 'common', 'surface'].map(module => ({
     prefix: `//w3id.org/glosis/model/${module}/`, uri: `http://w3id.org/glosis/model/${module}`, label: `GLOSIS ${module}`,
   })),

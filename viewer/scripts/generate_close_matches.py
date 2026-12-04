@@ -12,6 +12,7 @@ from hashlib import sha256
 from html import unescape
 from html.parser import HTMLParser
 import json
+import logging
 import os
 from pathlib import Path
 import re
@@ -29,7 +30,8 @@ ISO_PREFIX = "https://data.geoscience.earth/ncl/ISO11074v2025/"
 GEMET_SOURCE = URIRef("http://www.eionet.europa.eu/gemet/2004/06/gemet-schema.rdf#source")
 TEXT_PREDICATES = (RDF.value, URIRef("https://schema.org/text"), URIRef("http://schema.org/text"))
 MAPPING_PREDICATES = (SKOS.exactMatch, SKOS.closeMatch, SKOS.broadMatch, SKOS.narrowMatch, SKOS.relatedMatch)
-# Match DEFINITION_SOURCES in soil_vocabs.ipynb. Other mappings remain RDF links.
+# The first seven match DEFINITION_SOURCES in soil_vocabs.ipynb. INSPIRE code lists are
+# preview-only: the notebook imports no definitions from them. Other mappings remain RDF links.
 SOURCES = {
     "agrovoc": {"prefix": "http://aims.fao.org/aos/agrovoc/", "endpoint": "https://agrovoc.fao.org/sparql"},
     "nalt": {"prefix": "https://lod.nal.usda.gov/nalt/", "endpoint": "https://lod.nal.usda.gov/rest/v1/nalt/data"},
@@ -45,6 +47,8 @@ SOURCES = {
             URIRef("https://soilwise-he.github.io/soil-health#scientificDefinition"),
         ),
     },
+    # Each INSPIRE registry item URI serves its own SKOS record as RDF/XML.
+    "inspire": {"prefix": "http://inspire.ec.europa.eu/codelist/"},
 }
 
 
@@ -177,6 +181,22 @@ def keep(records, uri, build, skipped):
         skipped.append((str(uri), f"HTTP {exc.code}" if isinstance(exc, HTTPError) else str(exc).split(":")[0]))
 
 
+def inspire_graph(payload):
+    """Parse an INSPIRE registry RDF/XML record.
+
+    Its dct:created and dct:issued values are not valid xsd:date literals. RDFLib keeps
+    them as text but logs a traceback for each, so the rdflib.term logger is muted while
+    an INSPIRE record is parsed.
+    """
+    logger = logging.getLogger("rdflib.term")
+    previous = logger.disabled
+    logger.disabled = True
+    try:
+        return Graph().parse(data=payload, format="xml")
+    finally:
+        logger.disabled = previous
+
+
 def gemet_graph(endpoint):
     prefix = "http://data.bioontology.org/ontologies/GEMET/submissions/"
     query = f"""
@@ -249,6 +269,9 @@ def fetch_source(source, targets, *, extract=extract_record, skipped=None):
     def build(uri):
         if local_graph is not None:
             return extract(local_graph, uri, source, provenance)
+        if source == "inspire":
+            graph = inspire_graph(request(str(uri), accept="application/rdf+xml"))
+            return extract(graph, uri, source, {"endpoint": str(uri)})
         url = str(uri) if source == "iso11074" else config["endpoint"]
         params = {"_format": "ttl", "status": "valid"} if source == "iso11074" else {"uri": str(uri), "format": "text/turtle"}
         graph = Graph().parse(data=request(url, params), format="turtle")

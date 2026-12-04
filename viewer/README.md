@@ -118,8 +118,9 @@ local-only `cloudflare/` bundle and `viewer/test/` files.
 
 As in Skosmos, each mapping row shows the external concept's original label and the
 name of its vocabulary; the complete URI is the link target and appears on hover.
-A target from a source outside the notebook's seven definition sources, or one
-without a cached label, is shown by its URI. Supported close matches
+The supported sources are the notebook's seven definition sources plus INSPIRE
+code lists. A target from another source, or one without a cached label, is
+shown by its URI. Supported close matches
 also offer expandable source definitions, in English only. These describe the
 **external concepts**, not the SoilVoc concept. They never enter SoilVoc's
 definitions, search, hierarchy, statistics, or RDF exports.
@@ -141,10 +142,13 @@ npm --prefix viewer run build
 ```
 
 The refresh reads `viewer/data/SoilVoc.ttl` and queries AGROVOC SPARQL, NALT and
-INRAE Skosmos APIs, ISO 11074 RDF records, and the latest GEMET submission in
-AgroPortal SPARQL. SHKG and BENCHMARKS use local source snapshots:
+INRAE Skosmos APIs, ISO 11074 and INSPIRE registry RDF records, and the latest
+GEMET submission in AgroPortal SPARQL. SHKG and BENCHMARKS use local source snapshots:
 `ontovocabs/shkg/soil_health_KG.ttl` and `ontovocabs/shb/soil_health_benchmarks.ttl`.
-These are the same seven sources as the notebook's exact-match definition importer.
+Apart from INSPIRE, these are the same seven sources as the notebook's exact-match
+definition importer. INSPIRE code lists, such as the FAO horizon master values, are
+preview-only. Their preferred labels are the item codes (e.g. `A`); INSPIRE's
+`skos:definition` holds the item name (e.g. *A horizons*).
 Mappings to other vocabularies stay in the RDF as clickable URIs; the generator
 does not fetch their labels or definitions. Scope notes are not used as definitions.
 For matching, the notebook reads concept URIs and preferred/alternative labels from

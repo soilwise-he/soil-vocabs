@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-04T17:17:11.582055+00:00",
+  "retrievedAt": "2026-12-04T18:44:16.229976+00:00",
   "vocabularySha256": "6b9a572889bf13efc14223b9c326b4d62c149730dc0b018279014ea429d8027e",
   "records": {
     "http://aims.fao.org/aos/agrovoc/c_016fddeb": {
@@ -7520,6 +7520,126 @@
       ],
       "provenance": {
         "endpoint": "https://agrovoc.fao.org/sparql"
+      }
+    },
+    "http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/A": {
+      "source": "inspire",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "A"
+        }
+      ],
+      "provenance": {
+        "endpoint": "http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/A"
+      }
+    },
+    "http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/B": {
+      "source": "inspire",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "B"
+        }
+      ],
+      "provenance": {
+        "endpoint": "http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/B"
+      }
+    },
+    "http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/C": {
+      "source": "inspire",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "C"
+        }
+      ],
+      "provenance": {
+        "endpoint": "http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/C"
+      }
+    },
+    "http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/E": {
+      "source": "inspire",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "E"
+        }
+      ],
+      "provenance": {
+        "endpoint": "http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/E"
+      }
+    },
+    "http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/H": {
+      "source": "inspire",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "H"
+        }
+      ],
+      "provenance": {
+        "endpoint": "http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/H"
+      }
+    },
+    "http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/I": {
+      "source": "inspire",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "I"
+        }
+      ],
+      "provenance": {
+        "endpoint": "http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/I"
+      }
+    },
+    "http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/L": {
+      "source": "inspire",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "L"
+        }
+      ],
+      "provenance": {
+        "endpoint": "http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/L"
+      }
+    },
+    "http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/O": {
+      "source": "inspire",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "O"
+        }
+      ],
+      "provenance": {
+        "endpoint": "http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/O"
+      }
+    },
+    "http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/R": {
+      "source": "inspire",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "R"
+        }
+      ],
+      "provenance": {
+        "endpoint": "http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/R"
+      }
+    },
+    "http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/W": {
+      "source": "inspire",
+      "prefLabels": [
+        {
+          "language": "en",
+          "text": "W"
+        }
+      ],
+      "provenance": {
+        "endpoint": "http://inspire.ec.europa.eu/codelist/FAOHorizonMasterValue/W"
       }
     },
     "http://opendata.inrae.fr/thesaurusINRAE/c_0617cfcc": {
