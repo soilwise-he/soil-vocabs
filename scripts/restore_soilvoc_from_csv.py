@@ -15,11 +15,15 @@ from rdflib.namespace import DCTERMS, RDF, SKOS
 SOSA = Namespace("http://www.w3.org/ns/sosa/")
 QUDT = Namespace("http://qudt.org/schema/qudt/")
 BAO = Namespace("http://www.bioassayontology.org/bao#")
+CALWRB = Namespace("http://stats-class.fao.uniroma2.it/ontologies/WRB#")
+EUSOILVOC = Namespace("https://w3id.org/eusoilvoc#")
 SCHEME_URI = "https://w3id.org/eusoilvoc"
 COLUMNS = (
     "id", "type", "prefLabel", "altLabel", "definition", "broader", "narrower",
     "property", "exactMatch", "closeMatch", "definitionSource", "conceptSource",
-    "broadMatch", "unit", "hasIndicator", "isIndicatorOf",
+    "broadMatch", "unit", "hasIndicator", "isIndicatorOf", "notation",
+    "hasQualifier", "hasPrincipalQualifier", "hasSupplementaryQualifier",
+    "permitsSpecifier", "baseQualifier", "usesSpecifier",
 )
 TYPE_NAMES = {
     SKOS.Concept: "skos:Concept",
@@ -37,8 +41,17 @@ URI_COLUMNS = {
     "unit": QUDT.hasUnit,
     "hasIndicator": BAO.BAO_0095002,
     "isIndicatorOf": BAO.BAO_0002586,
+    # WRB relationships declared in viewer/data/ontology.ttl.
+    "hasQualifier": EUSOILVOC.hasQualifier,
+    "hasPrincipalQualifier": CALWRB.hasPrincipalQualifier,
+    "hasSupplementaryQualifier": CALWRB.hasSupplementaryQualifier,
+    "permitsSpecifier": EUSOILVOC.permitsSpecifier,
+    "baseQualifier": EUSOILVOC.baseQualifier,
+    "usesSpecifier": EUSOILVOC.usesSpecifier,
 }
 SEPARATOR = " | "
+# URIs cannot contain spaces, so one space separates the sources of a single definition.
+SOURCE_SEPARATOR = " "
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 EUSOILVOC_SCHEME_URI = SCHEME_URI
@@ -168,7 +181,7 @@ def graph_from_rows(rows: list[dict[str, str]], scheme_uri: str = SCHEME_URI) ->
     scheme = _uri(scheme_uri)
     graph = Graph()
     for prefix, ns in (("skos", SKOS), ("sosa", SOSA), ("dcterms", DCTERMS),
-                       ("qudt", QUDT), ("bao", BAO),
+                       ("qudt", QUDT), ("bao", BAO), ("calwrb", CALWRB),
                        ("eusoilvoc", Namespace(scheme_uri + "#"))):
         graph.bind(prefix, ns)
     graph.add((scheme, RDF.type, SKOS.ConceptScheme))
@@ -190,6 +203,8 @@ def graph_from_rows(rows: list[dict[str, str]], scheme_uri: str = SCHEME_URI) ->
         graph.add((concept, SKOS.prefLabel, Literal(row["prefLabel"], lang="en")))
         for label in split_values(row["altLabel"]):
             graph.add((concept, SKOS.altLabel, Literal(label, lang="en")))
+        for notation in split_values(row["notation"]):
+            graph.add((concept, SKOS.notation, Literal(notation)))
 
         definitions = split_values(row["definition"])
         sources = split_values(row["definitionSource"], keep_empty=bool(definitions))
@@ -200,7 +215,8 @@ def graph_from_rows(rows: list[dict[str, str]], scheme_uri: str = SCHEME_URI) ->
                 node = BNode()
                 graph.add((concept, SKOS.definition, node))
                 graph.add((node, RDF.value, Literal(definition, lang="en")))
-                graph.add((node, DCTERMS.source, _uri(source)))
+                for uri in source.split(SOURCE_SEPARATOR):
+                    graph.add((node, DCTERMS.source, _uri(uri)))
             else:
                 graph.add((concept, SKOS.definition, Literal(definition, lang="en")))
         for column, predicate in URI_COLUMNS.items():
@@ -355,7 +371,7 @@ def main() -> int:
             for s, p, o in triples:
                 print(f"- {s.n3()} {p.n3()} {o.n3()}")
         differences = find_literal_lexical_differences(
-            expected, actual, {SKOS.prefLabel, SKOS.altLabel, RDF.value, SKOS.definition},
+            expected, actual, {SKOS.prefLabel, SKOS.altLabel, SKOS.notation, RDF.value, SKOS.definition},
             limit=max(0, args.literal_diff_limit),
         )
         for subject, predicate, before, after in differences:
