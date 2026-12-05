@@ -293,5 +293,5 @@ the local-only Skosmos deployment.
 
 `.github/workflows/build-api-image.yml` builds and publishes the container image
 on relevant pushes to `main`. It is separate from the Pages workflow and does
-not deploy a server or update local reference containers. Local-only tests,
-Skosmos and Cloudflare files are excluded from the image build context.
+not deploy a server or update local reference containers. The build context
+excludes the local Skosmos deployment and optional viewer tests.

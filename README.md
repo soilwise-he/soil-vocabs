@@ -136,11 +136,9 @@ See [the viewer update guide](./viewer/README.md#update-viewer-data).
 
 ## Local References
 
-The Skosmos reference deployment is local-only under the Git-ignored `skosmos/`
-directory. It is not required to build or publish this viewer and is not included
-in fresh clones. The same applies to the local Cloudflare deployment bundle in
-`cloudflare/` and optional regression tests in `viewer/test/`. Existing local
-copies can be kept for reference; neither Pages nor the API image depends on them.
+The Skosmos reference deployment in `skosmos/` and optional regression tests in
+`viewer/test/` are local and Git-ignored. Both the GitHub Pages build and the API
+image build work from a fresh clone.
 
 The previous HTML/JSON viewer and its publishing workflow are no longer used.
 Older versions remain available in Git history rather than in the current tree.

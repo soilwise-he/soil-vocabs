@@ -1,9 +1,6 @@
 # coding agents
 AGENTS.md
 
-# local Cloudflare deployment files
-/cloudflare/
-
 # local reference deployment (not part of the published viewer)
 /skosmos/
 
@@ -100,10 +97,8 @@ target/
 .tmp/
 SoilVoc_restored.ttl
 
-# Local Wrangler/npm caches
+# Local npm cache
 .npm-cache/
-.wrangler/
-.wrangler-config/
 
 # IPython
 profile_default/

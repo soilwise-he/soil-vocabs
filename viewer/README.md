@@ -110,9 +110,9 @@ image changes. A push to `main` publishes the new viewer data. Changing only
 snapshot. Never edit generated `public/data/` copies instead of the committed
 input.
 
-The ignored `skosmos/` folder is only a local reference deployment; changes there
-no longer update the public viewer. It is absent from fresh clones, as are the
-local-only `cloudflare/` bundle and `viewer/test/` files.
+The Skosmos reference deployment in `skosmos/` and optional regression tests in
+`viewer/test/` are local and Git-ignored. GitHub Pages builds the public viewer
+from the tracked `viewer/` files.
 
 ### Mapping Previews
 
