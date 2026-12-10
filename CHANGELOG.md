@@ -2,6 +2,18 @@
 
 Important changes to SoilVoc, newest first. Small corrections are left out; the [commit history](https://github.com/soilwise-he/soil-vocabs/commits/main/SoilVoc.ttl) has every change.
 
+## 2026-12-10 — WRB definitions quoted from their sources
+
+SoilVoc now has definitions for 931 WRB qualifiers and subqualifiers, quoted from the WRB manuals. All 126 WRB groups now have a definition, and every WRB definition quotes its source word for word.
+
+- Each edition's chapter of qualifier definitions supplies the texts: 170 for 1998, 217 for 2006, 258 for 2014 and 286 for 2022, e.g. [Abruptic WRB 2022](https://w3id.org/eusoilvoc#AbrupticWRB2022). [Where the qualifier definitions come from](https://github.com/soilwise-he/soil-vocabs/blob/main/ontovocabs/wrb/README.md#where-do-qualifier-definitions-come-from)
+- The definitions of the 32 WRB 2022 groups now quote the WRB Working Group's [soil group pages](https://wrb.isric.org/soilgroups/) instead of summarising them, e.g. [Acrisols WRB 2022](https://w3id.org/eusoilvoc#AcrisolsWRB2022).
+- [Fluvisols WRB 2014](https://w3id.org/eusoilvoc#FluvisolsWRB2014) and [Nitisols WRB 2014](https://w3id.org/eusoilvoc#NitisolsWRB2014) now have definitions, quoted from Annex 1 of the 2014 manual. The other 30 groups of 2014 keep their AGROVOC definitions.
+- The definitions of the 32 WRB 2006 groups now quote the opening paragraph of each group's description in Chapter 4 of the 2007 update, e.g. [Acrisols WRB 2006](https://w3id.org/eusoilvoc#AcrisolsWRB2006).
+- All 30 WRB 1998 groups now have definitions, quoted from the opening paragraph of each group's chapter in FAO's [Lecture notes on the major soils of the world](https://www.fao.org/4/y1899e/y1899e00.htm) (2001), e.g. [Acrisols WRB 1998](https://w3id.org/eusoilvoc#AcrisolsWRB1998). Five of them replace definitions written in SoilVoc's own words.
+- The definitions of 27 specifiers now quote their manuals instead of SoilVoc's own wording: all ten of 1998 and of 2006, Ano-, Kato- and Panto- of 2014, and these three and Poly- of 2022, e.g. [Thapto- WRB 2006](https://w3id.org/eusoilvoc#ThaptoWRB2006).
+- Removed the definitions written in SoilVoc's own words for the other 14 specifiers: Amphi-, Bathy-, Endo-, Epi-, Proto-, Supra- and Thapto- of 2014 and 2022. Their manuals have no single entry to quote.
+
 ## 2026-12-04 — FAO and USDA soil horizons
 
 Soil horizons are now kept apart for each system, as soil classifications already are: [soil horizons FAO](https://w3id.org/eusoilvoc#SoilHorizonsFAO) and [soil horizons USDA](https://w3id.org/eusoilvoc#SoilHorizonsUSDA) are new groups under *soil horizons*.
